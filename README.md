@@ -1,2 +1,0 @@
-# moini.dev
-moini.dev
