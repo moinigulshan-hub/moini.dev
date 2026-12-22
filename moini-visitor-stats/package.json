@@ -1,0 +1,1 @@
+{"name":"moini-visitor-stats","private":true,"type":"module","scripts":{"deploy":"wrangler deploy"}}
