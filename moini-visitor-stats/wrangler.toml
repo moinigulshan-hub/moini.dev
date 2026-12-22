@@ -6,7 +6,13 @@ workers_dev = true
 [vars]
 ALLOWED_ORIGINS = "https://moinigulshan-hub.github.io"
 
+[observability]
+enabled = true
+
+[observability.traces]
+enabled = true
+
 [[d1_databases]]
 binding = "DB"
 database_name = "moini-visitor-stats"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "b767a415-4b8b-4ff1-8a63-9bb81f5baac6"

@@ -1021,7 +1021,7 @@ qrClose.addEventListener('click',()=>qrDialog.close());
 qrDialog.addEventListener('click',event=>{if(event.target===qrDialog)qrDialog.close()});
 // After deploying the supplied Cloudflare Worker, paste its HTTPS URL here,
 // without a trailing slash. Keep this public URL only; never put an API key here.
-const VISITOR_STATS_API = "";
+const VISITOR_STATS_API = "https://moini-visitor-stats.abdulqadeer123.workers.dev";
 const statsLaunch=document.getElementById("stats-launch");
 const statsPage=document.getElementById("visitor-stats");
 const statsMessage=document.getElementById("stats-message");
