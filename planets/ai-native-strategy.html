@@ -4,56 +4,134 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>AI Native Strategy · Moini</title>
-  <link rel="stylesheet" href="../assets/planet-page.css">
+  <link rel="stylesheet" href="../assets/planet-page.css?v=20261227">
 </head>
 <body data-slug="ai-native-strategy" data-topic="AI Native Strategy">
-  <section class="vr-world" id="vr-world" data-open="true" data-detail="false" style="--vr-accent:#3d9be6" aria-label="AI Native Strategy workspace">
+  <section class="vr-world vr-world-strategy" id="vr-world" data-open="true" data-detail="false" style="--vr-accent:#3d9be6" aria-label="AI Native Strategy workspace">
     <div class="vr-floor" aria-hidden="true"></div>
     <div class="vr-screen" id="vr-screen">
       <header class="vr-toolbar">
         <a class="vr-back" id="vr-back" href="../index.html?return=ai-native-strategy">&larr; Return to planets</a>
-        <h1 class="vr-heading" id="vr-heading">AI Native Strategy</h1>
+        <div class="vr-heading-group">
+          <h1 class="vr-heading" id="vr-heading">AI Native Strategy</h1>
+          <p class="vr-subtitle">Connecting strategic imperatives and essential building blocks to measurable enterprise outcomes</p>
+        </div>
         <span class="vr-topic-index" id="vr-topic-index">Topic 3 / 10</span>
       </header>
       <div class="vr-divider" aria-hidden="true"></div>
-      <div class="vr-panels" id="vr-panels" aria-label="Topic options">
-    <div class="vr-panel">
-      <button type="button" class="vr-tile" style="--tile-glow:#2c5970" data-question="What should become fundamentally different for customers and employees?">
-        <span class="vr-tile-title">AI North Star</span>
-        <span class="vr-tile-desc">Define an ambition that connects intelligence to business purpose.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-      <button type="button" class="vr-tile" style="--tile-glow:#4f437d" data-question="Which opportunities combine business value with feasible execution?">
-        <span class="vr-tile-title">Value pools</span>
-        <span class="vr-tile-desc">Identify high-impact opportunities across the enterprise value chain.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-    </div>
-    <div class="vr-panel">
-      <button type="button" class="vr-tile" style="--tile-glow:#366872" data-question="What dependencies and value milestones should determine the sequence?">
-        <span class="vr-tile-title">Portfolio roadmap</span>
-        <span class="vr-tile-desc">Prioritize use cases into discovery, pilots and scaled programs.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-      <button type="button" class="vr-tile" style="--tile-glow:#245d58" data-question="Which capabilities should be shared centrally versus embedded locally?">
-        <span class="vr-tile-title">Operating model</span>
-        <span class="vr-tile-desc">Decide how AI capabilities, products and delivery teams are organized.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-    </div>
-    <div class="vr-panel">
-      <button type="button" class="vr-tile" style="--tile-glow:#66516e" data-question="Where does differentiation justify building proprietary capability?">
-        <span class="vr-tile-title">Build, buy or partner</span>
-        <span class="vr-tile-desc">Explore sourcing choices for models, platforms and solutions.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-      <button type="button" class="vr-tile" style="--tile-glow:#4c6490" data-question="How will the strategy balance innovation with enterprise trust?">
-        <span class="vr-tile-title">Responsible AI strategy</span>
-        <span class="vr-tile-desc">Make governance, security and human accountability strategic requirements.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-    </div>
+
+      <div class="vr-panels vr-strategy-stage" id="vr-panels" aria-label="AI Native Strategy architecture">
+        <!-- Dynamic left -> center -> right flowing dashed curves -->
+        <svg class="vr-strat-links" id="strat-links" aria-hidden="true"></svg>
+
+        <!-- Left Column: Strategic Imperatives -->
+        <div class="vr-strat-col vr-strat-left" aria-label="Strategic Imperatives">
+          <div class="vr-strat-col-head">Strategic Imperatives</div>
+          <svg class="vr-strat-chevron" viewBox="0 0 14 10" fill="none" aria-hidden="true">
+            <path d="M2 2l5 5 5-5" stroke="#ff6242" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="vr-strat-imp-list">
+            <a class="vr-strat-imp" href="strategy-item.html?item=imp-1" data-beam-accent="#ff6242">
+              <span class="vr-strat-imp-top">
+                <span class="vr-strat-imp-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3l8 4.5-8 4.5-8-4.5L12 3Z"/>
+                    <path d="M4 12l8 4.5 8-4.5"/>
+                    <path d="M4 16.5L12 21l8-4.5"/>
+                  </svg>
+                </span>
+                <span class="vr-strat-imp-title">Intelligence Embedded Across Lifecycle</span>
+              </span>
+              <span class="vr-strat-imp-desc">Integrating intelligence into every workflow stage, from early strategy to daily build, run, and support operations.</span>
+            </a>
+
+            <a class="vr-strat-imp" href="strategy-item.html?item=imp-2" data-beam-accent="#ff6242">
+              <span class="vr-strat-imp-top">
+                <span class="vr-strat-imp-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="8" r="3"/>
+                    <path d="M3 19c0-3.3 2.7-6 6-6s6 2.7 6 6"/>
+                    <circle cx="17" cy="9" r="2.3"/>
+                    <path d="M17 13.5c2.2 0 4 1.8 4 4"/>
+                  </svg>
+                </span>
+                <span class="vr-strat-imp-title">Human + AI Collaboration</span>
+              </span>
+              <span class="vr-strat-imp-desc">Enabling a hybrid workforce where humans direct high-impact goals and AI automates execution loops.</span>
+            </a>
+
+            <a class="vr-strat-imp" href="strategy-item.html?item=imp-3" data-beam-accent="#ff6242">
+              <span class="vr-strat-imp-top">
+                <span class="vr-strat-imp-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3l7 3v5.5c0 4.6-3 8.1-7 9.5-4-1.4-7-4.9-7-9.5V6l7-3Z"/>
+                    <path d="M9.5 12l1.8 1.8 3.5-3.8"/>
+                  </svg>
+                </span>
+                <span class="vr-strat-imp-title">Acceleration with Risk Reduction</span>
+              </span>
+              <span class="vr-strat-imp-desc">Speeding up operational delivery pipelines while automatically strengthening security and governance.</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Center Column: Uploaded transparent AI Core PNG & 7 Clickable Building Block Nodes -->
+        <div class="vr-strat-center" aria-label="Essential Building Blocks for an AI Native Enterprise">
+          <div class="vr-strat-core" id="strat-core">
+            <img class="vr-strat-core-img" src="../assets/ai-strategy-core.png" alt="" aria-hidden="true">
+
+            <div class="vr-strat-core-badge">Essential Building Blocks<br>for an AI Native Enterprise</div>
+
+            <!-- 7 Clickable Circular Building Block Nodes aligned directly over the 7 spheres (Kasa circle-fit) -->
+            <a class="vr-strat-node" href="strategy-item.html?item=bb-vision" data-beam-accent="#ff684a" style="--nx:50.25%;--ny:11.79%">Enterprise<br>AI Vision</a>
+            <a class="vr-strat-node" href="strategy-item.html?item=bb-operating" data-beam-accent="#ff684a" style="--nx:13.87%;--ny:26.83%">AI-Native<br>Operating<br>Model</a>
+            <a class="vr-strat-node" href="strategy-item.html?item=bb-data" data-beam-accent="#ff684a" style="--nx:9.89%;--ny:45.66%">Data,<br>Knowledge &amp;<br>Context<br>Fabric</a>
+            <a class="vr-strat-node" href="strategy-item.html?item=bb-engineering" data-beam-accent="#ff684a" style="--nx:14.90%;--ny:65.84%">AI Native<br>Engineering</a>
+            <a class="vr-strat-node" href="strategy-item.html?item=bb-platform" data-beam-accent="#ff684a" style="--nx:88.45%;--ny:26.88%">Agentic AI<br>Platform &amp;<br>Tools</a>
+            <a class="vr-strat-node" href="strategy-item.html?item=bb-governance" data-beam-accent="#ff684a" style="--nx:91.19%;--ny:45.07%">Governance,<br>Trust &amp;<br>Responsible<br>AI</a>
+            <a class="vr-strat-node" href="strategy-item.html?item=bb-talent" data-beam-accent="#ff684a" style="--nx:86.89%;--ny:66.30%">AI Native<br>Talent &amp;<br>Skills</a>
+          </div>
+        </div>
+
+        <!-- Right Column: Business Outcomes -->
+        <div class="vr-strat-col vr-strat-right" aria-label="Business Outcomes">
+          <div class="vr-strat-col-head">Business Outcomes</div>
+          <svg class="vr-strat-chevron" viewBox="0 0 14 10" fill="none" aria-hidden="true">
+            <path d="M2 2l5 5 5-5" stroke="#4be38f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="vr-strat-out-list">
+            <a class="vr-strat-out" href="strategy-item.html?item=out-productivity" data-beam-accent="#4be38f">
+              <span class="vr-strat-out-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-6.5"/></svg></span>
+              <span class="vr-strat-out-title">Higher Productivity</span>
+            </a>
+            <a class="vr-strat-out" href="strategy-item.html?item=out-decisions" data-beam-accent="#4be38f">
+              <span class="vr-strat-out-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-6.5"/></svg></span>
+              <span class="vr-strat-out-title">Faster Decision-Making</span>
+            </a>
+            <a class="vr-strat-out" href="strategy-item.html?item=out-cost" data-beam-accent="#4be38f">
+              <span class="vr-strat-out-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-6.5"/></svg></span>
+              <span class="vr-strat-out-title">Lower Operational Cost</span>
+            </a>
+            <a class="vr-strat-out" href="strategy-item.html?item=out-modernization" data-beam-accent="#4be38f">
+              <span class="vr-strat-out-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-6.5"/></svg></span>
+              <span class="vr-strat-out-title">Modernization Acceleration</span>
+            </a>
+            <a class="vr-strat-out" href="strategy-item.html?item=out-cx" data-beam-accent="#4be38f">
+              <span class="vr-strat-out-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-6.5"/></svg></span>
+              <span class="vr-strat-out-title">Improved Customer Experience</span>
+            </a>
+            <a class="vr-strat-out" href="strategy-item.html?item=out-governance" data-beam-accent="#4be38f">
+              <span class="vr-strat-out-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-6.5"/></svg></span>
+              <span class="vr-strat-out-title">Stronger Governance &amp; Control</span>
+            </a>
+            <a class="vr-strat-out" href="strategy-item.html?item=out-innovation" data-beam-accent="#4be38f">
+              <span class="vr-strat-out-check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-6.5"/></svg></span>
+              <span class="vr-strat-out-title">Continuous Innovation</span>
+            </a>
+          </div>
+        </div>
       </div>
+
       <article class="vr-detail" id="vr-detail" hidden>
         <button type="button" class="vr-detail-back" id="vr-detail-back">&larr; Topic options</button>
         <h2 id="vr-detail-title"></h2>
@@ -65,15 +143,305 @@
     <div class="vr-avatar" aria-hidden="true"></div>
   </section>
 
-  <!--
-    Add page-specific content for "AI Native Strategy" in two ways:
-    1) Inside any tile above: put HTML (paragraphs, lists, links, images) inside its <template class="vr-tile-body">...</template>.
-       It will appear automatically inside the detail panel when that tile is clicked.
-    2) Below the VR stage: add <section class="planet-section">...</section> inside <main class="planet-content"> below.
-       When empty, no extra space or scrollbar is shown.
-  -->
   <main class="planet-content" id="planet-content"></main>
 
   <script src="../assets/planet-page.js"></script>
+  <script>
+    (function () {
+      const SVG_NS = 'http://www.w3.org/2000/svg';
+      const vrWorld = document.getElementById('vr-world');
+      const vrAvatar = vrWorld ? vrWorld.querySelector('.vr-avatar') : null;
+      const stage = document.getElementById('vr-panels');
+      const linkSvg = document.getElementById('strat-links');
+      const motionParam = new URLSearchParams(window.location.search).get('motion');
+      const motionOff = () => document.body.dataset.motion === 'off';
+
+      const targets = Array.from(stage.querySelectorAll('a[data-beam-accent]'));
+      if (motionParam === 'on' || motionParam === 'off') {
+        targets.forEach((link) => {
+          const url = new URL(link.getAttribute('href'), window.location.href);
+          url.searchParams.set('motion', motionParam);
+          link.setAttribute('href', url.pathname.split('/').pop() + url.search);
+        });
+      }
+
+      // Converging left -> center -> diverging right flowing dashed curves (no relational hover coupling).
+      const impDefs = [
+        { sel: '[href*="item=imp-1"]', hubOffset: -14, strands: [[-7, '#f0b95a'], [0, '#4be38f'], [7, '#ff6a4b']] },
+        { sel: '[href*="item=imp-2"]', hubOffset: 0, strands: [[-7, '#f0b95a'], [0, '#5ec8ff'], [7, '#4be38f']] },
+        { sel: '[href*="item=imp-3"]', hubOffset: 14, strands: [[-7, '#ff6a4b'], [0, '#f0b95a'], [7, '#4be38f']] }
+      ];
+
+      const outDefs = [
+        { sel: '[href*="item=out-productivity"]', hubOffset: -16, color: '#f0b95a', accent: '#4be38f' },
+        { sel: '[href*="item=out-decisions"]', hubOffset: -11, color: '#4be38f', accent: '#5ec8ff' },
+        { sel: '[href*="item=out-cost"]', hubOffset: -5, color: '#ff6a4b', accent: '#f0b95a' },
+        { sel: '[href*="item=out-modernization"]', hubOffset: 0, color: '#5ec8ff', accent: '#4be38f' },
+        { sel: '[href*="item=out-cx"]', hubOffset: 5, color: '#4be38f', accent: '#5ec8ff' },
+        { sel: '[href*="item=out-governance"]', hubOffset: 11, color: '#ff6a4b', accent: '#4be38f' },
+        { sel: '[href*="item=out-innovation"]', hubOffset: 16, color: '#f0b95a', accent: '#4be38f' }
+      ];
+
+      function addFlowPath(d, color, delaySec) {
+        const path = document.createElementNS(SVG_NS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('stroke', color);
+        path.setAttribute('class', 'vr-strat-link');
+        path.style.animationDelay = delaySec.toFixed(2) + 's';
+        linkSvg.appendChild(path);
+      }
+
+      function drawLinks() {
+        const sRect = stage.getBoundingClientRect();
+        const coreEl = document.getElementById('strat-core');
+        if (!coreEl || sRect.width < 10 || sRect.height < 10) return;
+        const cRect = coreEl.getBoundingClientRect();
+        const hubX = cRect.left + cRect.width * 0.505 - sRect.left;
+        const hubY = cRect.top + cRect.height * 0.45 - sRect.top;
+
+        linkSvg.setAttribute('viewBox', '0 0 ' + sRect.width + ' ' + sRect.height);
+        linkSvg.replaceChildren();
+
+        const defs = document.createElementNS(SVG_NS, 'defs');
+        const grad = document.createElementNS(SVG_NS, 'radialGradient');
+        grad.setAttribute('id', 'strat-nexus-glow');
+        [['0%', '#7cd8ff', '.36'], ['48%', '#3da3e6', '.14'], ['100%', '#050d1c', '0']].forEach(([off, col, op]) => {
+          const st = document.createElementNS(SVG_NS, 'stop');
+          st.setAttribute('offset', off);
+          st.setAttribute('stop-color', col);
+          st.setAttribute('stop-opacity', op);
+          grad.appendChild(st);
+        });
+        defs.appendChild(grad);
+        linkSvg.appendChild(defs);
+
+        const nexus = document.createElementNS(SVG_NS, 'circle');
+        nexus.setAttribute('cx', hubX.toFixed(1));
+        nexus.setAttribute('cy', hubY.toFixed(1));
+        nexus.setAttribute('r', String(Math.min(110, cRect.width * 0.2)));
+        nexus.setAttribute('fill', 'url(#strat-nexus-glow)');
+        linkSvg.appendChild(nexus);
+
+        impDefs.forEach((def, gi) => {
+          const el = stage.querySelector(def.sel);
+          if (!el) return;
+          const r = el.getBoundingClientRect();
+          const x1 = r.right - sRect.left;
+          const yBase = r.top + r.height * 0.5 - sRect.top;
+          const dx = Math.max(60, (hubX - x1) * 0.56);
+          def.strands.forEach(([yOff, color], si) => {
+            const y1 = yBase + yOff;
+            const y2 = hubY + def.hubOffset + yOff * 0.35;
+            const d = 'M ' + x1.toFixed(1) + ' ' + y1.toFixed(1) +
+              ' C ' + (x1 + dx).toFixed(1) + ' ' + y1.toFixed(1) +
+              ', ' + (hubX - dx * 0.72).toFixed(1) + ' ' + y2.toFixed(1) +
+              ', ' + hubX.toFixed(1) + ' ' + y2.toFixed(1);
+            addFlowPath(d, color, -(gi * 0.28 + si * 0.16));
+          });
+        });
+
+        outDefs.forEach((def, oi) => {
+          const el = stage.querySelector(def.sel);
+          if (!el) return;
+          const r = el.getBoundingClientRect();
+          const x2 = r.left - sRect.left;
+          const y2 = r.top + r.height * 0.5 - sRect.top;
+          const y1 = hubY + def.hubOffset;
+          const dx = Math.max(60, (x2 - hubX) * 0.54);
+          const d1 = 'M ' + hubX.toFixed(1) + ' ' + y1.toFixed(1) +
+            ' C ' + (hubX + dx * 0.72).toFixed(1) + ' ' + y1.toFixed(1) +
+            ', ' + (x2 - dx).toFixed(1) + ' ' + y2.toFixed(1) +
+            ', ' + x2.toFixed(1) + ' ' + y2.toFixed(1);
+          addFlowPath(d1, def.color, -(oi * 0.19));
+
+          const y1b = y1 + (oi % 2 === 0 ? 4 : -4);
+          const y2b = y2 + (oi % 2 === 0 ? 5 : -5);
+          const d2 = 'M ' + hubX.toFixed(1) + ' ' + y1b.toFixed(1) +
+            ' C ' + (hubX + dx * 0.68).toFixed(1) + ' ' + y1b.toFixed(1) +
+            ', ' + (x2 - dx * 0.92).toFixed(1) + ' ' + y2b.toFixed(1) +
+            ', ' + x2.toFixed(1) + ' ' + y2b.toFixed(1);
+          addFlowPath(d2, def.accent, -(oi * 0.19 + 0.45));
+        });
+      }
+
+      // Dynamic holographic laser beam from the VR avatar headset onto the hovered block/circle.
+      let beamSvg = null, beamCone = null, beamGlow = null, beamCore = null, beamPulse = null;
+      let beamSrcHalo = null, beamDstHalo = null, beamDstDot = null;
+      let beamGrad = null, beamConeGrad = null, beamSrcGrad = null, beamDstGrad = null;
+      let beamTarget = null, beamRaf = null, beamInit = false;
+      let sx = 0, sy = 0, tx = 0, ty = 0, cx = 0, cy = 0;
+
+      function mk(tag, attrs) {
+        const el = document.createElementNS(SVG_NS, tag);
+        Object.keys(attrs || {}).forEach((k) => el.setAttribute(k, String(attrs[k])));
+        return el;
+      }
+
+      function ensureBeam() {
+        if (beamSvg || !vrWorld || !vrAvatar) return beamSvg;
+        beamSvg = mk('svg', { class: 'vr-beam-layer', 'aria-hidden': 'true' });
+        const defs = mk('defs');
+        beamGrad = mk('linearGradient', { id: 'strat-beam-grad', gradientUnits: 'userSpaceOnUse' });
+        beamGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.94' }),
+          mk('stop', { offset: '40%', 'stop-color': '#ff6242', 'stop-opacity': '0.88' }),
+          mk('stop', { offset: '100%', 'stop-color': '#ffffff', 'stop-opacity': '0.94' })
+        );
+        beamConeGrad = mk('linearGradient', { id: 'strat-beam-cone', gradientUnits: 'userSpaceOnUse' });
+        beamConeGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#ff6242', 'stop-opacity': '0.28' }),
+          mk('stop', { offset: '65%', 'stop-color': '#ff6242', 'stop-opacity': '0.13' }),
+          mk('stop', { offset: '100%', 'stop-color': '#ff6242', 'stop-opacity': '0.02' })
+        );
+        beamSrcGrad = mk('radialGradient', { id: 'strat-beam-src' });
+        beamSrcGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.95' }),
+          mk('stop', { offset: '45%', 'stop-color': '#ff6242', 'stop-opacity': '0.52' }),
+          mk('stop', { offset: '100%', 'stop-color': '#ff6242', 'stop-opacity': '0' })
+        );
+        beamDstGrad = mk('radialGradient', { id: 'strat-beam-dst' });
+        beamDstGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.94' }),
+          mk('stop', { offset: '40%', 'stop-color': '#ff6242', 'stop-opacity': '0.52' }),
+          mk('stop', { offset: '100%', 'stop-color': '#ff6242', 'stop-opacity': '0' })
+        );
+        const blur = mk('filter', { id: 'strat-beam-blur', x: '-40%', y: '-40%', width: '180%', height: '180%' });
+        blur.append(mk('feGaussianBlur', { stdDeviation: '3.8' }));
+        defs.append(beamGrad, beamConeGrad, beamSrcGrad, beamDstGrad, blur);
+
+        beamCone = mk('polygon', { fill: 'url(#strat-beam-cone)' });
+        beamGlow = mk('line', { stroke: 'url(#strat-beam-grad)', 'stroke-width': '7', 'stroke-linecap': 'round', filter: 'url(#strat-beam-blur)', opacity: '0.76' });
+        beamCore = mk('line', { stroke: 'url(#strat-beam-grad)', 'stroke-width': '2', 'stroke-linecap': 'round', opacity: '0.95' });
+        beamPulse = mk('line', { class: 'vr-beam-pulse', stroke: '#ffffff', 'stroke-width': '2.6', 'stroke-linecap': 'round', opacity: '0.9' });
+        beamSrcHalo = mk('circle', { r: '18', fill: 'url(#strat-beam-src)' });
+        beamDstHalo = mk('circle', { r: '26', fill: 'url(#strat-beam-dst)' });
+        beamDstDot = mk('circle', { r: '3.2', fill: '#ffffff' });
+
+        beamSvg.append(defs, beamCone, beamGlow, beamCore, beamPulse, beamSrcHalo, beamDstHalo, beamDstDot);
+        vrWorld.appendChild(beamSvg);
+        return beamSvg;
+      }
+
+      function setBeamColor(accent) {
+        beamGrad.children[1].setAttribute('stop-color', accent);
+        [0, 1, 2].forEach((i) => beamConeGrad.children[i].setAttribute('stop-color', accent));
+        [1, 2].forEach((i) => {
+          beamSrcGrad.children[i].setAttribute('stop-color', accent);
+          beamDstGrad.children[i].setAttribute('stop-color', accent);
+        });
+      }
+
+      function measure(el) {
+        const w = vrWorld.getBoundingClientRect();
+        const a = vrAvatar.getBoundingClientRect();
+        const t = el.getBoundingClientRect();
+        sx = a.left + a.width * 0.5 - w.left;
+        sy = a.top + a.height * 0.28 - w.top;
+        tx = t.left + t.width * 0.5 - w.left;
+        ty = t.top + t.height * 0.5 - w.top;
+        beamSvg.setAttribute('viewBox', '0 0 ' + Math.max(1, w.width) + ' ' + Math.max(1, w.height));
+      }
+
+      function paint(x, y) {
+        const dx = x - sx, dy = y - sy;
+        const len = Math.hypot(dx, dy) || 1;
+        const nx = -dy / len, ny = dx / len;
+        beamCone.setAttribute('points',
+          (sx + nx * 5).toFixed(1) + ',' + (sy + ny * 5).toFixed(1) + ' ' +
+          (sx - nx * 5).toFixed(1) + ',' + (sy - ny * 5).toFixed(1) + ' ' +
+          (x - nx * 32).toFixed(1) + ',' + (y - ny * 32).toFixed(1) + ' ' +
+          (x + nx * 32).toFixed(1) + ',' + (y + ny * 32).toFixed(1)
+        );
+        [beamGrad, beamConeGrad].forEach((g) => {
+          g.setAttribute('x1', sx.toFixed(1));
+          g.setAttribute('y1', sy.toFixed(1));
+          g.setAttribute('x2', x.toFixed(1));
+          g.setAttribute('y2', y.toFixed(1));
+        });
+        [beamGlow, beamCore, beamPulse].forEach((l) => {
+          l.setAttribute('x1', sx.toFixed(1));
+          l.setAttribute('y1', sy.toFixed(1));
+          l.setAttribute('x2', x.toFixed(1));
+          l.setAttribute('y2', y.toFixed(1));
+        });
+        beamSrcHalo.setAttribute('cx', sx.toFixed(1));
+        beamSrcHalo.setAttribute('cy', sy.toFixed(1));
+        beamDstHalo.setAttribute('cx', x.toFixed(1));
+        beamDstHalo.setAttribute('cy', y.toFixed(1));
+        beamDstDot.setAttribute('cx', x.toFixed(1));
+        beamDstDot.setAttribute('cy', y.toFixed(1));
+      }
+
+      function step() {
+        if (!beamTarget) { beamRaf = null; return; }
+        measure(beamTarget);
+        const ease = motionOff() ? 1 : 0.24;
+        cx += (tx - cx) * ease;
+        cy += (ty - cy) * ease;
+        paint(cx, cy);
+        if (Math.hypot(tx - cx, ty - cy) > 0.6) {
+          beamRaf = requestAnimationFrame(step);
+        } else {
+          cx = tx; cy = ty;
+          paint(cx, cy);
+          beamRaf = null;
+        }
+      }
+
+      function showBeam(el) {
+        if (!ensureBeam()) return;
+        beamTarget = el;
+        setBeamColor(el.dataset.beamAccent || '#3d9be6');
+        measure(el);
+        if (!beamInit || motionOff()) {
+          cx = tx; cy = ty; beamInit = true;
+        }
+        paint(cx, cy);
+        beamSvg.dataset.active = 'true';
+        if (beamRaf === null && !motionOff()) {
+          beamRaf = requestAnimationFrame(step);
+        }
+      }
+
+      function hideBeam() {
+        beamTarget = null;
+        if (beamRaf !== null) {
+          cancelAnimationFrame(beamRaf);
+          beamRaf = null;
+        }
+        if (beamSvg) beamSvg.dataset.active = 'false';
+      }
+
+      targets.forEach((el) => {
+        el.addEventListener('pointerenter', (event) => {
+          if (event.pointerType === 'mouse') showBeam(el);
+        });
+        el.addEventListener('pointerleave', (event) => {
+          if (event.pointerType === 'mouse' && beamTarget === el) hideBeam();
+        });
+        el.addEventListener('focus', () => {
+          if (el.matches(':focus-visible')) showBeam(el);
+        });
+        el.addEventListener('blur', () => {
+          if (beamTarget === el) hideBeam();
+        });
+      });
+
+      let resizeTimer = null;
+      window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(drawLinks, 80);
+        if (beamTarget) {
+          measure(beamTarget);
+          paint(cx, cy);
+        }
+      });
+
+      requestAnimationFrame(() => {
+        drawLinks();
+        setTimeout(drawLinks, 220);
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -4,58 +4,449 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Enterprise AI Maturity · Moini</title>
-  <link rel="stylesheet" href="../assets/planet-page.css">
+  <link rel="stylesheet" href="../assets/planet-page.css?v=20261227">
 </head>
 <body data-slug="enterprise-ai-maturity" data-topic="Enterprise AI Maturity">
-  <section class="vr-world" id="vr-world" data-open="true" data-detail="false" style="--vr-accent:#bb9bf0" aria-label="Enterprise AI Maturity workspace">
+  <section class="vr-world vr-world-maturity" id="vr-world" data-open="true" data-detail="false" style="--vr-accent:#bb9bf0" aria-label="Enterprise AI Maturity workspace">
     <div class="vr-floor" aria-hidden="true"></div>
     <div class="vr-screen" id="vr-screen">
       <header class="vr-toolbar">
         <a class="vr-back" id="vr-back" href="../index.html?return=enterprise-ai-maturity">&larr; Return to planets</a>
-        <h1 class="vr-heading" id="vr-heading">Enterprise AI Maturity</h1>
+        <div class="vr-heading-group">
+          <span class="vr-eyebrow">AI Enterprise Maturity Model</span>
+          <h1 class="vr-heading" id="vr-heading">Enterprise AI Maturity</h1>
+          <p class="vr-subtitle">From experimentation to AI-first enterprise</p>
+        </div>
         <span class="vr-topic-index" id="vr-topic-index">Topic 2 / 10</span>
       </header>
       <div class="vr-divider" aria-hidden="true"></div>
-      <div class="vr-panels" id="vr-panels" aria-label="Topic options">
-    <div class="vr-panel">
-      <button type="button" class="vr-tile" style="--tile-glow:#2c5970" data-question="Is there executive ownership of measurable AI outcomes?">
-        <span class="vr-tile-title">Leadership and vision</span>
-        <span class="vr-tile-desc">Assess whether AI priorities are connected to strategic business goals.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-      <button type="button" class="vr-tile" style="--tile-glow:#4f437d" data-question="Which critical data gaps would prevent dependable AI decisions?">
-        <span class="vr-tile-title">Data readiness</span>
-        <span class="vr-tile-desc">Review data quality, access, governance and availability.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-    </div>
-    <div class="vr-panel">
-      <button type="button" class="vr-tile" style="--tile-glow:#366872" data-question="Can the organization deploy and operate AI workloads consistently?">
-        <span class="vr-tile-title">Technology foundations</span>
-        <span class="vr-tile-desc">Assess platform, integration, cloud and model readiness.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-      <button type="button" class="vr-tile" style="--tile-glow:#245d58" data-question="Which controls must become part of the engineering lifecycle?">
-        <span class="vr-tile-title">Risk and governance</span>
-        <span class="vr-tile-desc">Explore controls for privacy, safety, model risk and accountability.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-    </div>
-    <div class="vr-panel">
-      <button type="button" class="vr-tile" style="--tile-glow:#66516e" data-question="Where are the largest gaps between technical capability and adoption?">
-        <span class="vr-tile-title">Talent and adoption</span>
-        <span class="vr-tile-desc">Assess capabilities, ways of working and user readiness.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-      <button type="button" class="vr-tile" style="--tile-glow:#4c6490" data-question="What must be improved first to unlock the next level of value?">
-        <span class="vr-tile-title">Maturity roadmap</span>
-        <span class="vr-tile-desc">Convert maturity findings into sequenced improvement initiatives.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-    </div>
+
+      <div class="vr-panels vr-maturity-stage" id="vr-panels" aria-label="Enterprise AI Maturity levels">
+        <div class="vr-maturity-canvas">
+          <svg class="vr-maturity-svg" id="maturity-svg" viewBox="0 0 1000 472" role="img" aria-label="Six-level semicircular AI Enterprise Maturity Model from Level 1 AI Curious Organization to Level 6 AI Native Organization">
+            <defs>
+              <!-- Wedge fills: cool slate navy -> teal cyan -> crimson -> burnt orange-red -->
+              <linearGradient id="mat-fill-1" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#1c2a3f" stop-opacity=".95"/>
+                <stop offset="100%" stop-color="#0e1726" stop-opacity=".96"/>
+              </linearGradient>
+              <linearGradient id="mat-fill-2" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#173042" stop-opacity=".95"/>
+                <stop offset="100%" stop-color="#0b1a29" stop-opacity=".96"/>
+              </linearGradient>
+              <linearGradient id="mat-fill-3" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#123a49" stop-opacity=".96"/>
+                <stop offset="100%" stop-color="#09212f" stop-opacity=".96"/>
+              </linearGradient>
+              <linearGradient id="mat-fill-4" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#103647" stop-opacity=".96"/>
+                <stop offset="100%" stop-color="#081e2d" stop-opacity=".96"/>
+              </linearGradient>
+              <linearGradient id="mat-fill-5" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#4e1a16" stop-opacity=".96"/>
+                <stop offset="100%" stop-color="#290d0b" stop-opacity=".96"/>
+              </linearGradient>
+              <linearGradient id="mat-fill-6" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#681f13" stop-opacity=".96"/>
+                <stop offset="100%" stop-color="#330d08" stop-opacity=".96"/>
+              </linearGradient>
+
+              <!-- Outer dashed arc arrow gradient -->
+              <linearGradient id="mat-arrow-grad" x1="0%" y1="100%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#5d728a" stop-opacity=".28"/>
+                <stop offset="16%" stop-color="#ff5e3a" stop-opacity=".88"/>
+                <stop offset="50%" stop-color="#ff5533" stop-opacity="1"/>
+                <stop offset="100%" stop-color="#ff4926" stop-opacity="1"/>
+              </linearGradient>
+
+              <!-- Inner rainbow progress ring gradient -->
+              <linearGradient id="mat-inner-grad" x1="0%" y1="50%" x2="100%" y2="50%">
+                <stop offset="0%" stop-color="#283d54" stop-opacity=".5"/>
+                <stop offset="28%" stop-color="#32a8c2" stop-opacity=".8"/>
+                <stop offset="50%" stop-color="#2bf2fa" stop-opacity="1"/>
+                <stop offset="72%" stop-color="#3b82f6" stop-opacity=".75"/>
+                <stop offset="100%" stop-color="#ff5733" stop-opacity=".85"/>
+              </linearGradient>
+
+              <!-- Inner purple dashed ring -->
+              <linearGradient id="mat-purple-grad" x1="0%" y1="50%" x2="100%" y2="50%">
+                <stop offset="0%" stop-color="#3e2a70" stop-opacity=".45"/>
+                <stop offset="50%" stop-color="#8b5cf6" stop-opacity=".85"/>
+                <stop offset="100%" stop-color="#5c2f8e" stop-opacity=".5"/>
+              </linearGradient>
+
+              <filter id="mat-glow-soft" x="-25%" y="-25%" width="150%" height="150%">
+                <feGaussianBlur stdDeviation="4" result="blur"/>
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+
+              <filter id="mat-glow-dot" x="-120%" y="-120%" width="340%" height="340%">
+                <feGaussianBlur stdDeviation="3.2" result="blur"/>
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+
+              <!-- Curved text path above dashed arc -->
+              <path id="mat-text-arc" d="M 246.37 123.33 A 412 412 0 0 1 753.63 123.33"/>
+            </defs>
+
+            <!-- Outer progression arc (dashed orange-red arrow) -->
+            <g aria-hidden="true">
+              <path d="M 116.06 441.30 A 384 384 0 0 1 883.40 426.56" fill="none" stroke="url(#mat-arrow-grad)" stroke-width="3.2" stroke-dasharray="9 8" stroke-linecap="round" class="vr-arrow-dash"/>
+              <!-- Glowing progress nodes along the arc -->
+              <circle cx="124.4" cy="368.2" r="2.6" fill="#ff9e85" opacity=".75" filter="url(#mat-glow-dot)"/>
+              <circle cx="160.9" cy="267.7" r="3.6" fill="#ffffff" opacity=".92" filter="url(#mat-glow-dot)"/>
+              <circle cx="233.3" cy="171.8" r="4.2" fill="#ffffff" filter="url(#mat-glow-dot)"/>
+              <circle cx="343.8" cy="97.2" r="3.8" fill="#ffffff" opacity=".95" filter="url(#mat-glow-dot)"/>
+              <circle cx="500.0" cy="64.0" r="3.2" fill="#ffd4c9" opacity=".88" filter="url(#mat-glow-dot)"/>
+              <circle cx="643.8" cy="92.0" r="4.2" fill="#ffffff" filter="url(#mat-glow-dot)"/>
+              <circle cx="756.9" cy="162.6" r="3.6" fill="#ffffff" opacity=".94" filter="url(#mat-glow-dot)"/>
+              <circle cx="839.1" cy="267.7" r="4.0" fill="#ffffff" filter="url(#mat-glow-dot)"/>
+              <circle cx="875.6" cy="368.2" r="3.8" fill="#ffffff" filter="url(#mat-glow-dot)"/>
+              <!-- Arrowhead -->
+              <polygon points="884.0,446.7 873.0,420.5 892.5,421.8" fill="#ff5430" filter="url(#mat-glow-soft)"/>
+              <circle cx="884.6" cy="461.0" r="3.4" fill="#ff6b47" filter="url(#mat-glow-dot)"/>
+              <!-- Curved label -->
+              <text class="vr-arc-text" fill="#d8e5f2" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="5">
+                <textPath href="#mat-text-arc" startOffset="50%" text-anchor="middle">INCREASING AI MATURITY</textPath>
+              </text>
+            </g>
+
+            <!-- Concentric inner rings & subtle baseline -->
+            <g aria-hidden="true">
+              <line x1="120" y1="448" x2="880" y2="448" stroke="#3c567066" stroke-width="1"/>
+              <path d="M 319.03 444.84 A 181 181 0 0 1 680.97 444.84" fill="none" stroke="url(#mat-inner-grad)" stroke-width="3" filter="url(#mat-glow-soft)"/>
+              <path d="M 334.03 445.10 A 166 166 0 0 1 665.97 445.10" fill="none" stroke="#476c8c66" stroke-width="1.4" stroke-dasharray="4 7"/>
+              <path d="M 352.02 445.42 A 148 148 0 0 1 647.98 445.42" fill="none" stroke="#2c9ab066" stroke-width="1.8" stroke-dasharray="6 9"/>
+              <path d="M 374.02 445.80 A 126 126 0 0 1 625.98 445.80" fill="none" stroke="url(#mat-purple-grad)" stroke-width="1.8" stroke-dasharray="10 10"/>
+            </g>
+
+            <!-- 6 Interactive Rainbow Wedges -->
+            <!-- Level 1: AI Curious Organization -->
+            <g class="vr-arc-wedge" role="button" tabindex="0" data-level="1" style="--wedge-glow:#6d8bb0" aria-label="Level 1: AI Curious Organization">
+              <path class="vr-wedge-shape" d="M 148.02 444.31 A 352 352 0 0 1 192.58 276.54 L 328.82 352.53 A 196 196 0 0 0 304.01 445.95 Z" fill="url(#mat-fill-1)" stroke="#5c728d" stroke-width="1.6"/>
+              <g class="vr-wedge-icon" transform="translate(226 359)" fill="none" stroke="#e4eef8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="-2" cy="-2" r="9.5"/>
+                <path d="M5.2 5.2l6.2 6.2"/>
+                <path d="M-4.6 -4.6a2.8 2.8 0 0 1 5.3 1.1c0 1.8-2.6 2.2-2.6 4.2" stroke-width="1.8"/>
+                <circle cx="-2" cy="3.6" r=".8" fill="#e4eef8" stroke="none"/>
+              </g>
+              <g class="vr-wedge-label" text-anchor="middle" fill="#eef5fc" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">
+                <text x="226" y="395">AI Curious</text>
+                <text x="226" y="413">Organization</text>
+              </g>
+              <g class="vr-wedge-badge">
+                <circle cx="310.6" cy="397.7" r="16.5" fill="#f3f7fb" stroke="#5c728d" stroke-width="2.6"/>
+                <text x="310.6" y="403.2" text-anchor="middle" fill="#0f1c2d" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800">1</text>
+              </g>
+            </g>
+
+            <!-- Level 2: AI Assisted Organization -->
+            <g class="vr-arc-wedge" role="button" tabindex="0" data-level="2" style="--wedge-glow:#5ea1b8" aria-label="Level 2: AI Assisted Organization">
+              <path class="vr-wedge-shape" d="M 197.18 268.55 A 352 352 0 0 1 319.76 145.65 L 399.64 279.64 A 196 196 0 0 0 331.38 348.08 Z" fill="url(#mat-fill-2)" stroke="#558294" stroke-width="1.6"/>
+              <g class="vr-wedge-icon" transform="translate(298 227)" fill="none" stroke="#e4f2f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M-11 -9h22a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H-3l-6 5v-5h-2a2 2 0 0 1-2-2V-7a2 2 0 0 1 2-2Z"/>
+                <path d="M-6 -2.5h12M-6 2.5h7.5"/>
+              </g>
+              <g class="vr-wedge-label" text-anchor="middle" fill="#eef5fc" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">
+                <text x="298" y="262">AI Assisted</text>
+                <text x="298" y="280">Organization</text>
+              </g>
+              <g class="vr-wedge-badge">
+                <circle cx="361.2" cy="309.6" r="16.5" fill="#f3f7fb" stroke="#4d7e91" stroke-width="2.6"/>
+                <text x="361.2" y="315.1" text-anchor="middle" fill="#0f1c2d" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800">2</text>
+              </g>
+            </g>
+
+            <!-- Level 3: AI Enabled Organization -->
+            <g class="vr-arc-wedge" role="button" tabindex="0" data-level="3" style="--wedge-glow:#35d2e3" aria-label="Level 3: AI Enabled Organization">
+              <path class="vr-wedge-shape" d="M 327.74 141.03 A 352 352 0 0 1 495.39 96.03 L 497.43 252.02 A 196 196 0 0 0 404.08 277.07 Z" fill="url(#mat-fill-3)" stroke="#3898aa" stroke-width="1.8"/>
+              <g class="vr-wedge-icon" transform="translate(429 152)" fill="none" stroke="#e4fbff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="0" cy="0" r="4.8"/>
+                <path d="M0 -11.5v3M0 8.5v3M-11.5 0h3M8.5 0h3M-8.1 -8.1l2.1 2.1M6 6l2.1 2.1M8.1 -8.1l-2.1 2.1M-6 6l-2.1 2.1"/>
+                <circle cx="0" cy="0" r="8.6" stroke-dasharray="3.2 3.2" stroke-width="1.8"/>
+              </g>
+              <g class="vr-wedge-label" text-anchor="middle" fill="#eefaff" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">
+                <text x="429" y="187">AI Enabled</text>
+                <text x="429" y="205">Organization</text>
+              </g>
+              <g class="vr-wedge-badge">
+                <circle cx="449.2" cy="258.7" r="16.5" fill="#f3f7fb" stroke="#36a0b3" stroke-width="2.6"/>
+                <text x="449.2" y="264.2" text-anchor="middle" fill="#0d222e" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800">3</text>
+              </g>
+            </g>
+
+            <!-- Level 4: AI Integrated Organization -->
+            <g class="vr-arc-wedge" role="button" tabindex="0" data-level="4" style="--wedge-glow:#37c8d9" aria-label="Level 4: AI Integrated Organization">
+              <path class="vr-wedge-shape" d="M 504.61 96.03 A 352 352 0 0 1 672.26 141.03 L 595.92 277.07 A 196 196 0 0 0 502.57 252.02 Z" fill="url(#mat-fill-4)" stroke="#358f9f" stroke-width="1.8"/>
+              <g class="vr-wedge-icon" transform="translate(571 152)" fill="none" stroke="#e4fbff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="-11.5" y="-10" width="8" height="7" rx="1.5"/>
+                <rect x="3.5" y="-10" width="8" height="7" rx="1.5"/>
+                <rect x="-4" y="4" width="8" height="7" rx="1.5"/>
+                <path d="M-7.5 -3v4h15v-4M0 1v3"/>
+              </g>
+              <g class="vr-wedge-label" text-anchor="middle" fill="#eefaff" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">
+                <text x="571" y="187">AI Integrated</text>
+                <text x="571" y="205">Organization</text>
+              </g>
+              <g class="vr-wedge-badge">
+                <circle cx="550.8" cy="258.7" r="16.5" fill="#f3f7fb" stroke="#368f9e" stroke-width="2.6"/>
+                <text x="550.8" y="264.2" text-anchor="middle" fill="#0d222e" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800">4</text>
+              </g>
+            </g>
+
+            <!-- Level 5: AI Agentic Organization -->
+            <g class="vr-arc-wedge" role="button" tabindex="0" data-level="5" style="--wedge-glow:#f05a3c" aria-label="Level 5: AI Agentic Organization">
+              <path class="vr-wedge-shape" d="M 680.24 145.65 A 352 352 0 0 1 802.82 268.55 L 668.62 348.08 A 196 196 0 0 0 600.36 279.64 Z" fill="url(#mat-fill-5)" stroke="#d95439" stroke-width="1.8"/>
+              <g class="vr-wedge-icon" transform="translate(702 227)" fill="none" stroke="#fff0ec" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M0 -11.5v4.5M-3.5 -11.5h7"/>
+                <rect x="-10" y="-7" width="20" height="14" rx="3.5"/>
+                <circle cx="-4" cy="-1" r="1.4" fill="#fff0ec" stroke="none"/>
+                <circle cx="4" cy="-1" r="1.4" fill="#fff0ec" stroke="none"/>
+                <path d="M-4 3.5h8M-12.5 -1v4M12.5 -1v4"/>
+              </g>
+              <g class="vr-wedge-label" text-anchor="middle" fill="#fff5f2" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">
+                <text x="702" y="262">AI Agentic</text>
+                <text x="702" y="280">Organization</text>
+              </g>
+              <g class="vr-wedge-badge">
+                <circle cx="638.8" cy="309.6" r="16.5" fill="#fff7f5" stroke="#e05336" stroke-width="2.6"/>
+                <text x="638.8" y="315.1" text-anchor="middle" fill="#2c100b" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800">5</text>
+              </g>
+            </g>
+
+            <!-- Level 6: AI Native Organization -->
+            <g class="vr-arc-wedge" role="button" tabindex="0" data-level="6" style="--wedge-glow:#ff5c38" aria-label="Level 6: AI Native Organization">
+              <path class="vr-wedge-shape" d="M 807.42 276.54 A 352 352 0 0 1 851.98 444.31 L 695.99 445.95 A 196 196 0 0 0 671.18 352.53 Z" fill="url(#mat-fill-6)" stroke="#f05332" stroke-width="2"/>
+              <g class="vr-wedge-icon" transform="translate(774 359)" fill="none" stroke="#fff0ec" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="0" cy="0" r="10.5"/>
+                <ellipse cx="0" cy="0" rx="10.5" ry="4.4"/>
+                <ellipse cx="0" cy="0" rx="4.4" ry="10.5"/>
+                <circle cx="0" cy="0" r="2.2" fill="#fff0ec" stroke="none"/>
+              </g>
+              <g class="vr-wedge-label" text-anchor="middle" fill="#fff5f2" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">
+                <text x="774" y="395">AI Native</text>
+                <text x="774" y="413">Organization</text>
+              </g>
+              <g class="vr-wedge-badge">
+                <circle cx="689.4" cy="397.7" r="16.5" fill="#fff7f5" stroke="#ff5633" stroke-width="2.8"/>
+                <text x="689.4" y="403.2" text-anchor="middle" fill="#2c100b" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800">6</text>
+              </g>
+            </g>
+
+            <!-- Center Hub: dynamic hover preview & idle prompt -->
+            <g id="mat-hub" aria-live="polite" pointer-events="none">
+              <circle class="vr-hub-ring" id="mat-hub-ring" cx="500" cy="342" r="30" fill="#182334" stroke="#3c4f69" stroke-width="1.5"/>
+              <g id="mat-hub-icon" transform="translate(500 342)" fill="none" stroke="#7d92ab" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="-2" cy="-2" r="10"/>
+                <path d="M5.6 5.6l6.8 6.8"/>
+                <path d="M-4.8 -4.8a3 3 0 0 1 5.6 1.2c0 1.9-2.8 2.3-2.8 4.4" stroke-width="2"/>
+                <circle cx="-2" cy="4.1" r=".9" fill="#7d92ab" stroke="none"/>
+              </g>
+              <text class="vr-hub-eyebrow" id="mat-hub-eyebrow" x="500" y="393" text-anchor="middle" fill="#7ee3f5" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.8" style="display:none"></text>
+              <text class="vr-hub-title" id="mat-hub-title" x="500" y="409" text-anchor="middle" fill="#d4e0ec" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800">Select Level</text>
+              <text class="vr-hub-hint" id="mat-hub-hint" x="500" y="431" text-anchor="middle" fill="#7c97ae" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500">Click any level to explore</text>
+            </g>
+          </svg>
+
+          <!-- Corner stage pills matching the model arc -->
+          <div class="vr-maturity-pills">
+            <button type="button" class="vr-pill vr-pill-start" data-open-level="1"><strong>START</strong> / Experimenting</button>
+            <button type="button" class="vr-pill vr-pill-end" data-open-level="6">AI-First Enterprise</button>
+          </div>
+          <p class="vr-maturity-footnote">Select any arc level to inspect capabilities, governance &amp; next steps</p>
+        </div>
+
+        <!-- Mobile / portrait quick-select cards below the arc -->
+        <div class="vr-maturity-cards" aria-label="Maturity level shortcuts">
+          <button type="button" class="vr-maturity-card" data-open-level="1" style="--card-accent:#5c728d">
+            <span class="vr-maturity-card-num">1</span>
+            <span class="vr-maturity-card-title">AI Curious Organization</span>
+          </button>
+          <button type="button" class="vr-maturity-card" data-open-level="2" style="--card-accent:#4d7e91">
+            <span class="vr-maturity-card-num">2</span>
+            <span class="vr-maturity-card-title">AI Assisted Organization</span>
+          </button>
+          <button type="button" class="vr-maturity-card" data-open-level="3" style="--card-accent:#36a0b3">
+            <span class="vr-maturity-card-num">3</span>
+            <span class="vr-maturity-card-title">AI Enabled Organization</span>
+          </button>
+          <button type="button" class="vr-maturity-card" data-open-level="4" style="--card-accent:#368f9e">
+            <span class="vr-maturity-card-num">4</span>
+            <span class="vr-maturity-card-title">AI Integrated Organization</span>
+          </button>
+          <button type="button" class="vr-maturity-card" data-open-level="5" style="--card-accent:#e05336">
+            <span class="vr-maturity-card-num">5</span>
+            <span class="vr-maturity-card-title">AI Agentic Organization</span>
+          </button>
+          <button type="button" class="vr-maturity-card" data-open-level="6" style="--card-accent:#ff5633">
+            <span class="vr-maturity-card-num">6</span>
+            <span class="vr-maturity-card-title">AI Native Organization</span>
+          </button>
+        </div>
       </div>
+
+      <!-- Structured level details (used when a wedge, pill, or card is selected) -->
+      <div id="maturity-level-data" hidden>
+        <template data-level="1" data-accent="#6d8bb0" data-short="AI Curious" data-title="AI Curious Organization" data-desc="Early exploration, informal awareness, and pockets of ad-hoc AI experimentation across individuals and teams." data-question="Is there executive curiosity and a safe sandbox to explore where AI can solve meaningful business problems?">
+          <div class="vr-maturity-grid">
+            <div class="vr-maturity-mini">
+              <strong>Key Characteristics</strong>
+              <ul>
+                <li>Isolated experiments with public AI tools</li>
+                <li>No formal AI strategy, budget, or shared platform</li>
+                <li>Curiosity driven by enthusiasts and early adopters</li>
+              </ul>
+            </div>
+            <div class="vr-maturity-mini">
+              <strong>Focus Areas</strong>
+              <ul>
+                <li><strong>Leadership &amp; vision:</strong> Align curiosity with real business friction</li>
+                <li><strong>AI literacy:</strong> Build shared baseline fluency for leaders and staff</li>
+                <li><strong>Basic guardrails:</strong> Clarify what data may never enter public tools</li>
+              </ul>
+            </div>
+            <div class="vr-maturity-mini">
+              <strong>Unlocking Level 2</strong>
+              <p>Establish light acceptable-use guidance, nominate team champions, and capture repeatable productivity wins instead of one-off demos.</p>
+            </div>
+          </div>
+        </template>
+
+        <template data-level="2" data-accent="#5ea1b8" data-short="AI Assisted" data-title="AI Assisted Organization" data-desc="Teams adopt approved copilots and assistants to accelerate drafting, research, coding, and daily operational tasks." data-question="Which productivity gains are repeatable, and how are safe usage habits scaled across teams?">
+          <div class="vr-maturity-grid">
+            <div class="vr-maturity-mini">
+              <strong>Key Characteristics</strong>
+              <ul>
+                <li>Enterprise-approved AI assistants and copilots in use</li>
+                <li>Human-in-the-loop review on every output</li>
+                <li>Efficiency gains measured mainly at individual level</li>
+              </ul>
+            </div>
+            <div class="vr-maturity-mini">
+              <strong>Focus Areas</strong>
+              <ul>
+                <li><strong>Talent &amp; adoption:</strong> Role-specific training and prompt playbooks</li>
+                <li><strong>Policy &amp; privacy:</strong> SSO, data retention controls, and IP rules</li>
+                <li><strong>Use-case intake:</strong> Triage ideas by value, feasibility, and risk</li>
+              </ul>
+            </div>
+            <div class="vr-maturity-mini">
+              <strong>Unlocking Level 3</strong>
+              <p>Move beyond personal copilots by preparing governed enterprise data, shared evaluation practices, and reusable platform foundations.</p>
+            </div>
+          </div>
+        </template>
+
+        <template data-level="3" data-accent="#35d2e3" data-short="AI Enabled" data-title="AI Enabled Organization" data-desc="Standardized platforms, governed data pipelines, and repeatable AI engineering workflows operate across business functions." data-question="Can the organization build, evaluate, deploy, and monitor AI workloads consistently on trusted data?">
+          <div class="vr-maturity-grid">
+            <div class="vr-maturity-mini">
+              <strong>Key Characteristics</strong>
+              <ul>
+                <li>Shared model gateway, vector/RAG stacks, and CI/CD for AI</li>
+                <li>Defined data ownership, lineage, and quality SLAs</li>
+                <li>Repeatable evaluation benchmarks before production rollout</li>
+              </ul>
+            </div>
+            <div class="vr-maturity-mini">
+              <strong>Focus Areas</strong>
+              <ul>
+                <li><strong>Data readiness:</strong> Resolve quality, access, and freshness gaps</li>
+                <li><strong>Technology foundations:</strong> Observability, cost control, and fallback paths</li>
+                <li><strong>Operating rhythm:</strong> Clear handoffs between product, data, and security</li>
+              </ul>
+            </div>
+            <div class="vr-maturity-mini">
+              <strong>Unlocking Level 4</strong>
+              <p>Connect platform capabilities directly into core business processes and customer journeys with accountable KPI ownership.</p>
+            </div>
+          </div>
+        </template>
+
+        <template data-level="4" data-accent="#37c8d9" data-short="AI Integrated" data-title="AI Integrated Organization" data-desc="AI is embedded directly into core products, operational workflows, and enterprise decision loops with measurable ROI." data-question="Are risk, governance, and outcome metrics built directly into the delivery and operations lifecycle?">
+          <div class="vr-maturity-grid">
+            <div class="vr-maturity-mini">
+              <strong>Key Characteristics</strong>
+              <ul>
+                <li>AI powers production workflows, pricing, service, and engineering</li>
+                <li>Cross-functional pods own measurable business outcomes</li>
+                <li>Continuous drift, safety, latency, and ROI telemetry</li>
+              </ul>
+            </div>
+            <div class="vr-maturity-mini">
+              <strong>Focus Areas</strong>
+              <ul>
+                <li><strong>Risk &amp; governance:</strong> Automated policy gates, audits, and red-teaming</li>
+                <li><strong>Value tracking:</strong> Link model quality directly to revenue or cycle time</li>
+                <li><strong>Change management:</strong> Redesign roles around AI-augmented decisions</li>
+              </ul>
+            </div>
+            <div class="vr-maturity-mini">
+              <strong>Unlocking Level 5</strong>
+              <p>Transition bounded single-step predictions into orchestrated, goal-driven workflows with explicit delegation boundaries.</p>
+            </div>
+          </div>
+        </template>
+
+        <template data-level="5" data-accent="#f05a3c" data-short="AI Agentic" data-title="AI Agentic Organization" data-desc="Multi-step AI agents plan, call enterprise tools, and coordinate across workflows under clear human-on-the-loop oversight." data-question="Which goals should agents pursue autonomously, and where must humans retain approval authority?">
+          <div class="vr-maturity-grid">
+            <div class="vr-maturity-mini">
+              <strong>Key Characteristics</strong>
+              <ul>
+                <li>Agents execute end-to-end tasks using APIs, memory, and tool policies</li>
+                <li>Explicit autonomy tiers, sandboxes, and approval checkpoints</li>
+                <li>Humans supervise exceptions, strategy, and high-impact actions</li>
+              </ul>
+            </div>
+            <div class="vr-maturity-mini">
+              <strong>Focus Areas</strong>
+              <ul>
+                <li><strong>Agent security:</strong> Least-privilege identities and prompt-injection defense</li>
+                <li><strong>Reliability:</strong> Traceable reasoning, rollback paths, and circuit breakers</li>
+                <li><strong>Orchestration:</strong> Coordinate specialized agents alongside human teams</li>
+              </ul>
+            </div>
+            <div class="vr-maturity-mini">
+              <strong>Unlocking Level 6</strong>
+              <p>Evolve from deploying agents inside legacy processes to re-architecting the entire operating model around AI-first compounding loops.</p>
+            </div>
+          </div>
+        </template>
+
+        <template data-level="6" data-accent="#ff5c38" data-short="AI Native" data-title="AI Native Organization" data-desc="The enterprise is architected AI-first — strategy, products, workflows, governance, and culture continuously co-evolve with AI." data-question="How does the organization continuously compound strategic advantage as AI capabilities advance?">
+          <div class="vr-maturity-grid">
+            <div class="vr-maturity-mini">
+              <strong>Key Characteristics</strong>
+              <ul>
+                <li>Products and operating models assume AI intelligence as a baseline</li>
+                <li>Proprietary feedback loops improve outcomes with every interaction</li>
+                <li>Small, high-leverage teams orchestrate fleets of AI systems</li>
+              </ul>
+            </div>
+            <div class="vr-maturity-mini">
+              <strong>Focus Areas</strong>
+              <ul>
+                <li><strong>Maturity roadmap:</strong> Rapidly absorb frontier breakthroughs safely</li>
+                <li><strong>Adaptive architecture:</strong> Swap models and tools without lock-in</li>
+                <li><strong>Executive trust:</strong> Live assurance, ethics, and resilience at scale</li>
+              </ul>
+            </div>
+            <div class="vr-maturity-mini">
+              <strong>AI-First Outcome</strong>
+              <p>Sustained speed, unit-economics advantage, and continuous reinvention — turning AI maturity into a durable competitive moat.</p>
+            </div>
+          </div>
+        </template>
+      </div>
+
       <article class="vr-detail" id="vr-detail" hidden>
-        <button type="button" class="vr-detail-back" id="vr-detail-back">&larr; Topic options</button>
+        <button type="button" class="vr-detail-back" id="vr-detail-back">&larr; Maturity model</button>
+        <span class="vr-detail-era" id="vr-detail-era" hidden></span>
         <h2 id="vr-detail-title"></h2>
         <p id="vr-detail-description"></p>
         <p class="vr-question" id="vr-detail-question"></p>
@@ -65,15 +456,339 @@
     <div class="vr-avatar" aria-hidden="true"></div>
   </section>
 
-  <!--
-    Add page-specific content for "Enterprise AI Maturity" in two ways:
-    1) Inside any tile above: put HTML (paragraphs, lists, links, images) inside its <template class="vr-tile-body">...</template>.
-       It will appear automatically inside the detail panel when that tile is clicked.
-    2) Below the VR stage: add <section class="planet-section">...</section> inside <main class="planet-content"> below.
-       When empty, no extra space or scrollbar is shown.
-  -->
   <main class="planet-content" id="planet-content"></main>
 
   <script src="../assets/planet-page.js"></script>
+  <script>
+    (function () {
+      const vrWorld = document.getElementById('vr-world');
+      const vrPanels = document.getElementById('vr-panels');
+      const vrDetail = document.getElementById('vr-detail');
+      const vrDetailBack = document.getElementById('vr-detail-back');
+      const vrDetailEra = document.getElementById('vr-detail-era');
+      const vrDetailTitle = document.getElementById('vr-detail-title');
+      const vrDetailDescription = document.getElementById('vr-detail-description');
+      const vrDetailQuestion = document.getElementById('vr-detail-question');
+      const vrDetailExtra = document.getElementById('vr-detail-extra');
+      const svg = document.getElementById('maturity-svg');
+      const hubRing = document.getElementById('mat-hub-ring');
+      const hubIcon = document.getElementById('mat-hub-icon');
+      const hubEyebrow = document.getElementById('mat-hub-eyebrow');
+      const hubTitle = document.getElementById('mat-hub-title');
+      const hubHint = document.getElementById('mat-hub-hint');
+      const wedges = Array.from(document.querySelectorAll('.vr-arc-wedge'));
+      const dataRoot = document.getElementById('maturity-level-data');
+      const vrAvatar = vrWorld ? vrWorld.querySelector('.vr-avatar') : null;
+      const motionOff = () => document.body.dataset.motion === 'off';
+
+      const defaultIconMarkup = hubIcon.innerHTML;
+      let activeLevel = null;
+      let lastTrigger = null;
+
+      function getTemplate(level) {
+        return dataRoot.querySelector('template[data-level="' + level + '"]');
+      }
+
+      function previewLevel(level) {
+        const tpl = getTemplate(level);
+        const wedge = wedges.find((w) => w.dataset.level === String(level));
+        if (!tpl || !wedge) return;
+        const accent = tpl.dataset.accent || '#7ee3f5';
+
+        svg.dataset.hovering = 'true';
+        wedges.forEach((w) => {
+          w.dataset.active = w.dataset.level === String(level) ? 'true' : 'false';
+        });
+
+        const iconGroup = wedge.querySelector('.vr-wedge-icon');
+        if (iconGroup) {
+          hubIcon.innerHTML = iconGroup.innerHTML;
+          hubIcon.setAttribute('stroke', accent);
+        }
+        hubRing.setAttribute('stroke', accent);
+        hubRing.setAttribute('fill', 'rgba(14, 28, 46, 0.96)');
+        hubEyebrow.textContent = 'LEVEL ' + level + ' OF 6';
+        hubEyebrow.setAttribute('fill', accent);
+        hubEyebrow.style.display = '';
+        hubTitle.textContent = tpl.dataset.short || tpl.dataset.title;
+        hubTitle.setAttribute('y', '417');
+        hubTitle.setAttribute('fill', '#f4f9ff');
+        hubHint.textContent = 'Click to open details';
+
+        showBeam(wedge, accent);
+      }
+
+      function resetPreview() {
+        svg.dataset.hovering = 'false';
+        wedges.forEach((w) => {
+          w.dataset.active = 'false';
+        });
+        hubIcon.innerHTML = defaultIconMarkup;
+        hubIcon.setAttribute('stroke', '#7d92ab');
+        hubRing.setAttribute('stroke', '#3c4f69');
+        hubRing.setAttribute('fill', '#182334');
+        hubEyebrow.style.display = 'none';
+        hubTitle.textContent = 'Select Level';
+        hubTitle.setAttribute('y', '409');
+        hubTitle.setAttribute('fill', '#d4e0ec');
+        hubHint.textContent = 'Click any level to explore';
+        hideBeam();
+      }
+
+      function openLevel(level, trigger) {
+        const num = Number(level);
+        const tpl = getTemplate(num);
+        if (!tpl) return;
+        lastTrigger = trigger || wedges.find((w) => Number(w.dataset.level) === num) || null;
+        activeLevel = num;
+        hideBeam();
+
+        const accent = tpl.dataset.accent || '#bb9bf0';
+        vrDetail.style.setProperty('--detail-accent', accent);
+        vrDetailEra.textContent = 'Level ' + num + ' of 6';
+        vrDetailEra.hidden = false;
+        vrDetailTitle.textContent = tpl.dataset.title || '';
+        vrDetailDescription.textContent = tpl.dataset.desc || '';
+        vrDetailQuestion.textContent = tpl.dataset.question || '';
+        vrDetailQuestion.hidden = !tpl.dataset.question;
+
+        vrDetailExtra.innerHTML = tpl.innerHTML;
+        const nav = document.createElement('div');
+        nav.className = 'vr-maturity-nav';
+        if (num > 1) {
+          const prevTpl = getTemplate(num - 1);
+          const prevBtn = document.createElement('button');
+          prevBtn.type = 'button';
+          prevBtn.textContent = '← Level ' + (num - 1) + ': ' + (prevTpl ? prevTpl.dataset.short : '');
+          prevBtn.addEventListener('click', () => openLevel(num - 1));
+          nav.appendChild(prevBtn);
+        } else {
+          nav.appendChild(document.createElement('span'));
+        }
+        if (num < 6) {
+          const nextTpl = getTemplate(num + 1);
+          const nextBtn = document.createElement('button');
+          nextBtn.type = 'button';
+          nextBtn.textContent = 'Level ' + (num + 1) + ': ' + (nextTpl ? nextTpl.dataset.short : '') + ' →';
+          nextBtn.addEventListener('click', () => openLevel(num + 1));
+          nav.appendChild(nextBtn);
+        }
+        vrDetailExtra.appendChild(nav);
+        vrDetailExtra.hidden = false;
+
+        vrPanels.hidden = true;
+        vrDetail.hidden = false;
+        vrWorld.dataset.detail = 'true';
+        vrDetail.scrollTop = 0;
+        vrDetailBack.focus({ preventScroll: true });
+      }
+
+      // Dynamic holographic beam from the VR avatar headset onto the hovered wedge.
+      const SVG_NS = 'http://www.w3.org/2000/svg';
+      let beamSvg = null, beamCone = null, beamGlow = null, beamCore = null, beamPulse = null;
+      let beamSrcHalo = null, beamDstHalo = null, beamDstDot = null;
+      let beamGrad = null, beamConeGrad = null, beamSrcGrad = null, beamDstGrad = null;
+      let beamTarget = null, beamRaf = null, beamInit = false;
+      let sx = 0, sy = 0, tx = 0, ty = 0, cx = 0, cy = 0;
+
+      function mk(tag, attrs) {
+        const el = document.createElementNS(SVG_NS, tag);
+        Object.keys(attrs || {}).forEach((k) => el.setAttribute(k, String(attrs[k])));
+        return el;
+      }
+
+      function ensureBeam() {
+        if (beamSvg || !vrWorld || !vrAvatar) return beamSvg;
+        beamSvg = mk('svg', { class: 'vr-beam-layer', 'aria-hidden': 'true' });
+        const defs = mk('defs');
+        beamGrad = mk('linearGradient', { id: 'mat-beam-grad', gradientUnits: 'userSpaceOnUse' });
+        beamGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.92' }),
+          mk('stop', { offset: '40%', 'stop-color': '#35d2e3', 'stop-opacity': '0.86' }),
+          mk('stop', { offset: '100%', 'stop-color': '#ffffff', 'stop-opacity': '0.92' })
+        );
+        beamConeGrad = mk('linearGradient', { id: 'mat-beam-cone', gradientUnits: 'userSpaceOnUse' });
+        beamConeGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#35d2e3', 'stop-opacity': '0.28' }),
+          mk('stop', { offset: '65%', 'stop-color': '#35d2e3', 'stop-opacity': '0.12' }),
+          mk('stop', { offset: '100%', 'stop-color': '#35d2e3', 'stop-opacity': '0.02' })
+        );
+        beamSrcGrad = mk('radialGradient', { id: 'mat-beam-src' });
+        beamSrcGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.95' }),
+          mk('stop', { offset: '45%', 'stop-color': '#35d2e3', 'stop-opacity': '0.5' }),
+          mk('stop', { offset: '100%', 'stop-color': '#35d2e3', 'stop-opacity': '0' })
+        );
+        beamDstGrad = mk('radialGradient', { id: 'mat-beam-dst' });
+        beamDstGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.92' }),
+          mk('stop', { offset: '40%', 'stop-color': '#35d2e3', 'stop-opacity': '0.5' }),
+          mk('stop', { offset: '100%', 'stop-color': '#35d2e3', 'stop-opacity': '0' })
+        );
+        const blur = mk('filter', { id: 'mat-beam-blur', x: '-40%', y: '-40%', width: '180%', height: '180%' });
+        blur.append(mk('feGaussianBlur', { stdDeviation: '3.6' }));
+        defs.append(beamGrad, beamConeGrad, beamSrcGrad, beamDstGrad, blur);
+
+        beamCone = mk('polygon', { fill: 'url(#mat-beam-cone)' });
+        beamGlow = mk('line', { stroke: 'url(#mat-beam-grad)', 'stroke-width': '6.5', 'stroke-linecap': 'round', filter: 'url(#mat-beam-blur)', opacity: '0.72' });
+        beamCore = mk('line', { stroke: 'url(#mat-beam-grad)', 'stroke-width': '1.8', 'stroke-linecap': 'round', opacity: '0.92' });
+        beamPulse = mk('line', { class: 'vr-beam-pulse', stroke: '#ffffff', 'stroke-width': '2.4', 'stroke-linecap': 'round', opacity: '0.88' });
+        beamSrcHalo = mk('circle', { r: '16', fill: 'url(#mat-beam-src)' });
+        beamDstHalo = mk('circle', { r: '24', fill: 'url(#mat-beam-dst)' });
+        beamDstDot = mk('circle', { r: '3', fill: '#f2ffff' });
+
+        beamSvg.append(defs, beamCone, beamGlow, beamCore, beamPulse, beamSrcHalo, beamDstHalo, beamDstDot);
+        vrWorld.appendChild(beamSvg);
+        return beamSvg;
+      }
+
+      function setBeamColor(accent) {
+        beamGrad.children[1].setAttribute('stop-color', accent);
+        [0, 1, 2].forEach((i) => beamConeGrad.children[i].setAttribute('stop-color', accent));
+        [1, 2].forEach((i) => {
+          beamSrcGrad.children[i].setAttribute('stop-color', accent);
+          beamDstGrad.children[i].setAttribute('stop-color', accent);
+        });
+      }
+
+      function measure(wedge) {
+        const w = vrWorld.getBoundingClientRect();
+        const a = vrAvatar.getBoundingClientRect();
+        const target = wedge.querySelector('.vr-wedge-icon') || wedge;
+        const t = target.getBoundingClientRect();
+        sx = a.left + a.width * 0.5 - w.left;
+        sy = a.top + a.height * 0.28 - w.top;
+        tx = t.left + t.width * 0.5 - w.left;
+        ty = t.top + t.height * 0.5 - w.top;
+        beamSvg.setAttribute('viewBox', '0 0 ' + Math.max(1, w.width) + ' ' + Math.max(1, w.height));
+      }
+
+      function paint(x, y) {
+        const dx = x - sx, dy = y - sy;
+        const len = Math.hypot(dx, dy) || 1;
+        const nx = -dy / len, ny = dx / len;
+        beamCone.setAttribute('points',
+          (sx + nx * 4.5).toFixed(1) + ',' + (sy + ny * 4.5).toFixed(1) + ' ' +
+          (sx - nx * 4.5).toFixed(1) + ',' + (sy - ny * 4.5).toFixed(1) + ' ' +
+          (x - nx * 30).toFixed(1) + ',' + (y - ny * 30).toFixed(1) + ' ' +
+          (x + nx * 30).toFixed(1) + ',' + (y + ny * 30).toFixed(1)
+        );
+        [beamGrad, beamConeGrad].forEach((g) => {
+          g.setAttribute('x1', sx.toFixed(1));
+          g.setAttribute('y1', sy.toFixed(1));
+          g.setAttribute('x2', x.toFixed(1));
+          g.setAttribute('y2', y.toFixed(1));
+        });
+        [beamGlow, beamCore, beamPulse].forEach((l) => {
+          l.setAttribute('x1', sx.toFixed(1));
+          l.setAttribute('y1', sy.toFixed(1));
+          l.setAttribute('x2', x.toFixed(1));
+          l.setAttribute('y2', y.toFixed(1));
+        });
+        beamSrcHalo.setAttribute('cx', sx.toFixed(1));
+        beamSrcHalo.setAttribute('cy', sy.toFixed(1));
+        beamDstHalo.setAttribute('cx', x.toFixed(1));
+        beamDstHalo.setAttribute('cy', y.toFixed(1));
+        beamDstDot.setAttribute('cx', x.toFixed(1));
+        beamDstDot.setAttribute('cy', y.toFixed(1));
+      }
+
+      function step() {
+        if (!beamTarget) { beamRaf = null; return; }
+        measure(beamTarget);
+        const ease = motionOff() ? 1 : 0.24;
+        cx += (tx - cx) * ease;
+        cy += (ty - cy) * ease;
+        paint(cx, cy);
+        if (Math.hypot(tx - cx, ty - cy) > 0.6) {
+          beamRaf = requestAnimationFrame(step);
+        } else {
+          cx = tx; cy = ty;
+          paint(cx, cy);
+          beamRaf = null;
+        }
+      }
+
+      function showBeam(wedge, accent) {
+        if (!vrDetail.hidden || !ensureBeam()) return;
+        beamTarget = wedge;
+        setBeamColor(accent);
+        measure(wedge);
+        if (!beamInit || motionOff()) {
+          cx = tx; cy = ty; beamInit = true;
+        }
+        paint(cx, cy);
+        beamSvg.dataset.active = 'true';
+        if (beamRaf === null && !motionOff()) {
+          beamRaf = requestAnimationFrame(step);
+        }
+      }
+
+      function hideBeam() {
+        beamTarget = null;
+        if (beamRaf !== null) {
+          cancelAnimationFrame(beamRaf);
+          beamRaf = null;
+        }
+        if (beamSvg) beamSvg.dataset.active = 'false';
+      }
+
+      wedges.forEach((wedge) => {
+        const level = Number(wedge.dataset.level);
+        wedge.addEventListener('pointerenter', () => previewLevel(level));
+        wedge.addEventListener('pointerleave', () => {
+          if (vrDetail.hidden) resetPreview();
+        });
+        wedge.addEventListener('focus', () => {
+          if (wedge.matches(':focus-visible')) previewLevel(level);
+        });
+        wedge.addEventListener('blur', () => {
+          if (vrDetail.hidden) resetPreview();
+        });
+        wedge.addEventListener('click', () => openLevel(level, wedge));
+        wedge.addEventListener('keydown', (event) => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            openLevel(level, wedge);
+          }
+        });
+      });
+
+      document.querySelectorAll('[data-open-level]').forEach((btn) => {
+        btn.addEventListener('click', () => openLevel(btn.dataset.openLevel, btn));
+        btn.addEventListener('pointerenter', () => previewLevel(btn.dataset.openLevel));
+        btn.addEventListener('pointerleave', () => {
+          if (vrDetail.hidden) resetPreview();
+        });
+      });
+
+      if (vrDetailBack) {
+        vrDetailBack.addEventListener('click', () => {
+          activeLevel = null;
+          resetPreview();
+          if (lastTrigger) {
+            requestAnimationFrame(() => lastTrigger.focus({ preventScroll: true }));
+          }
+        });
+      }
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !vrDetail.hidden && activeLevel !== null) {
+          resetPreview();
+          activeLevel = null;
+          if (lastTrigger) {
+            requestAnimationFrame(() => lastTrigger.focus({ preventScroll: true }));
+          }
+        }
+      }, true);
+
+      window.addEventListener('resize', () => {
+        if (beamTarget) {
+          measure(beamTarget);
+          paint(cx, cy);
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

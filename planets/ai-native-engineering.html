@@ -4,58 +4,146 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>AI Native Engineering · Moini</title>
-  <link rel="stylesheet" href="../assets/planet-page.css">
+  <link rel="stylesheet" href="../assets/planet-page.css?v=20261227">
 </head>
 <body data-slug="ai-native-engineering" data-topic="AI Native Engineering">
-  <section class="vr-world" id="vr-world" data-open="true" data-detail="false" style="--vr-accent:#63dcc1" aria-label="AI Native Engineering workspace">
+  <section class="vr-world vr-world-eng" id="vr-world" data-open="true" data-detail="false" style="--vr-accent:#63dcc1" aria-label="AI-Native Engineering framework">
     <div class="vr-floor" aria-hidden="true"></div>
     <div class="vr-screen" id="vr-screen">
       <header class="vr-toolbar">
         <a class="vr-back" id="vr-back" href="../index.html?return=ai-native-engineering">&larr; Return to planets</a>
-        <h1 class="vr-heading" id="vr-heading">AI Native Engineering</h1>
+        <div class="vr-heading-group">
+          <h1 class="vr-heading" id="vr-heading">AI-Native Engineering</h1>
+          <p class="vr-subtitle">Transforming what we engineer, how we engineer and how we create intelligence.</p>
+        </div>
         <span class="vr-topic-index" id="vr-topic-index">Topic 4 / 10</span>
       </header>
       <div class="vr-divider" aria-hidden="true"></div>
-      <div class="vr-panels" id="vr-panels" aria-label="Topic options">
-    <div class="vr-panel">
-      <button type="button" class="vr-tile" style="--tile-glow:#2c5970" data-question="Where can AI accelerate work without reducing engineering rigor?">
-        <span class="vr-tile-title">AI-native SDLC</span>
-        <span class="vr-tile-desc">Embed intelligence across requirements, development, testing and operations.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-      <button type="button" class="vr-tile" style="--tile-glow:#4f437d" data-question="What are the boundaries and permissions of each agent?">
-        <span class="vr-tile-title">Agent architecture</span>
-        <span class="vr-tile-desc">Design agent orchestration, tools, memory and human handoffs.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-    </div>
-    <div class="vr-panel">
-      <button type="button" class="vr-tile" style="--tile-glow:#366872" data-question="How will the system retrieve, cite and validate the right context?">
-        <span class="vr-tile-title">Grounding and knowledge</span>
-        <span class="vr-tile-desc">Connect AI outputs to reliable enterprise knowledge and data.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-      <button type="button" class="vr-tile" style="--tile-glow:#245d58" data-question="What evidence demonstrates readiness for production?">
-        <span class="vr-tile-title">Evaluation and testing</span>
-        <span class="vr-tile-desc">Define quality metrics, test datasets and failure scenarios.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-    </div>
-    <div class="vr-panel">
-      <button type="button" class="vr-tile" style="--tile-glow:#66516e" data-question="How will teams detect degradation and safely roll back changes?">
-        <span class="vr-tile-title">LLMOps and MLOps</span>
-        <span class="vr-tile-desc">Design deployment, monitoring, versioning and continuous improvement.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-      <button type="button" class="vr-tile" style="--tile-glow:#4c6490" data-question="What must happen when the AI system fails or becomes unavailable?">
-        <span class="vr-tile-title">Reliability engineering</span>
-        <span class="vr-tile-desc">Build resilient services with observability, recovery and operational ownership.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-    </div>
+
+      <div class="vr-panels vr-eng-stage" id="vr-panels" aria-label="AI-Native Engineering pillars and shared foundations">
+        <!-- 3 Executive Pillars -->
+        <div class="vr-eng-pillars">
+          <!-- Pillar 1: Teal -->
+          <div class="vr-eng-col">
+            <button type="button" class="vr-eng-pillar" data-eng="biz" style="--p-accent:#34b8a1;--p-top:#19635b;--p-bot:#0b2829">
+              <span class="vr-eng-pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="10" width="5.5" height="5.5" rx="1"/>
+                  <rect x="10" y="10" width="5.5" height="5.5" rx="1"/>
+                  <rect x="10" y="16.5" width="5.5" height="5" rx="1"/>
+                  <rect x="13" y="3" width="7.5" height="5.5" rx="1"/>
+                </svg>
+              </span>
+              <span class="vr-eng-pillar-title">AI-Native Business<br>Engineering</span>
+              <span class="vr-eng-pillar-sub">Engineering AI INTO Solutions</span>
+              <span class="vr-eng-rule" aria-hidden="true"></span>
+              <span class="vr-eng-pillar-desc">Reimagining business solutions through intelligent products, agentic applications, business process reengineering, intelligent decision systems, adaptive experiences, human&ndash;AI collaboration and autonomous workflows.</span>
+            </button>
+            <div class="vr-eng-caption" style="--p-accent:#34b8a1">AI as a business capability</div>
+          </div>
+
+          <!-- Pillar 2: Royal Blue -->
+          <div class="vr-eng-col">
+            <button type="button" class="vr-eng-pillar" data-eng="sol" style="--p-accent:#4b89ff;--p-top:#1b4596;--p-bot:#0d2049">
+              <span class="vr-eng-pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8.5 8l-4 4 4 4"/>
+                  <path d="M15.5 8l4 4-4 4"/>
+                  <path d="M13.5 5.5l-3 13"/>
+                </svg>
+              </span>
+              <span class="vr-eng-pillar-title">AI-Native Solution<br>Engineering</span>
+              <span class="vr-eng-pillar-sub">Engineering WITH AI</span>
+              <span class="vr-eng-rule" aria-hidden="true"></span>
+              <span class="vr-eng-pillar-desc">Leveraging AI across the engineering lifecycle, encompassing requirements, architecture, design, software development, application modernization, intelligent testing, engineering automation and application operations.</span>
+            </button>
+            <div class="vr-eng-caption" style="--p-accent:#4b89ff">AI as an engineering mechanism</div>
+          </div>
+
+          <!-- Pillar 3: Electric Violet -->
+          <div class="vr-eng-col">
+            <button type="button" class="vr-eng-pillar" data-eng="sys" style="--p-accent:#9a6bff;--p-top:#4c2696;--p-bot:#211143">
+              <span class="vr-eng-pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 4.5a3 3 0 0 0-5.4 1.6 2.8 2.8 0 0 0-1.9 4.5 3 3 0 0 0 1 5.1 2.8 2.8 0 0 0 4.3 3.4c.7.4 1.5.4 2 0V4.5Z"/>
+                  <path d="M12 8h5M12 12h7M12 16h5"/>
+                  <circle cx="17.8" cy="8" r="1" fill="currentColor" stroke="none"/>
+                  <circle cx="19.8" cy="12" r="1" fill="currentColor" stroke="none"/>
+                  <circle cx="17.8" cy="16" r="1" fill="currentColor" stroke="none"/>
+                </svg>
+              </span>
+              <span class="vr-eng-pillar-title">AI-Native AI Systems<br>Engineering</span>
+              <span class="vr-eng-pillar-sub">Engineering AI WITH AI</span>
+              <span class="vr-eng-rule" aria-hidden="true"></span>
+              <span class="vr-eng-pillar-desc">Leveraging AI to engineer AI models, intelligent agents, multi-agent systems, AI platforms and infrastructure, including model evaluation, continuous optimization, LLMOps and AgentOps.</span>
+            </button>
+            <div class="vr-eng-caption" style="--p-accent:#9a6bff">AI as the subject of engineering</div>
+          </div>
+        </div>
+
+        <!-- Unified Shared Foundational Capabilities Band -->
+        <section class="vr-eng-foundations" aria-label="Shared Foundational Capabilities">
+          <div class="vr-eng-found-head">Shared Foundational Capabilities</div>
+          <div class="vr-eng-found-grid">
+            <button type="button" class="vr-eng-found-item" data-eng="data">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/>
+                <path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13"/>
+                <path d="M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8"/>
+              </svg>
+              <span>Data Engineering</span>
+            </button>
+
+            <button type="button" class="vr-eng-found-item" data-eng="knowledge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="5.5" r="2.2"/>
+                <circle cx="5.5" cy="18.5" r="2.2"/>
+                <circle cx="18.5" cy="18.5" r="2.2"/>
+                <path d="M12 7.7v5.3M12 13l-5.2 4M12 13l5.2 4"/>
+              </svg>
+              <span>Knowledge &amp; Context Engineering</span>
+            </button>
+
+            <button type="button" class="vr-eng-found-item" data-eng="platform">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="4.5" width="16" height="6" rx="1.5"/>
+                <rect x="4" y="13.5" width="16" height="6" rx="1.5"/>
+                <circle cx="8" cy="7.5" r=".9" fill="currentColor" stroke="none"/>
+                <circle cx="8" cy="16.5" r=".9" fill="currentColor" stroke="none"/>
+              </svg>
+              <span>Platform &amp; Infrastructure</span>
+            </button>
+
+            <button type="button" class="vr-eng-found-item" data-eng="security">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3l7.5 3v5.5c0 4.8-3.2 8.4-7.5 9.8-4.3-1.4-7.5-5-7.5-9.8V6L12 3Z"/>
+                <path d="M9.2 12l2 2 3.8-4"/>
+              </svg>
+              <span>Security &amp; Privacy</span>
+            </button>
+
+            <button type="button" class="vr-eng-found-item" data-eng="quality">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="8.5"/>
+                <path d="M8.5 12.3l2.4 2.4 4.8-5.1"/>
+              </svg>
+              <span>Quality &amp; Reliability Engineering</span>
+            </button>
+
+            <button type="button" class="vr-eng-found-item" data-eng="responsible">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 4v16M7.5 20h9M5 8h14"/>
+                <path d="M5 8l-2.5 5a2.8 2.8 0 0 0 5 0L5 8ZM19 8l-2.5 5a2.8 2.8 0 0 0 5 0L19 8Z"/>
+              </svg>
+              <span>Responsible AI &amp; Governance</span>
+            </button>
+          </div>
+        </section>
       </div>
+
       <article class="vr-detail" id="vr-detail" hidden>
-        <button type="button" class="vr-detail-back" id="vr-detail-back">&larr; Topic options</button>
+        <button type="button" class="vr-detail-back" id="vr-detail-back">&larr; AI-Native Engineering</button>
+        <span class="vr-detail-era" id="vr-detail-era" hidden></span>
         <h2 id="vr-detail-title"></h2>
         <p id="vr-detail-description"></p>
         <p class="vr-question" id="vr-detail-question"></p>
@@ -65,15 +153,366 @@
     <div class="vr-avatar" aria-hidden="true"></div>
   </section>
 
-  <!--
-    Add page-specific content for "AI Native Engineering" in two ways:
-    1) Inside any tile above: put HTML (paragraphs, lists, links, images) inside its <template class="vr-tile-body">...</template>.
-       It will appear automatically inside the detail panel when that tile is clicked.
-    2) Below the VR stage: add <section class="planet-section">...</section> inside <main class="planet-content"> below.
-       When empty, no extra space or scrollbar is shown.
-  -->
   <main class="planet-content" id="planet-content"></main>
 
   <script src="../assets/planet-page.js"></script>
+  <script>
+    (function () {
+      const items = [
+        {
+          id: 'biz', kind: 'Pillar 1 · Engineering AI INTO Solutions', accent: '#34b8a1',
+          title: 'AI-Native Business Engineering',
+          desc: 'Reimagining business solutions through intelligent products, agentic applications, business process reengineering, intelligent decision systems, adaptive experiences, human–AI collaboration and autonomous workflows.',
+          question: 'Which customer journeys and core business workflows can be fundamentally reimagined when intelligence is built directly into the product?',
+          scope: ['Intelligent products & adaptive UX', 'Agentic enterprise applications', 'Process reengineering & decision systems'],
+          practices: ['Outcome-first discovery & redesign', 'Human–AI handoff choreography', 'Closed-loop telemetry into product value'],
+          metrics: ['Revenue or conversion lift', 'Autonomous resolution rate', 'Cycle-time compression']
+        },
+        {
+          id: 'sol', kind: 'Pillar 2 · Engineering WITH AI', accent: '#4b89ff',
+          title: 'AI-Native Solution Engineering',
+          desc: 'Leveraging AI across the engineering lifecycle, encompassing requirements, architecture, design, software development, application modernization, intelligent testing, engineering automation and application operations.',
+          question: 'Where can AI accelerate engineering throughput across the SDLC without lowering architectural rigor, security, or quality?',
+          scope: ['Requirements, architecture & design', 'AI-assisted coding & modernization', 'Intelligent testing & autonomous ops'],
+          practices: ['Spec-driven agentic development', 'Automated PR checks & test synthesis', 'Continuous refactoring & living docs'],
+          metrics: ['Commit-to-production lead time', 'Change failure & rollback rate', 'Legacy modernization velocity']
+        },
+        {
+          id: 'sys', kind: 'Pillar 3 · Engineering AI WITH AI', accent: '#9a6bff',
+          title: 'AI-Native AI Systems Engineering',
+          desc: 'Leveraging AI to engineer AI models, intelligent agents, multi-agent systems, AI platforms and infrastructure, including model evaluation, continuous optimization, LLMOps and AgentOps.',
+          question: 'How do teams systematically build, evaluate, optimize, and govern non-deterministic models and multi-agent systems in production?',
+          scope: ['Model selection, tuning & routing', 'Single- & multi-agent architectures', 'LLMOps, AgentOps & runtime control'],
+          practices: ['Automated golden-set evaluation', 'Traceable reasoning & tool sandboxes', 'Cost, latency & drift optimization'],
+          metrics: ['Task success & grounding accuracy', 'Cost per completed agent workflow', 'Time to detect & remediate drift']
+        },
+        {
+          id: 'data', kind: 'Shared Foundational Capability', accent: '#63dcc1',
+          title: 'Data Engineering',
+          desc: 'Delivering trusted, fresh, lineage-tracked structured and unstructured data pipelines powering AI training, retrieval, and real-time decisions.',
+          question: 'Which critical data quality, latency, or lineage gaps most limit dependable AI behavior today?',
+          scope: ['Real-time ingestion & streaming', 'Quality contracts & freshness SLAs', 'Cataloging & lineage metadata'],
+          practices: ['Automated schema & drift validation', 'Domain-owned data products', 'Privacy-aware feature pipelines'],
+          metrics: ['Pipeline freshness SLA compliance', 'Data defect escape rate', 'Share of domains AI-ready']
+        },
+        {
+          id: 'knowledge', kind: 'Shared Foundational Capability', accent: '#63dcc1',
+          title: 'Knowledge & Context Engineering',
+          desc: 'Curating semantic structure, enterprise ontologies, retrieval indices, and permissioned context so models and agents reason accurately.',
+          question: 'How will systems retrieve, cite, and verify authoritative enterprise context at inference time?',
+          scope: ['Hybrid search, RAG & knowledge graphs', 'Chunking, metadata & semantic models', 'Session & long-term agent memory'],
+          practices: ['Permission-trimmed retrieval', 'Grounded citation verification', 'Continuous index freshness sync'],
+          metrics: ['Retrieval precision & recall', 'Grounded answer accuracy', 'Citation validity rate']
+        },
+        {
+          id: 'platform', kind: 'Shared Foundational Capability', accent: '#63dcc1',
+          title: 'Platform & Infrastructure',
+          desc: 'Standardizing cloud-native compute, model gateways, inference optimization, observability, and reusable developer platforms at scale.',
+          question: 'Which shared platform primitives remove friction while keeping teams flexible across models and clouds?',
+          scope: ['Unified model gateway & fallbacks', 'GPU/inference orchestration & FinOps', 'Tool registries & sandboxed runtimes'],
+          practices: ['Self-service golden paths', 'Multi-model routing & caching', 'End-to-end OpenTelemetry tracing'],
+          metrics: ['Time to deploy a new AI service', 'Inference cost per 1M tokens / task', 'Platform availability & p95 latency']
+        },
+        {
+          id: 'security', kind: 'Shared Foundational Capability', accent: '#63dcc1',
+          title: 'Security & Privacy',
+          desc: 'Protecting enterprise data, identities, models, and agent tool invocations against prompt injection, leakage, and unauthorized actions.',
+          question: 'What least-privilege identities and runtime guardrails enforce safety for every autonomous action?',
+          scope: ['Identity & scoped tool permissions', 'Prompt-injection & exfiltration defense', 'PII redaction & data residency'],
+          practices: ['Zero-trust agent sandboxing', 'Continuous adversarial red-teaming', 'Immutable action audit logs'],
+          metrics: ['Blocked unsafe tool invocations', 'Mean time to contain incidents', 'Red-team vulnerability closure time']
+        },
+        {
+          id: 'quality', kind: 'Shared Foundational Capability', accent: '#63dcc1',
+          title: 'Quality & Reliability Engineering',
+          desc: 'Engineering resilience, deterministic fallback paths, chaos testing, and rigorous evaluation gates for probabilistic AI workloads.',
+          question: 'What evidence proves an AI system is ready for production, and how does it degrade gracefully when uncertain?',
+          scope: ['Offline & online evaluation suites', 'Deterministic fallbacks & circuit breakers', 'SLO error budgets & chaos tests'],
+          practices: ['Canary & shadow rollouts', 'Regression gating in CI/CD', 'Human escalation workflows'],
+          metrics: ['Eval benchmark pass rate', 'Graceful fallback success rate', 'Production SLO attainment']
+        },
+        {
+          id: 'responsible', kind: 'Shared Foundational Capability', accent: '#63dcc1',
+          title: 'Responsible AI & Governance',
+          desc: 'Embedding accountability, transparency, fairness, policy-as-code, and regulatory readiness into the engineering lifecycle.',
+          question: 'Which human oversight tiers and automated policies keep innovation aligned with enterprise trust?',
+          scope: ['Risk tiering & approval matrices', 'Policy-as-code & regulatory mapping', 'Fairness, bias & explainability checks'],
+          practices: ['Living model & agent registries', 'Clear accountability ownership', 'Audit-ready evidence generation'],
+          metrics: ['Registry & trace completeness', 'Automated policy coverage', 'Audit preparation cycle time']
+        }
+      ];
+
+      const vrWorld = document.getElementById('vr-world');
+      const vrAvatar = vrWorld ? vrWorld.querySelector('.vr-avatar') : null;
+      const vrPanels = document.getElementById('vr-panels');
+      const vrDetail = document.getElementById('vr-detail');
+      const vrDetailBack = document.getElementById('vr-detail-back');
+      const vrDetailEra = document.getElementById('vr-detail-era');
+      const vrDetailTitle = document.getElementById('vr-detail-title');
+      const vrDetailDescription = document.getElementById('vr-detail-description');
+      const vrDetailQuestion = document.getElementById('vr-detail-question');
+      const vrDetailExtra = document.getElementById('vr-detail-extra');
+      const motionOff = () => document.body.dataset.motion === 'off';
+
+      let activeId = null;
+      let lastTrigger = null;
+
+      function makeListCard(heading, entries) {
+        const card = document.createElement('div');
+        card.className = 'vr-maturity-mini';
+        const strong = document.createElement('strong');
+        strong.textContent = heading;
+        const ul = document.createElement('ul');
+        entries.forEach((text) => {
+          const li = document.createElement('li');
+          li.textContent = text;
+          ul.appendChild(li);
+        });
+        card.append(strong, ul);
+        return card;
+      }
+
+      function openItem(id, trigger) {
+        const idx = items.findIndex((x) => x.id === id);
+        if (idx < 0) return;
+        const item = items[idx];
+        activeId = item.id;
+        lastTrigger = trigger || document.querySelector('[data-eng="' + item.id + '"]');
+        hideBeam();
+
+        vrDetail.style.setProperty('--detail-accent', item.accent);
+        vrDetailEra.textContent = item.kind;
+        vrDetailEra.hidden = false;
+        vrDetailTitle.textContent = item.title;
+        vrDetailDescription.textContent = item.desc;
+        vrDetailQuestion.textContent = item.question;
+        vrDetailQuestion.hidden = false;
+
+        vrDetailExtra.replaceChildren();
+        const grid = document.createElement('div');
+        grid.className = 'vr-maturity-grid';
+        grid.append(
+          makeListCard('Core Scope', item.scope),
+          makeListCard('Key Practices', item.practices),
+          makeListCard('Success Measures', item.metrics)
+        );
+        vrDetailExtra.appendChild(grid);
+
+        const nav = document.createElement('div');
+        nav.className = 'vr-maturity-nav';
+        const prev = items[(idx - 1 + items.length) % items.length];
+        const next = items[(idx + 1) % items.length];
+        const prevBtn = document.createElement('button');
+        prevBtn.type = 'button';
+        prevBtn.textContent = '← ' + prev.title;
+        prevBtn.addEventListener('click', () => openItem(prev.id));
+        const nextBtn = document.createElement('button');
+        nextBtn.type = 'button';
+        nextBtn.textContent = next.title + ' →';
+        nextBtn.addEventListener('click', () => openItem(next.id));
+        nav.append(prevBtn, nextBtn);
+        vrDetailExtra.appendChild(nav);
+        vrDetailExtra.hidden = false;
+
+        vrPanels.hidden = true;
+        vrDetail.hidden = false;
+        vrWorld.dataset.detail = 'true';
+        vrDetail.scrollTop = 0;
+        vrDetailBack.focus({ preventScroll: true });
+      }
+
+      // Dynamic holographic laser beam from the VR avatar headset onto the hovered pillar or foundation.
+      const SVG_NS = 'http://www.w3.org/2000/svg';
+      let beamSvg = null, beamCone = null, beamGlow = null, beamCore = null, beamPulse = null;
+      let beamSrcHalo = null, beamDstHalo = null, beamDstDot = null;
+      let beamGrad = null, beamConeGrad = null, beamSrcGrad = null, beamDstGrad = null;
+      let beamTarget = null, beamRaf = null, beamInit = false;
+      let sx = 0, sy = 0, tx = 0, ty = 0, cx = 0, cy = 0;
+
+      function mk(tag, attrs) {
+        const el = document.createElementNS(SVG_NS, tag);
+        Object.keys(attrs || {}).forEach((k) => el.setAttribute(k, String(attrs[k])));
+        return el;
+      }
+
+      function ensureBeam() {
+        if (beamSvg || !vrWorld || !vrAvatar) return beamSvg;
+        beamSvg = mk('svg', { class: 'vr-beam-layer', 'aria-hidden': 'true' });
+        const defs = mk('defs');
+        beamGrad = mk('linearGradient', { id: 'e-beam-grad', gradientUnits: 'userSpaceOnUse' });
+        beamGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.94' }),
+          mk('stop', { offset: '40%', 'stop-color': '#63dcc1', 'stop-opacity': '0.88' }),
+          mk('stop', { offset: '100%', 'stop-color': '#ffffff', 'stop-opacity': '0.94' })
+        );
+        beamConeGrad = mk('linearGradient', { id: 'e-beam-cone', gradientUnits: 'userSpaceOnUse' });
+        beamConeGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#63dcc1', 'stop-opacity': '0.28' }),
+          mk('stop', { offset: '65%', 'stop-color': '#63dcc1', 'stop-opacity': '0.13' }),
+          mk('stop', { offset: '100%', 'stop-color': '#63dcc1', 'stop-opacity': '0.02' })
+        );
+        beamSrcGrad = mk('radialGradient', { id: 'e-beam-src' });
+        beamSrcGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.95' }),
+          mk('stop', { offset: '45%', 'stop-color': '#63dcc1', 'stop-opacity': '0.52' }),
+          mk('stop', { offset: '100%', 'stop-color': '#63dcc1', 'stop-opacity': '0' })
+        );
+        beamDstGrad = mk('radialGradient', { id: 'e-beam-dst' });
+        beamDstGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.94' }),
+          mk('stop', { offset: '40%', 'stop-color': '#63dcc1', 'stop-opacity': '0.52' }),
+          mk('stop', { offset: '100%', 'stop-color': '#63dcc1', 'stop-opacity': '0' })
+        );
+        const blur = mk('filter', { id: 'e-beam-blur', x: '-40%', y: '-40%', width: '180%', height: '180%' });
+        blur.append(mk('feGaussianBlur', { stdDeviation: '3.6' }));
+        defs.append(beamGrad, beamConeGrad, beamSrcGrad, beamDstGrad, blur);
+
+        beamCone = mk('polygon', { fill: 'url(#e-beam-cone)' });
+        beamGlow = mk('line', { stroke: 'url(#e-beam-grad)', 'stroke-width': '6.8', 'stroke-linecap': 'round', filter: 'url(#e-beam-blur)', opacity: '0.75' });
+        beamCore = mk('line', { stroke: 'url(#e-beam-grad)', 'stroke-width': '1.9', 'stroke-linecap': 'round', opacity: '0.94' });
+        beamPulse = mk('line', { class: 'vr-beam-pulse', stroke: '#ffffff', 'stroke-width': '2.5', 'stroke-linecap': 'round', opacity: '0.9' });
+        beamSrcHalo = mk('circle', { r: '17', fill: 'url(#e-beam-src)' });
+        beamDstHalo = mk('circle', { r: '25', fill: 'url(#e-beam-dst)' });
+        beamDstDot = mk('circle', { r: '3.1', fill: '#ffffff' });
+
+        beamSvg.append(defs, beamCone, beamGlow, beamCore, beamPulse, beamSrcHalo, beamDstHalo, beamDstDot);
+        vrWorld.appendChild(beamSvg);
+        return beamSvg;
+      }
+
+      function setBeamColor(accent) {
+        beamGrad.children[1].setAttribute('stop-color', accent);
+        [0, 1, 2].forEach((i) => beamConeGrad.children[i].setAttribute('stop-color', accent));
+        [1, 2].forEach((i) => {
+          beamSrcGrad.children[i].setAttribute('stop-color', accent);
+          beamDstGrad.children[i].setAttribute('stop-color', accent);
+        });
+      }
+
+      function measure(el) {
+        const w = vrWorld.getBoundingClientRect();
+        const a = vrAvatar.getBoundingClientRect();
+        const target = el.querySelector('.vr-eng-pillar-icon') || el;
+        const t = target.getBoundingClientRect();
+        sx = a.left + a.width * 0.5 - w.left;
+        sy = a.top + a.height * 0.28 - w.top;
+        tx = t.left + t.width * 0.5 - w.left;
+        ty = t.top + t.height * 0.5 - w.top;
+        beamSvg.setAttribute('viewBox', '0 0 ' + Math.max(1, w.width) + ' ' + Math.max(1, w.height));
+      }
+
+      function paint(x, y) {
+        const dx = x - sx, dy = y - sy;
+        const len = Math.hypot(dx, dy) || 1;
+        const nx = -dy / len, ny = dx / len;
+        beamCone.setAttribute('points',
+          (sx + nx * 4.5).toFixed(1) + ',' + (sy + ny * 4.5).toFixed(1) + ' ' +
+          (sx - nx * 4.5).toFixed(1) + ',' + (sy - ny * 4.5).toFixed(1) + ' ' +
+          (x - nx * 30).toFixed(1) + ',' + (y - ny * 30).toFixed(1) + ' ' +
+          (x + nx * 30).toFixed(1) + ',' + (y + ny * 30).toFixed(1)
+        );
+        [beamGrad, beamConeGrad].forEach((g) => {
+          g.setAttribute('x1', sx.toFixed(1));
+          g.setAttribute('y1', sy.toFixed(1));
+          g.setAttribute('x2', x.toFixed(1));
+          g.setAttribute('y2', y.toFixed(1));
+        });
+        [beamGlow, beamCore, beamPulse].forEach((l) => {
+          l.setAttribute('x1', sx.toFixed(1));
+          l.setAttribute('y1', sy.toFixed(1));
+          l.setAttribute('x2', x.toFixed(1));
+          l.setAttribute('y2', y.toFixed(1));
+        });
+        beamSrcHalo.setAttribute('cx', sx.toFixed(1));
+        beamSrcHalo.setAttribute('cy', sy.toFixed(1));
+        beamDstHalo.setAttribute('cx', x.toFixed(1));
+        beamDstHalo.setAttribute('cy', y.toFixed(1));
+        beamDstDot.setAttribute('cx', x.toFixed(1));
+        beamDstDot.setAttribute('cy', y.toFixed(1));
+      }
+
+      function step() {
+        if (!beamTarget) { beamRaf = null; return; }
+        measure(beamTarget);
+        const ease = motionOff() ? 1 : 0.24;
+        cx += (tx - cx) * ease;
+        cy += (ty - cy) * ease;
+        paint(cx, cy);
+        if (Math.hypot(tx - cx, ty - cy) > 0.6) {
+          beamRaf = requestAnimationFrame(step);
+        } else {
+          cx = tx; cy = ty;
+          paint(cx, cy);
+          beamRaf = null;
+        }
+      }
+
+      function showBeam(el, id) {
+        if (!vrDetail.hidden || !ensureBeam()) return;
+        const item = items.find((x) => x.id === id);
+        if (!item) return;
+        beamTarget = el;
+        setBeamColor(item.accent);
+        measure(el);
+        if (!beamInit || motionOff()) {
+          cx = tx; cy = ty; beamInit = true;
+        }
+        paint(cx, cy);
+        beamSvg.dataset.active = 'true';
+        if (beamRaf === null && !motionOff()) {
+          beamRaf = requestAnimationFrame(step);
+        }
+      }
+
+      function hideBeam() {
+        beamTarget = null;
+        if (beamRaf !== null) {
+          cancelAnimationFrame(beamRaf);
+          beamRaf = null;
+        }
+        if (beamSvg) beamSvg.dataset.active = 'false';
+      }
+
+      document.querySelectorAll('[data-eng]').forEach((el) => {
+        const id = el.dataset.eng;
+        el.addEventListener('click', () => openItem(id, el));
+        el.addEventListener('pointerenter', (event) => {
+          if (event.pointerType === 'mouse') showBeam(el, id);
+        });
+        el.addEventListener('pointerleave', (event) => {
+          if (event.pointerType === 'mouse' && beamTarget === el) hideBeam();
+        });
+        el.addEventListener('focus', () => {
+          if (el.matches(':focus-visible')) showBeam(el, id);
+        });
+        el.addEventListener('blur', () => {
+          if (beamTarget === el) hideBeam();
+        });
+      });
+
+      if (vrDetailBack) {
+        vrDetailBack.addEventListener('click', () => {
+          activeId = null;
+          hideBeam();
+          if (lastTrigger) requestAnimationFrame(() => lastTrigger.focus({ preventScroll: true }));
+        });
+      }
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !vrDetail.hidden && activeId !== null) {
+          activeId = null;
+          hideBeam();
+          if (lastTrigger) requestAnimationFrame(() => lastTrigger.focus({ preventScroll: true }));
+        }
+      }, true);
+
+      window.addEventListener('resize', () => {
+        if (beamTarget) {
+          measure(beamTarget);
+          paint(cx, cy);
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

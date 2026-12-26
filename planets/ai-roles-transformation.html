@@ -4,58 +4,209 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>AI Roles Transformation · Moini</title>
-  <link rel="stylesheet" href="../assets/planet-page.css">
+  <link rel="stylesheet" href="../assets/planet-page.css?v=20261227">
 </head>
 <body data-slug="ai-roles-transformation" data-topic="AI Roles Transformation">
-  <section class="vr-world" id="vr-world" data-open="true" data-detail="false" style="--vr-accent:#f78cc5" aria-label="AI Roles Transformation workspace">
+  <section class="vr-world vr-world-pyramid" id="vr-world" data-open="true" data-detail="false" style="--vr-accent:#f78cc5" aria-label="AI-Native Roles Transformation Pyramid">
     <div class="vr-floor" aria-hidden="true"></div>
     <div class="vr-screen" id="vr-screen">
       <header class="vr-toolbar">
         <a class="vr-back" id="vr-back" href="../index.html?return=ai-roles-transformation">&larr; Return to planets</a>
-        <h1 class="vr-heading" id="vr-heading">AI Roles Transformation</h1>
+        <div class="vr-heading-group">
+          <h1 class="vr-heading" id="vr-heading">AI-Native Roles Transformation Pyramid</h1>
+          <p class="vr-subtitle">Evolving workforce capability from broad AI literacy to specialized AI-native roles</p>
+        </div>
         <span class="vr-topic-index" id="vr-topic-index">Topic 5 / 10</span>
       </header>
       <div class="vr-divider" aria-hidden="true"></div>
-      <div class="vr-panels" id="vr-panels" aria-label="Topic options">
-    <div class="vr-panel">
-      <button type="button" class="vr-tile" style="--tile-glow:#2c5970" data-question="Which tasks should be automated, augmented or retained by people?">
-        <span class="vr-tile-title">Role redesign</span>
-        <span class="vr-tile-desc">Map changing responsibilities as AI augments enterprise work.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-      <button type="button" class="vr-tile" style="--tile-glow:#4f437d" data-question="Where is human review necessary in the workflow?">
-        <span class="vr-tile-title">Human-agent teaming</span>
-        <span class="vr-tile-desc">Design effective collaboration between people and intelligent agents.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-    </div>
-    <div class="vr-panel">
-      <button type="button" class="vr-tile" style="--tile-glow:#366872" data-question="What learning paths prepare employees for redesigned roles?">
-        <span class="vr-tile-title">Skill architecture</span>
-        <span class="vr-tile-desc">Identify the skills and capabilities needed in AI-native teams.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-      <button type="button" class="vr-tile" style="--tile-glow:#245d58" data-question="Which roles are necessary for safe and scalable AI delivery?">
-        <span class="vr-tile-title">AI engineering roles</span>
-        <span class="vr-tile-desc">Explore engineering, evaluation, governance and platform specializations.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-    </div>
-    <div class="vr-panel">
-      <button type="button" class="vr-tile" style="--tile-glow:#66516e" data-question="How can leaders help employees embrace the transition?">
-        <span class="vr-tile-title">Change leadership</span>
-        <span class="vr-tile-desc">Build leadership support, communication and workforce engagement.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-      <button type="button" class="vr-tile" style="--tile-glow:#4c6490" data-question="Who owns outcomes, decisions and exceptions when agents contribute?">
-        <span class="vr-tile-title">Accountability</span>
-        <span class="vr-tile-desc">Define clear responsibility for AI-assisted outputs and actions.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-    </div>
+
+      <div class="vr-panels vr-pyramid-stage" id="vr-panels" aria-label="Interactive three-tier roles transformation pyramid">
+        <svg class="vr-pyramid-svg" id="pyramid-svg" viewBox="0 0 980 436" role="img" aria-label="Three-tier AI-Native Roles Transformation Pyramid">
+          <defs>
+            <!-- Top Tier: Amethyst Purple 3D metallic gradients -->
+            <linearGradient id="pyr-g1" x1="15%" y1="0%" x2="88%" y2="100%">
+              <stop offset="0%" stop-color="#c084ff"/>
+              <stop offset="35%" stop-color="#934be8"/>
+              <stop offset="100%" stop-color="#58219e"/>
+            </linearGradient>
+            <linearGradient id="pyr-b1-left" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#e9cfff" stop-opacity=".75"/>
+              <stop offset="100%" stop-color="#a664f2" stop-opacity=".18"/>
+            </linearGradient>
+            <linearGradient id="pyr-b1-bot" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#3c1170" stop-opacity=".2"/>
+              <stop offset="100%" stop-color="#28094d" stop-opacity=".85"/>
+            </linearGradient>
+
+            <!-- Middle Tier: Sapphire Blue 3D metallic gradients -->
+            <linearGradient id="pyr-g2" x1="12%" y1="0%" x2="88%" y2="100%">
+              <stop offset="0%" stop-color="#69afff"/>
+              <stop offset="38%" stop-color="#2d74d6"/>
+              <stop offset="100%" stop-color="#134185"/>
+            </linearGradient>
+            <linearGradient id="pyr-b2-left" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#cce7ff" stop-opacity=".78"/>
+              <stop offset="100%" stop-color="#4e9af5" stop-opacity=".2"/>
+            </linearGradient>
+            <linearGradient id="pyr-b2-bot" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#0d2f63" stop-opacity=".2"/>
+              <stop offset="100%" stop-color="#081e42" stop-opacity=".88"/>
+            </linearGradient>
+
+            <!-- Bottom Tier: Luminous Teal 3D metallic gradients -->
+            <linearGradient id="pyr-g3" x1="10%" y1="0%" x2="90%" y2="100%">
+              <stop offset="0%" stop-color="#38d4c8"/>
+              <stop offset="40%" stop-color="#149692"/>
+              <stop offset="100%" stop-color="#075355"/>
+            </linearGradient>
+            <linearGradient id="pyr-b3-left" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#a8fff7" stop-opacity=".78"/>
+              <stop offset="100%" stop-color="#24bdb4" stop-opacity=".2"/>
+            </linearGradient>
+            <linearGradient id="pyr-b3-bot" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#054144" stop-opacity=".2"/>
+              <stop offset="100%" stop-color="#03292b" stop-opacity=".9"/>
+            </linearGradient>
+
+            <!-- Brushed metallic sheen overlay -->
+            <linearGradient id="pyr-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity=".18"/>
+              <stop offset="28%" stop-color="#ffffff" stop-opacity=".06"/>
+              <stop offset="68%" stop-color="#000000" stop-opacity=".04"/>
+              <stop offset="100%" stop-color="#000000" stop-opacity=".26"/>
+            </linearGradient>
+
+            <!-- Soft ground shadow below pyramid -->
+            <radialGradient id="pyr-floor-shadow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#16aaa2" stop-opacity=".32"/>
+              <stop offset="65%" stop-color="#0a283c" stop-opacity=".16"/>
+              <stop offset="100%" stop-color="#040c19" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+
+          <!-- Ambient base reflection glow -->
+          <ellipse cx="320" cy="420" rx="300" ry="15" fill="url(#pyr-floor-shadow)" aria-hidden="true"/>
+
+          <!-- TIER 3 (BOTTOM): Upskilling Existing Roles for AI -->
+          <g class="vr-pyr-tier" role="button" tabindex="0" data-tier="upskill" style="--tier-glow:#24c4b8" aria-label="Tier 1: Upskilling Existing Roles for AI — Build AI literacy and proficiency at scale">
+            <!-- Base face -->
+            <polygon class="vr-pyr-face" points="124.7,295 515.3,295 598,414 42,414" fill="url(#pyr-g3)" stroke="#5ef2e680" stroke-width="1.2" stroke-linejoin="round"/>
+            <polygon points="124.7,295 515.3,295 598,414 42,414" fill="url(#pyr-sheen)" pointer-events="none"/>
+            <!-- 3D beveled edges -->
+            <polygon points="124.7,295 140,303 60,406 42,414" fill="url(#pyr-b3-left)" pointer-events="none"/>
+            <polygon points="515.3,295 500,303 580,406 598,414" fill="#04393b" opacity=".52" pointer-events="none"/>
+            <polygon points="42,414 60,406 580,406 598,414" fill="url(#pyr-b3-bot)" pointer-events="none"/>
+            <line x1="126" y1="295.5" x2="514" y2="295.5" stroke="#a6fff8" stroke-width="1.4" opacity=".65" pointer-events="none"/>
+
+            <!-- Rising bar chart icon -->
+            <g transform="translate(320 330)" fill="none" stroke="#f0fffe" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" pointer-events="none">
+              <rect x="-20" y="2" width="8" height="11" rx="1"/>
+              <rect x="-6" y="-5" width="8" height="18" rx="1"/>
+              <rect x="8" y="-12" width="8" height="25" rx="1"/>
+              <path d="M-20 -4c10-2 22-8 34-16"/>
+              <path d="M7 -20h7v7"/>
+            </g>
+            <!-- Label -->
+            <g text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" pointer-events="none">
+              <text x="320" y="370">Upskilling Existing</text>
+              <text x="320" y="396">Roles for AI</text>
+            </g>
+
+            <!-- Callout leader line & right statement -->
+            <g pointer-events="none">
+              <line class="vr-pyr-callout-line" x1="557" y1="355" x2="642" y2="355" stroke="#5feae0" stroke-opacity=".78" stroke-width="1.4"/>
+              <circle cx="557" cy="355" r="5" fill="#ffffff" stroke="#18b0a8" stroke-width="2"/>
+              <rect x="642" y="330" width="4" height="50" rx="2" fill="#24c4b8"/>
+              <text class="vr-pyr-callout-text" x="660" y="350" fill="#e6f4f7" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600">Build AI literacy and</text>
+              <text class="vr-pyr-callout-text" x="660" y="374" fill="#e6f4f7" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600">proficiency at scale</text>
+            </g>
+          </g>
+
+          <!-- TIER 2 (MIDDLE): Transition from Traditional to AI-Native Roles -->
+          <g class="vr-pyr-tier" role="button" tabindex="0" data-tier="transition" style="--tier-glow:#4b96ff" aria-label="Tier 2: Transition from Traditional to AI-Native Roles — Redefine roles and ways of working">
+            <polygon class="vr-pyr-face" points="214.4,166 425.6,166 508.3,285 131.7,285" fill="url(#pyr-g2)" stroke="#88c2ff80" stroke-width="1.2" stroke-linejoin="round"/>
+            <polygon points="214.4,166 425.6,166 508.3,285 131.7,285" fill="url(#pyr-sheen)" pointer-events="none"/>
+            <polygon points="214.4,166 229,174 149,277 131.7,285" fill="url(#pyr-b2-left)" pointer-events="none"/>
+            <polygon points="425.6,166 411,174 491,277 508.3,285" fill="#0c2f66" opacity=".52" pointer-events="none"/>
+            <polygon points="131.7,285 149,277 491,277 508.3,285" fill="url(#pyr-b2-bot)" pointer-events="none"/>
+            <line x1="216" y1="166.5" x2="424" y2="166.5" stroke="#cce6ff" stroke-width="1.4" opacity=".68" pointer-events="none"/>
+
+            <!-- Interlocking gears icon -->
+            <g transform="translate(320 201)" fill="none" stroke="#f2f8ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" pointer-events="none">
+              <circle cx="-9" cy="0" r="9.5" stroke-dasharray="3.2 2.4" stroke-width="3.2"/>
+              <circle cx="-9" cy="0" r="4"/>
+              <circle cx="12" cy="-5" r="7" stroke-dasharray="2.6 2.1" stroke-width="2.8"/>
+              <circle cx="12" cy="-5" r="2.8"/>
+            </g>
+            <!-- Label -->
+            <g text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="700" pointer-events="none">
+              <text x="320" y="239">Transition from Traditional</text>
+              <text x="320" y="263">to AI-Native Roles</text>
+            </g>
+
+            <!-- Callout leader line & right statement -->
+            <g pointer-events="none">
+              <line class="vr-pyr-callout-line" x1="467.3" y1="226" x2="642" y2="226" stroke="#70b0ff" stroke-opacity=".78" stroke-width="1.4"/>
+              <circle cx="467.3" cy="226" r="5" fill="#ffffff" stroke="#3682e8" stroke-width="2"/>
+              <rect x="642" y="201" width="4" height="50" rx="2" fill="#4b96ff"/>
+              <text class="vr-pyr-callout-text" x="660" y="221" fill="#e6f0fc" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600">Redefine roles and</text>
+              <text class="vr-pyr-callout-text" x="660" y="245" fill="#e6f0fc" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600">ways of working</text>
+            </g>
+          </g>
+
+          <!-- TIER 1 (TOP APEX): New & Emerging AI Roles -->
+          <g class="vr-pyr-tier" role="button" tabindex="0" data-tier="emerging" style="--tier-glow:#a86bff" aria-label="Tier 3: New &amp; Emerging AI Roles — Create new AI-specialized capabilities">
+            <polygon class="vr-pyr-face" points="320,14 418.7,156 221.3,156" fill="url(#pyr-g1)" stroke="#d7a8ff85" stroke-width="1.2" stroke-linejoin="round"/>
+            <polygon points="320,14 418.7,156 221.3,156" fill="url(#pyr-sheen)" pointer-events="none"/>
+            <polygon points="320,14 320,30 238,148 221.3,156" fill="url(#pyr-b1-left)" pointer-events="none"/>
+            <polygon points="320,14 320,30 402,148 418.7,156" fill="#3a126e" opacity=".48" pointer-events="none"/>
+            <polygon points="221.3,156 238,148 402,148 418.7,156" fill="url(#pyr-b1-bot)" pointer-events="none"/>
+
+            <!-- AI microchip icon -->
+            <g transform="translate(320 76) scale(.9)" fill="none" stroke="#faf5ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" pointer-events="none">
+              <rect x="-13" y="-12" width="26" height="24" rx="4"/>
+              <path d="M-7 -17v5M0 -17v5M7 -17v5M-7 12v5M0 12v5M7 12v5M-18 -5h5M-18 5h5M13 -5h5M13 5h5"/>
+              <text x="0" y="4.5" text-anchor="middle" fill="#faf5ff" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="800">AI</text>
+            </g>
+            <!-- Label -->
+            <g text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" pointer-events="none">
+              <text x="320" y="121">New &amp; Emerging</text>
+              <text x="320" y="140">AI Roles</text>
+            </g>
+
+            <!-- Callout leader line & right statement -->
+            <g pointer-events="none">
+              <line class="vr-pyr-callout-line" x1="381.2" y1="102" x2="642" y2="102" stroke="#c38fff" stroke-opacity=".78" stroke-width="1.4"/>
+              <circle cx="381.2" cy="102" r="5" fill="#ffffff" stroke="#934be8" stroke-width="2"/>
+              <rect x="642" y="77" width="4" height="50" rx="2" fill="#a86bff"/>
+              <text class="vr-pyr-callout-text" x="660" y="97" fill="#f2eafc" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600">Create new AI-specialized</text>
+              <text class="vr-pyr-callout-text" x="660" y="121" fill="#f2eafc" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600">capabilities</text>
+            </g>
+          </g>
+        </svg>
+
+        <!-- Mobile / portrait quick-select cards below the pyramid -->
+        <div class="vr-pyramid-cards" aria-label="Transformation tier shortcuts">
+          <button type="button" class="vr-pyramid-card" data-tier-btn="emerging" style="--tc:#a86bff">
+            <strong>New &amp; Emerging AI Roles</strong>
+            <span>Create new AI-specialized capabilities</span>
+          </button>
+          <button type="button" class="vr-pyramid-card" data-tier-btn="transition" style="--tc:#4b96ff">
+            <strong>Transition from Traditional to AI-Native Roles</strong>
+            <span>Redefine roles and ways of working</span>
+          </button>
+          <button type="button" class="vr-pyramid-card" data-tier-btn="upskill" style="--tc:#24c4b8">
+            <strong>Upskilling Existing Roles for AI</strong>
+            <span>Build AI literacy and proficiency at scale</span>
+          </button>
+        </div>
+
+        <p class="vr-pyramid-footnote">Click any pyramid layer to explore role redesign, required skills &amp; leadership focus</p>
       </div>
+
       <article class="vr-detail" id="vr-detail" hidden>
-        <button type="button" class="vr-detail-back" id="vr-detail-back">&larr; Topic options</button>
+        <button type="button" class="vr-detail-back" id="vr-detail-back">&larr; Roles pyramid</button>
+        <span class="vr-detail-era" id="vr-detail-era" hidden></span>
         <h2 id="vr-detail-title"></h2>
         <p id="vr-detail-description"></p>
         <p class="vr-question" id="vr-detail-question"></p>
@@ -65,15 +216,335 @@
     <div class="vr-avatar" aria-hidden="true"></div>
   </section>
 
-  <!--
-    Add page-specific content for "AI Roles Transformation" in two ways:
-    1) Inside any tile above: put HTML (paragraphs, lists, links, images) inside its <template class="vr-tile-body">...</template>.
-       It will appear automatically inside the detail panel when that tile is clicked.
-    2) Below the VR stage: add <section class="planet-section">...</section> inside <main class="planet-content"> below.
-       When empty, no extra space or scrollbar is shown.
-  -->
   <main class="planet-content" id="planet-content"></main>
 
   <script src="../assets/planet-page.js"></script>
+  <script>
+    (function () {
+      const tiers = [
+        {
+          id: 'upskill',
+          era: 'Foundation Layer · Broad Workforce',
+          color: '#24c4b8',
+          title: 'Upskilling Existing Roles for AI',
+          desc: 'Build AI literacy and proficiency at scale so every employee confidently applies approved AI assistants, validates outputs, and follows responsible-use norms.',
+          question: 'What practical learning paths and safe habits prepare employees to work effectively alongside AI in their current roles?',
+          roles: ['All business & operations staff', 'Product managers & analysts', 'Finance, legal, HR & support teams'],
+          focus: ['Skill architecture: role-based fluency & prompting', 'Change leadership: champions & safe experimentation', 'Critical verification, data privacy & acceptable use'],
+          metrics: ['Active weekly copilot adoption by function', 'Hands-on AI proficiency assessment completion', 'Verified hours saved and rework reduction']
+        },
+        {
+          id: 'transition',
+          era: 'Transformation Layer · Core Delivery Teams',
+          color: '#4b96ff',
+          title: 'Transition from Traditional to AI-Native Roles',
+          desc: 'Redefine roles and ways of working by redesigning responsibilities, workflows, and accountability around human–agent collaboration.',
+          question: 'Which tasks should be automated, augmented, or retained by humans — and where must human review stay mandatory?',
+          roles: ['AI-native software & QA engineers', 'Augmented solution architects & designers', 'Operations leads supervising agent loops'],
+          focus: ['Role redesign: shift from manual execution to direction', 'Human–agent teaming & clear escalation gates', 'Accountability for AI-assisted outputs & exceptions'],
+          metrics: ['Share of workflows redesigned for human–AI teaming', 'Cycle-time compression with maintained quality', 'Human override & exception-handling SLA']
+        },
+        {
+          id: 'emerging',
+          era: 'Apex Layer · Specialized Capabilities',
+          color: '#a86bff',
+          title: 'New & Emerging AI Roles',
+          desc: 'Create new AI-specialized capabilities responsible for designing, evaluating, securing, governing, and operating intelligent systems at enterprise scale.',
+          question: 'Which dedicated specializations are essential to deliver safe, reliable, and differentiated AI capabilities continuously?',
+          roles: ['AI Systems & Agent Architects', 'Context / Knowledge & Evaluation Engineers', 'LLMOps, AgentOps & Responsible AI Leads'],
+          focus: ['AI engineering roles across build, eval & runtime', 'Model & agent governance, safety & red-teaming', 'Cross-functional platform & value stewardship'],
+          metrics: ['Production eval pass rate & reliability SLOs', 'Time to stand up governed agentic capabilities', 'Retention & depth of specialized AI talent']
+        }
+      ];
+
+      const vrWorld = document.getElementById('vr-world');
+      const vrAvatar = vrWorld ? vrWorld.querySelector('.vr-avatar') : null;
+      const vrPanels = document.getElementById('vr-panels');
+      const vrDetail = document.getElementById('vr-detail');
+      const vrDetailBack = document.getElementById('vr-detail-back');
+      const vrDetailEra = document.getElementById('vr-detail-era');
+      const vrDetailTitle = document.getElementById('vr-detail-title');
+      const vrDetailDescription = document.getElementById('vr-detail-description');
+      const vrDetailQuestion = document.getElementById('vr-detail-question');
+      const vrDetailExtra = document.getElementById('vr-detail-extra');
+      const motionOff = () => document.body.dataset.motion === 'off';
+
+      let activeId = null;
+      let lastTrigger = null;
+
+      function makeListCard(heading, entries) {
+        const card = document.createElement('div');
+        card.className = 'vr-maturity-mini';
+        const strong = document.createElement('strong');
+        strong.textContent = heading;
+        const ul = document.createElement('ul');
+        entries.forEach((text) => {
+          const li = document.createElement('li');
+          li.textContent = text;
+          ul.appendChild(li);
+        });
+        card.append(strong, ul);
+        return card;
+      }
+
+      function openTier(id, trigger) {
+        const idx = tiers.findIndex((t) => t.id === id);
+        if (idx < 0) return;
+        const t = tiers[idx];
+        activeId = t.id;
+        lastTrigger = trigger || document.querySelector('.vr-pyr-tier[data-tier="' + t.id + '"]');
+        hideBeam();
+
+        vrDetail.style.setProperty('--detail-accent', t.color);
+        vrDetailEra.textContent = t.era;
+        vrDetailEra.hidden = false;
+        vrDetailTitle.textContent = t.title;
+        vrDetailDescription.textContent = t.desc;
+        vrDetailQuestion.textContent = t.question;
+        vrDetailQuestion.hidden = false;
+
+        vrDetailExtra.replaceChildren();
+        const grid = document.createElement('div');
+        grid.className = 'vr-maturity-grid';
+        grid.append(
+          makeListCard('Representative Roles', t.roles),
+          makeListCard('Transformation Focus', t.focus),
+          makeListCard('Success Measures', t.metrics)
+        );
+        vrDetailExtra.appendChild(grid);
+
+        const nav = document.createElement('div');
+        nav.className = 'vr-maturity-nav';
+        if (idx > 0) {
+          const prev = tiers[idx - 1];
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.textContent = '← ' + prev.title;
+          b.addEventListener('click', () => openTier(prev.id));
+          nav.appendChild(b);
+        } else {
+          nav.appendChild(document.createElement('span'));
+        }
+        if (idx < tiers.length - 1) {
+          const next = tiers[idx + 1];
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.textContent = next.title + ' →';
+          b.addEventListener('click', () => openTier(next.id));
+          nav.appendChild(b);
+        }
+        vrDetailExtra.appendChild(nav);
+        vrDetailExtra.hidden = false;
+
+        vrPanels.hidden = true;
+        vrDetail.hidden = false;
+        vrWorld.dataset.detail = 'true';
+        vrDetail.scrollTop = 0;
+        vrDetailBack.focus({ preventScroll: true });
+      }
+
+      // Dynamic holographic laser beam from the VR avatar headset onto the hovered pyramid tier.
+      const SVG_NS = 'http://www.w3.org/2000/svg';
+      let beamSvg = null, beamCone = null, beamGlow = null, beamCore = null, beamPulse = null;
+      let beamSrcHalo = null, beamDstHalo = null, beamDstDot = null;
+      let beamGrad = null, beamConeGrad = null, beamSrcGrad = null, beamDstGrad = null;
+      let beamTarget = null, beamRaf = null, beamInit = false;
+      let sx = 0, sy = 0, tx = 0, ty = 0, cx = 0, cy = 0;
+
+      function mk(tag, attrs) {
+        const el = document.createElementNS(SVG_NS, tag);
+        Object.keys(attrs || {}).forEach((k) => el.setAttribute(k, String(attrs[k])));
+        return el;
+      }
+
+      function ensureBeam() {
+        if (beamSvg || !vrWorld || !vrAvatar) return beamSvg;
+        beamSvg = mk('svg', { class: 'vr-beam-layer', 'aria-hidden': 'true' });
+        const defs = mk('defs');
+        beamGrad = mk('linearGradient', { id: 'p-beam-grad', gradientUnits: 'userSpaceOnUse' });
+        beamGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.94' }),
+          mk('stop', { offset: '40%', 'stop-color': '#4b96ff', 'stop-opacity': '0.88' }),
+          mk('stop', { offset: '100%', 'stop-color': '#ffffff', 'stop-opacity': '0.94' })
+        );
+        beamConeGrad = mk('linearGradient', { id: 'p-beam-cone', gradientUnits: 'userSpaceOnUse' });
+        beamConeGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#4b96ff', 'stop-opacity': '0.28' }),
+          mk('stop', { offset: '65%', 'stop-color': '#4b96ff', 'stop-opacity': '0.13' }),
+          mk('stop', { offset: '100%', 'stop-color': '#4b96ff', 'stop-opacity': '0.02' })
+        );
+        beamSrcGrad = mk('radialGradient', { id: 'p-beam-src' });
+        beamSrcGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.95' }),
+          mk('stop', { offset: '45%', 'stop-color': '#4b96ff', 'stop-opacity': '0.52' }),
+          mk('stop', { offset: '100%', 'stop-color': '#4b96ff', 'stop-opacity': '0' })
+        );
+        beamDstGrad = mk('radialGradient', { id: 'p-beam-dst' });
+        beamDstGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.94' }),
+          mk('stop', { offset: '40%', 'stop-color': '#4b96ff', 'stop-opacity': '0.52' }),
+          mk('stop', { offset: '100%', 'stop-color': '#4b96ff', 'stop-opacity': '0' })
+        );
+        const blur = mk('filter', { id: 'p-beam-blur', x: '-40%', y: '-40%', width: '180%', height: '180%' });
+        blur.append(mk('feGaussianBlur', { stdDeviation: '3.6' }));
+        defs.append(beamGrad, beamConeGrad, beamSrcGrad, beamDstGrad, blur);
+
+        beamCone = mk('polygon', { fill: 'url(#p-beam-cone)' });
+        beamGlow = mk('line', { stroke: 'url(#p-beam-grad)', 'stroke-width': '6.8', 'stroke-linecap': 'round', filter: 'url(#p-beam-blur)', opacity: '0.75' });
+        beamCore = mk('line', { stroke: 'url(#p-beam-grad)', 'stroke-width': '1.9', 'stroke-linecap': 'round', opacity: '0.94' });
+        beamPulse = mk('line', { class: 'vr-beam-pulse', stroke: '#ffffff', 'stroke-width': '2.5', 'stroke-linecap': 'round', opacity: '0.9' });
+        beamSrcHalo = mk('circle', { r: '17', fill: 'url(#p-beam-src)' });
+        beamDstHalo = mk('circle', { r: '25', fill: 'url(#p-beam-dst)' });
+        beamDstDot = mk('circle', { r: '3.1', fill: '#ffffff' });
+
+        beamSvg.append(defs, beamCone, beamGlow, beamCore, beamPulse, beamSrcHalo, beamDstHalo, beamDstDot);
+        vrWorld.appendChild(beamSvg);
+        return beamSvg;
+      }
+
+      function setBeamColor(accent) {
+        beamGrad.children[1].setAttribute('stop-color', accent);
+        [0, 1, 2].forEach((i) => beamConeGrad.children[i].setAttribute('stop-color', accent));
+        [1, 2].forEach((i) => {
+          beamSrcGrad.children[i].setAttribute('stop-color', accent);
+          beamDstGrad.children[i].setAttribute('stop-color', accent);
+        });
+      }
+
+      function measure(tierEl) {
+        const w = vrWorld.getBoundingClientRect();
+        const a = vrAvatar.getBoundingClientRect();
+        const target = tierEl.querySelector('.vr-pyr-face') || tierEl;
+        const t = target.getBoundingClientRect();
+        sx = a.left + a.width * 0.5 - w.left;
+        sy = a.top + a.height * 0.28 - w.top;
+        tx = t.left + t.width * 0.5 - w.left;
+        ty = t.top + t.height * 0.5 - w.top;
+        beamSvg.setAttribute('viewBox', '0 0 ' + Math.max(1, w.width) + ' ' + Math.max(1, w.height));
+      }
+
+      function paint(x, y) {
+        const dx = x - sx, dy = y - sy;
+        const len = Math.hypot(dx, dy) || 1;
+        const nx = -dy / len, ny = dx / len;
+        beamCone.setAttribute('points',
+          (sx + nx * 4.5).toFixed(1) + ',' + (sy + ny * 4.5).toFixed(1) + ' ' +
+          (sx - nx * 4.5).toFixed(1) + ',' + (sy - ny * 4.5).toFixed(1) + ' ' +
+          (x - nx * 30).toFixed(1) + ',' + (y - ny * 30).toFixed(1) + ' ' +
+          (x + nx * 30).toFixed(1) + ',' + (y + ny * 30).toFixed(1)
+        );
+        [beamGrad, beamConeGrad].forEach((g) => {
+          g.setAttribute('x1', sx.toFixed(1));
+          g.setAttribute('y1', sy.toFixed(1));
+          g.setAttribute('x2', x.toFixed(1));
+          g.setAttribute('y2', y.toFixed(1));
+        });
+        [beamGlow, beamCore, beamPulse].forEach((l) => {
+          l.setAttribute('x1', sx.toFixed(1));
+          l.setAttribute('y1', sy.toFixed(1));
+          l.setAttribute('x2', x.toFixed(1));
+          l.setAttribute('y2', y.toFixed(1));
+        });
+        beamSrcHalo.setAttribute('cx', sx.toFixed(1));
+        beamSrcHalo.setAttribute('cy', sy.toFixed(1));
+        beamDstHalo.setAttribute('cx', x.toFixed(1));
+        beamDstHalo.setAttribute('cy', y.toFixed(1));
+        beamDstDot.setAttribute('cx', x.toFixed(1));
+        beamDstDot.setAttribute('cy', y.toFixed(1));
+      }
+
+      function step() {
+        if (!beamTarget) { beamRaf = null; return; }
+        measure(beamTarget);
+        const ease = motionOff() ? 1 : 0.24;
+        cx += (tx - cx) * ease;
+        cy += (ty - cy) * ease;
+        paint(cx, cy);
+        if (Math.hypot(tx - cx, ty - cy) > 0.6) {
+          beamRaf = requestAnimationFrame(step);
+        } else {
+          cx = tx; cy = ty;
+          paint(cx, cy);
+          beamRaf = null;
+        }
+      }
+
+      function showBeam(id) {
+        if (!vrDetail.hidden || !ensureBeam()) return;
+        const t = tiers.find((x) => x.id === id);
+        const tierEl = document.querySelector('.vr-pyr-tier[data-tier="' + id + '"]');
+        if (!t || !tierEl) return;
+        beamTarget = tierEl;
+        setBeamColor(t.color);
+        measure(tierEl);
+        if (!beamInit || motionOff()) {
+          cx = tx; cy = ty; beamInit = true;
+        }
+        paint(cx, cy);
+        beamSvg.dataset.active = 'true';
+        if (beamRaf === null && !motionOff()) {
+          beamRaf = requestAnimationFrame(step);
+        }
+      }
+
+      function hideBeam() {
+        beamTarget = null;
+        if (beamRaf !== null) {
+          cancelAnimationFrame(beamRaf);
+          beamRaf = null;
+        }
+        if (beamSvg) beamSvg.dataset.active = 'false';
+      }
+
+      document.querySelectorAll('.vr-pyr-tier').forEach((tierEl) => {
+        const id = tierEl.dataset.tier;
+        tierEl.addEventListener('click', () => openTier(id, tierEl));
+        tierEl.addEventListener('keydown', (event) => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            openTier(id, tierEl);
+          }
+        });
+        tierEl.addEventListener('pointerenter', (event) => {
+          if (event.pointerType === 'mouse') showBeam(id);
+        });
+        tierEl.addEventListener('pointerleave', (event) => {
+          if (event.pointerType === 'mouse') hideBeam();
+        });
+        tierEl.addEventListener('focus', () => {
+          if (tierEl.matches(':focus-visible')) showBeam(id);
+        });
+        tierEl.addEventListener('blur', hideBeam);
+      });
+
+      document.querySelectorAll('[data-tier-btn]').forEach((btn) => {
+        const id = btn.dataset.tierBtn;
+        btn.addEventListener('click', () => openTier(id, btn));
+      });
+
+      if (vrDetailBack) {
+        vrDetailBack.addEventListener('click', () => {
+          activeId = null;
+          hideBeam();
+          if (lastTrigger) requestAnimationFrame(() => lastTrigger.focus({ preventScroll: true }));
+        });
+      }
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !vrDetail.hidden && activeId !== null) {
+          activeId = null;
+          hideBeam();
+          if (lastTrigger) requestAnimationFrame(() => lastTrigger.focus({ preventScroll: true }));
+        }
+      }, true);
+
+      window.addEventListener('resize', () => {
+        if (beamTarget) {
+          measure(beamTarget);
+          paint(cx, cy);
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
