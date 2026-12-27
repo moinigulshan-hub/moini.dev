@@ -508,11 +508,13 @@ html,body{width:100%;min-height:100%;margin:0}
 @media(max-width:500px){.stats-toolbar{margin-bottom:18px}.stats-toolbar h1{width:100%}.stats-kpis{gap:7px}.stats-kpi{padding:11px 8px}.stats-kpi span{font-size:11px}.stats-kpi strong{font-size:26px}.stats-table{font-size:12px}.stats-table th{font-size:11px}}
 
 /* Dark full-width footer bar with left-aligned controls across desktop, tablet, and mobile. */
-.site-footer{width:100%;background:#0e1c22;color:#e8f2f4;border-top:1px solid #24404a;padding:8px 18px calc(8px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:nowrap;flex:0 0 auto;position:relative;z-index:8;font:400 clamp(11px,.8vw,12.5px)/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.012em}
-.site-footer .footer-controls{display:flex;align-items:center;gap:8px;flex:0 0 auto}
-.site-footer .stats-launch,.site-footer .motion-toggle{position:static;inset:auto;top:auto;right:auto;bottom:auto;left:auto;margin:0;display:inline-flex;align-items:center;justify-content:center;min-height:28px;padding:5px 12px;border:1px solid #3c6572;border-radius:16px;background:#162d36;color:#e8f2f4;font:600 11px/1.1 "Helvetica Neue",Helvetica,Arial,sans-serif;white-space:nowrap;cursor:pointer;pointer-events:auto;transition:background .18s,border-color .18s}
-.site-footer .stats-launch:hover,.site-footer .motion-toggle:hover,.site-footer .stats-launch:focus-visible,.site-footer .motion-toggle:focus-visible{background:#1f3f4b;border-color:#5ea2b5;box-shadow:0 0 0 2px #5ea2b533}
-.site-footer .stats-launch:focus-visible,.site-footer .motion-toggle:focus-visible{outline:2px solid #6bc4da;outline-offset:2px}
+.site-footer{width:100%;background:#0e1c22;color:#e8f2f4;border-top:1px solid #24404a;padding:8px 16px calc(8px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:nowrap;flex:0 0 auto;position:relative;z-index:8;font:400 clamp(10.5px,.74vw,12px)/1.38 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.01em}
+.site-footer .footer-controls,.site-footer .footer-right{display:flex;align-items:center;gap:6px;flex:0 0 auto}
+.site-footer .stats-launch,.site-footer .motion-toggle,.site-footer .linkedin-qr{position:static;inset:auto;top:auto;right:auto;bottom:auto;left:auto;transform:none;width:auto;margin:0;display:inline-flex;align-items:center;justify-content:center;min-height:28px;padding:5px 11px;border:1px solid #3c6572;border-radius:16px;background:#162d36;color:#e8f2f4;font:600 11px/1.1 "Helvetica Neue",Helvetica,Arial,sans-serif;white-space:nowrap;cursor:pointer;pointer-events:auto;box-shadow:none;transition:background .18s,border-color .18s}
+.site-footer .linkedin-qr img{display:none!important}
+.site-footer .linkedin-caption{margin:0;font:inherit;color:inherit;display:inline}
+.site-footer .stats-launch:hover,.site-footer .motion-toggle:hover,.site-footer .linkedin-qr:hover,.site-footer .stats-launch:focus-visible,.site-footer .motion-toggle:focus-visible,.site-footer .linkedin-qr:focus-visible{background:#1f3f4b;border-color:#5ea2b5;transform:none;box-shadow:0 0 0 2px #5ea2b533}
+.site-footer .stats-launch:focus-visible,.site-footer .motion-toggle:focus-visible,.site-footer .linkedin-qr:focus-visible{outline:2px solid #6bc4da;outline-offset:2px}
 .site-footer-text{margin:0;flex:1 1 auto;text-align:center;color:#e8f2f4;text-wrap:balance}
 @media (min-width:851px) and (orientation:landscape){
  body{display:flex;flex-direction:column;min-height:100vh;min-height:100svh;background:#0e1c22}
@@ -521,8 +523,10 @@ html,body{width:100%;min-height:100%;margin:0}
 }
 @media (max-width:850px),(orientation:portrait){
  .home-footer{justify-content:flex-end}
- .site-footer{flex-wrap:wrap;justify-content:flex-start;gap:8px 12px;padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
- .site-footer-text{flex:1 1 100%;font-size:11.5px;line-height:1.42}
+ .site-footer{flex-wrap:wrap;justify-content:space-between;gap:8px 10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+ .site-footer .footer-controls{order:1}
+ .site-footer .footer-right{order:2}
+ .site-footer-text{order:3;flex:1 1 100%;font-size:11.5px;line-height:1.42}
 }
 
 /* ==== Homepage layout: Golden wave (z:0) -> Semi-Circle behind avatar (z:1) -> Avatar (z:2) -> 5 left / 5 right corporate topic buttons (z:6) ==== */
@@ -584,7 +588,7 @@ html,body{width:100%;min-height:100%;margin:0}
 }
 /* Remove spheres, icons, moons, rings, dots, and inner numbers — show uniform numbered title blocks on the arc. */
 .orbit-options .orb,.orbit-options .planet-icon,.orbit-options .moon-system,.orbit-options .saturn-system,.orbit-options .planet-number{display:none!important}
-/* Corporate slightly rounded executive buttons radiating from the semi-circle (45% inside). */
+/* Corporate slightly rounded dark-gradient executive buttons radiating from the semi-circle. */
 .orbit-options .orbit-label,.orbit-options[data-moving="true"] .orbit-node .orbit-label{
  position:absolute;
  top:50%;
@@ -603,14 +607,14 @@ html,body{width:100%;min-height:100%;margin:0}
  height:32px;
  max-width:none;
  white-space:nowrap;
- color:#132a36;
- background:linear-gradient(180deg,#ffffff 0%,#f3f7f9 100%);
- border:1px solid #bfd0d8;
+ color:#eef5f7;
+ background:linear-gradient(180deg,#213c47 0%,#142730 55%,#0d1c23 100%);
+ border:1px solid #355866;
  padding:4px 11px 4px 6px;
  border-radius:6px;
  backdrop-filter:none;
  -webkit-backdrop-filter:none;
- box-shadow:0 1px 2px rgba(14,28,34,.08),0 3px 10px rgba(14,28,34,.10),inset 0 1px 0 rgba(255,255,255,.95);
+ box-shadow:0 2px 6px rgba(8,18,24,.28),0 5px 14px rgba(10,22,28,.20),inset 0 1px 0 rgba(255,255,255,.14);
  pointer-events:auto;
  cursor:pointer;
  transition:color .18s,background .18s,border-color .18s,box-shadow .18s,transform .18s
@@ -653,10 +657,10 @@ html,body{width:100%;min-height:100%;margin:0}
 .orbit-options .orbit-node[data-current="true"] .orbit-label,
 .orbit-options .orbit-node:hover .orbit-label,
 .orbit-options .orbit-node:focus-visible .orbit-label{
- color:#0f2e48;
- background:linear-gradient(180deg,#ffffff 0%,#e9f2f8 100%);
- border-color:#265b8a;
- box-shadow:0 0 0 2px rgba(38,91,138,.14),0 5px 14px rgba(14,28,34,.18)
+ color:#ffffff;
+ background:linear-gradient(180deg,#2a4d5c 0%,#1a3440 58%,#11242d 100%);
+ border-color:#d4a64a;
+ box-shadow:0 0 0 2px rgba(212,166,74,.22),0 6px 16px rgba(8,18,24,.34),inset 0 1px 0 rgba(255,255,255,.20)
 }
 .orbit-options[data-moving="true"] .orbit-node[data-side="left"][data-current="true"] .orbit-label,
 .orbit-options .orbit-node[data-side="left"]:hover .orbit-label,
@@ -664,17 +668,63 @@ html,body{width:100%;min-height:100%;margin:0}
 .orbit-options[data-moving="true"] .orbit-node[data-side="right"][data-current="true"] .orbit-label,
 .orbit-options .orbit-node[data-side="right"]:hover .orbit-label,
 .orbit-options .orbit-node[data-side="right"]:focus-visible .orbit-label{transform:translate(-30%,-50%) scale(1.04)}
-.home-footer .linkedin-qr{left:50%;right:auto;bottom:10px;width:clamp(58px,4.6vw,78px);padding:4px 4px 3px;transform:translateX(-50%);z-index:8}
-.home-footer .linkedin-qr:hover,.home-footer .linkedin-qr:focus-visible{transform:translateX(-50%) translateY(-2px)}
-.home-footer .linkedin-caption{margin:3px 0 1px;font-size:clamp(7.5px,.58vw,9.5px);line-height:1.12}
+
+/* Half Iron Man Arc Reactor light on the center chest of the dark charcoal t-shirt + vivid multi-colored flowing conduits. */
+.arc-flows{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none;overflow:visible}
+.arc-flow-base{fill:none;stroke-width:2.6;stroke-linecap:round;opacity:.62;transition:stroke-width .22s,opacity .22s,filter .22s}
+.arc-flow-pulse{fill:none;stroke-width:4.0;stroke-linecap:round;stroke-dasharray:38 78;animation:arc-flow 2.3s linear infinite;filter:drop-shadow(0 0 6px rgba(255,255,255,.78));transition:stroke-width .22s,filter .22s}
+.arc-flow-group[data-active="true"] .arc-flow-base{opacity:1;stroke-width:3.8}
+.arc-flow-group[data-active="true"] .arc-flow-pulse{stroke-width:5.2;animation-duration:1.25s;filter:drop-shadow(0 0 10px rgba(255,255,255,.98))}
+@keyframes arc-flow{from{stroke-dashoffset:116}to{stroke-dashoffset:0}}
+
+.arc-reactor{
+ position:absolute;
+ z-index:4;
+ left:50%;
+ bottom:0;
+ width:clamp(132px,11.2vw,176px);
+ height:clamp(66px,5.6vw,88px);
+ transform:translateX(-50%);
+ pointer-events:none;
+ overflow:visible
+}
+.arc-reactor::before{
+ content:"";
+ position:absolute;
+ left:50%;
+ bottom:0;
+ width:190%;
+ height:220%;
+ transform:translateX(-50%);
+ border-radius:50% 50% 0 0;
+ background:radial-gradient(ellipse at 50% 100%,rgba(116,240,255,.46) 0%,rgba(52,208,238,.22) 34%,rgba(24,148,190,.07) 60%,transparent 76%);
+ pointer-events:none;
+ animation:reactor-aura 3.2s ease-in-out infinite
+}
+.arc-reactor svg{position:relative;display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 -2px 12px rgba(72,226,255,.55))}
+.arc-core-pulse{transform-origin:100px 100px;animation:reactor-core 3.2s ease-in-out infinite}
+@keyframes reactor-aura{0%,100%{opacity:.78;transform:translateX(-50%) scale(1)}50%{opacity:1;transform:translateX(-50%) scale(1.07)}}
+@keyframes reactor-core{0%,100%{opacity:.92;transform:scale(.97)}50%{opacity:1;transform:scale(1.04)}}
+.hero[data-motion="off"] .arc-flow-pulse,
+.hero[data-motion="off"] .arc-reactor::before,
+.hero[data-motion="off"] .arc-core-pulse{animation-play-state:paused!important}
+@media (max-width:850px),(orientation:portrait){
+ .arc-flows{display:none}
+ .arc-reactor{width:clamp(108px,26vw,146px);height:clamp(54px,13vw,73px)}
+}
+@media (orientation:portrait) and (min-width:700px){
+ .arc-flows{display:block}
+ .arc-reactor{width:clamp(118px,15vw,156px);height:clamp(59px,7.5vw,78px)}
+}
+
 .hero-description,.listen-panel{top:47%;width:19%}
-.hero-description{left:2.2%;font-size:clamp(12px,1.08vw,17px)}
+.hero-description{left:4.3%;width:17.5%;font-size:clamp(12px,1.08vw,17px)}
 .listen-panel{right:2.2%}
 .listen-copy{font-size:clamp(12px,1.05vw,16px)}
 
 @media (orientation:landscape) and (min-width:851px) and (max-aspect-ratio:17/10){
  .hero-description,.listen-panel{top:46%;width:18.5%}
- .hero-description{font-size:clamp(11px,1.05vw,15px)}
+ .hero-description{left:4.3%;width:17%;font-size:clamp(11px,1.05vw,15px)}
  .listen-copy{font-size:clamp(11px,1.02vw,14.5px)}
  .bust{width:min(58vw,82svh);bottom:-5%}
  .wave-canvas{top:56%;height:55%}
@@ -687,7 +737,6 @@ html,body{width:100%;min-height:100%;margin:0}
  .orbit-options[data-moving="true"] .orbit-node[data-side="right"] .orbit-label,
  .orbit-options .orbit-node[data-side="right"] .orbit-label{padding:3px 8px 3px 5px;left:0;right:auto}
  .label-num{min-width:18px;height:18px;font-size:9.5px}
- .home-footer .linkedin-qr{width:clamp(54px,4.6vw,72px);bottom:8px;left:50%;right:auto;transform:translateX(-50%)}
 }
 @media (max-width:850px),(orientation:portrait){
  .bust{z-index:2;width:min(94vw,620px);bottom:auto;top:19%}
@@ -699,11 +748,10 @@ html,body{width:100%;min-height:100%;margin:0}
  .orbit-options .orbit-node,.orbit-options .orbit-node.medium,.orbit-options .orbit-node.small{--size:0px;width:0;height:0}
  .orbit-options .orbit-label,.orbit-options[data-moving="true"] .orbit-node .orbit-label{display:none!important}
  .mobile-planet-orb{display:none!important}
+ .mobile-topic-button{background:linear-gradient(180deg,#213c47 0%,#142730 55%,#0d1c23 100%);border:1px solid #355866;color:#eef5f7;border-radius:6px;box-shadow:0 2px 6px rgba(8,18,24,.24),inset 0 1px 0 rgba(255,255,255,.12)}
+ .mobile-topic-button:hover,.mobile-topic-button:focus-visible{background:linear-gradient(180deg,#2a4d5c 0%,#1a3440 58%,#11242d 100%);border-color:#d4a64a;color:#ffffff}
  .mobile-topic-number{font-size:12px;font-weight:750;flex:0 0 23px;height:23px;border-radius:4px;background:var(--mobile-gradient);color:#fff;display:grid;place-items:center;text-shadow:0 1px 1px rgba(0,0,0,.4)}
  .mobile-topic-name{font-weight:600;font-size:clamp(11px,3vw,14px)}
- .home-footer{justify-content:center}
- .home-footer .linkedin-qr{position:relative;left:auto;right:auto;bottom:auto;transform:none;width:clamp(68px,16vw,96px)}
- .home-footer .linkedin-qr:hover,.home-footer .linkedin-qr:focus-visible{transform:translateY(-2px)}
 }
 @media (orientation:portrait) and (min-width:700px){
  .bust{z-index:2;top:var(--tablet-head-top);bottom:auto;width:var(--tablet-bust)}
@@ -713,7 +761,6 @@ html,body{width:100%;min-height:100%;margin:0}
  .orbit-options .orbit-node,.orbit-options .orbit-node.medium,.orbit-options .orbit-node.small{--size:0px;width:0;height:0}
  .orbit-options .orbit-label,.orbit-options[data-moving="true"] .orbit-node .orbit-label{display:flex!important;font-size:clamp(8px,.95vw,9.8px);width:clamp(166px,21.5vw,202px);height:28px}
  .label-num{min-width:17px;height:17px;font-size:9px}
- .home-footer .linkedin-qr{position:absolute;left:50%;right:auto;bottom:10px;transform:translateX(-50%);width:clamp(58px,7.5vw,78px)}
 }
 
 </style>
@@ -735,6 +782,56 @@ html,body{width:100%;min-height:100%;margin:0}
 <canvas class="wave-canvas" id="wave-canvas" aria-hidden="true"></canvas>
 <div class="halo-semicircle" id="halo-semicircle" aria-hidden="true"></div>
 <div class="bust"><div class="sprite human" aria-hidden="true"></div><div class="sprite robot" aria-hidden="true"></div><svg class="visor-arc-text" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><defs><path id="visor-top-arc" d="M 330,260 Q 515,140 700,260"/></defs><text><textPath href="#visor-top-arc" startOffset="50%" text-anchor="middle">AI ARCHITECT OF THE FUTURE</textPath></text></svg><div class="turn-sprite" id="turn-a" data-frame="1" data-show="false" aria-hidden="true"></div><div class="turn-sprite" id="turn-b" data-frame="1" data-show="false" aria-hidden="true"></div><div class="topic-dialog" id="topic-dialog" data-visible="false" aria-hidden="true" role="status" aria-live="polite"><span class="dialog-invitation" id="dialog-invitation"></span><span class="dialog-topic" id="dialog-topic"></span></div></div>
+<svg class="arc-flows" id="arc-flows" aria-hidden="true"></svg>
+<div class="arc-reactor" id="arc-reactor" aria-hidden="true">
+ <svg viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+   <radialGradient id="arc-bezel" cx="50%" cy="100%" r="100%">
+    <stop offset="68%" stop-color="#0a1620"/>
+    <stop offset="82%" stop-color="#2c4352"/>
+    <stop offset="91%" stop-color="#608094"/>
+    <stop offset="97%" stop-color="#1a2a36"/>
+    <stop offset="100%" stop-color="#0b131a"/>
+   </radialGradient>
+   <radialGradient id="arc-glow-ring" cx="50%" cy="100%" r="100%">
+    <stop offset="44%" stop-color="#e8fdff"/>
+    <stop offset="62%" stop-color="#6ff0ff"/>
+    <stop offset="82%" stop-color="#1dc6e6"/>
+    <stop offset="100%" stop-color="#09607a"/>
+   </radialGradient>
+   <radialGradient id="arc-core" cx="50%" cy="100%" r="100%">
+    <stop offset="0%" stop-color="#ffffff"/>
+    <stop offset="42%" stop-color="#e6fdff"/>
+    <stop offset="68%" stop-color="#6ceeff"/>
+    <stop offset="88%" stop-color="#14c2e6" stop-opacity=".85"/>
+    <stop offset="100%" stop-color="#0c6e8e" stop-opacity="0"/>
+   </radialGradient>
+   <clipPath id="arc-half-clip"><rect x="0" y="0" width="200" height="100"/></clipPath>
+  </defs>
+  <g clip-path="url(#arc-half-clip)">
+   <!-- Outer gunmetal bezel ring -->
+   <circle cx="100" cy="100" r="96" fill="url(#arc-bezel)" stroke="#7ea2b8" stroke-width="1"/>
+   <!-- Dark inner housing -->
+   <circle cx="100" cy="100" r="80" fill="#07131b" stroke="#9beeff" stroke-width=".9" stroke-opacity=".65"/>
+   <!-- Glowing segmented cyan outer coil ring -->
+   <circle cx="100" cy="100" r="64" fill="none" stroke="url(#arc-glow-ring)" stroke-width="26" stroke-opacity=".95"/>
+   <!-- 10 precision dark titanium radial spokes dividing the reactor into 10 glowing segments -->
+   <g id="arc-spokes"></g>
+   <!-- Crisp outer & inner metallic framing rings -->
+   <circle cx="100" cy="100" r="78" fill="none" stroke="#c8f7ff" stroke-width="1.2" stroke-opacity=".8"/>
+   <circle cx="100" cy="100" r="50" fill="#0a1924" stroke="#6f9bb2" stroke-width="3.2"/>
+   <!-- Notched inner titanium ring -->
+   <circle cx="100" cy="100" r="42" fill="none" stroke="#8ff2ff" stroke-width="1.8" stroke-dasharray="3 3.2" stroke-opacity=".88"/>
+   <circle cx="100" cy="100" r="36" fill="#0b2836" stroke="#b5f8ff" stroke-width="1.1"/>
+   <!-- Blazing white-cyan plasma core -->
+   <g class="arc-core-pulse">
+    <circle cx="100" cy="100" r="34" fill="url(#arc-core)"/>
+    <circle cx="100" cy="100" r="22" fill="#e9feff" fill-opacity=".92"/>
+    <circle cx="100" cy="100" r="14" fill="#ffffff"/>
+   </g>
+  </g>
+ </svg>
+</div>
 <div class="fade"></div>
 
 <button class="face" id="face" aria-label="Activate AI agent headgear, smoked transparent VR visor and boom microphone" aria-pressed="false"></button>
@@ -768,7 +865,7 @@ html,body{width:100%;min-height:100%;margin:0}
  <audio id="perspective-audio" preload="metadata"></audio>
 </section>
 
-<footer class="home-footer"><button class="linkedin-qr" id="linkedin-qr" type="button" aria-label="Enlarge LinkedIn QR code"><img src="data:image/webp;base64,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" alt="Connect on LinkedIn"><span class="linkedin-caption">Connect on LinkedIn</span></button></footer>
+<!-- LinkedIn QR button moved into site-footer controls -->
 <section class="vr-world" id="vr-world" data-open="false" data-detail="false" aria-hidden="true" aria-label="Immersive AI exploration transition">
  <div class="vr-floor" aria-hidden="true"></div>
  <div class="vr-screen" id="vr-screen">
@@ -783,7 +880,7 @@ html,body{width:100%;min-height:100%;margin:0}
 </section>
 
 </main>
-<footer class="site-footer" aria-label="Footer"><div class="footer-controls"><button class="stats-launch" id="stats-launch" type="button" aria-label="View visitor statistics">Stats</button><button type="button" class="motion-toggle" id="motion-toggle" aria-pressed="true">Motion on</button></div><p class="site-footer-text">This point of view is a reflection of the intellectual capital I’ve cultivated and the thought leadership I aim to contribute - Mohammed Abdul Qadeer Moini</p></footer>
+<footer class="site-footer" aria-label="Footer"><div class="footer-controls"><button class="stats-launch" id="stats-launch" type="button" aria-label="View visitor statistics">Stats</button><button type="button" class="motion-toggle" id="motion-toggle" aria-pressed="true">Motion on</button></div><p class="site-footer-text">This point of view is a reflection of the intellectual capital I’ve cultivated and the thought leadership I aim to contribute - Mohammed Abdul Qadeer Moini</p><div class="footer-right"><button class="linkedin-qr" id="linkedin-qr" type="button" aria-label="Enlarge LinkedIn QR code"><img src="data:image/webp;base64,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" alt="Connect on LinkedIn"><span class="linkedin-caption">Connect on LinkedIn</span></button></div></footer>
 <dialog class="qr-dialog" id="qr-dialog" aria-label="LinkedIn QR code"><img id="qr-large" alt="Connect on LinkedIn QR code"><p class="qr-dialog-caption">Connect on LinkedIn</p><button class="qr-dialog-close" id="qr-close" type="button">Close</button></dialog>
 <dialog class="stats-page" id="visitor-stats" aria-labelledby="stats-title">
  <div class="stats-shell">
@@ -1074,11 +1171,124 @@ function layOutPlanets(){
   });
 }
 
+// Build 10 dark titanium radial coil spokes around the Arc Reactor ring (matching reference geometry).
+const arcSpokes=document.getElementById('arc-spokes');
+if(arcSpokes){
+  let spokesHtml='';
+  for(let i=0;i<10;i++){
+    const ang=i*36 - 180; // Spans cleanly across full circle; upper clip shows 5 glowing segments symmetrically.
+    spokesHtml+=`<g transform="rotate(${ang} 100 100)">`
+      +`<polygon points="94,21 106,21 104.2,52 95.8,52" fill="#182732" stroke="#6d8ea2" stroke-width=".9"/>`
+      +`<line x1="100" y1="22" x2="100" y2="51" stroke="#0c151d" stroke-width="1.6"/>`
+      +`</g>`;
+  }
+  arcSpokes.innerHTML=spokesHtml;
+}
+
+const arcFlowsEl=document.getElementById('arc-flows');
+const arcReactorEl=document.getElementById('arc-reactor');
+let activeFlowIndex=-1;
+function updateActiveArcFlow(){
+  if(!arcFlowsEl)return;
+  arcFlowsEl.querySelectorAll('.arc-flow-group').forEach(g=>{
+    g.dataset.active=String(Number(g.dataset.index)===activeFlowIndex);
+  });
+}
+function drawArcFlows(){
+  if(!arcFlowsEl||!arcReactorEl)return;
+  const flowRect=arcFlowsEl.getBoundingClientRect();
+  if(!flowRect.width||!flowRect.height)return;
+  const W=flowRect.width,H=flowRect.height;
+  arcFlowsEl.setAttribute('viewBox',`0 0 ${W.toFixed(1)} ${H.toFixed(1)}`);
+  const rx=arcReactorEl.getBoundingClientRect();
+  const rcx=(rx.left - flowRect.left) + rx.width*0.5;
+  const rcy=(rx.top - flowRect.top) + rx.height; // Flat bottom horizon center of the half reactor.
+  const rimR=rx.width*0.44;
+
+  // Vivid multi-colored energy palette matching each of the 10 buttons, converging into blazing cyan-white at the reactor.
+  const flowColors=[
+    {c1:'#ff7a33',c2:'#ffbe5c'}, // 1  AI Evolution (orange-amber)
+    {c1:'#9a66ff',c2:'#d4a8ff'}, // 2  Enterprise AI Maturity (violet)
+    {c1:'#2988ff',c2:'#72d6ff'}, // 3  AI Native Strategy (cobalt-sky)
+    {c1:'#18c896',c2:'#70ffcf'}, // 4  AI Native Engineering (emerald)
+    {c1:'#ef4b92',c2:'#ff9ec8'}, // 5  AI Roles Transformation (magenta-rose)
+    {c1:'#16c4d8',c2:'#86f8ff'}, // 6  Outcome Engineering with AI (aqua-cyan)
+    {c1:'#72c936',c2:'#d2f56e'}, // 7  AI Adoption (lime-green)
+    {c1:'#7888d8',c2:'#c2caff'}, // 8  AI Native Security (indigo-silver)
+    {c1:'#3a86d8',c2:'#9cd4ff'}, // 9  AI Reference Architectures (sapphire)
+    {c1:'#e6a820',c2:'#ffe66d'}  // 10 Return on AI Investment (gold)
+  ];
+
+  // Angles on upper dome rim where each of the 10 streams plugs in (left 1..5, right 6..10).
+  const leftTargets=[166,149,132,115,99];
+  const rightTargets=[81,65,48,31,14];
+
+  let defsHtml='';
+  let groupsHtml='';
+
+  waveOrder.forEach((node,index)=>{
+    if(!node)return;
+    const label=node.querySelector('.orbit-label');
+    if(!label)return;
+    const btnW=label.offsetWidth;
+    const nodeX=parseFloat(node.style.getPropertyValue('--x'));
+    const nodeY=parseFloat(node.style.getPropertyValue('--y'));
+    if(!btnW||Number.isNaN(nodeX)||Number.isNaN(nodeY))return;
+    const isLeft=index<5;
+    // Compute exact dead-center inner edge from mathematical anchor + final transform (-70% left / -30% right)
+    // so lines NEVER drift due to CSS transform transitions on initial load.
+    const x1=isLeft?(nodeX + btnW*0.30 - 2):(nodeX - btnW*0.30 + 2);
+    const y1=nodeY;
+    // End cleanly on the upper rim of the half Arc Reactor dome.
+    const deg=isLeft?leftTargets[index]:rightTargets[index-5];
+    const rad=deg*Math.PI/180;
+    const x2=rcx + rimR*Math.cos(rad);
+    const y2=rcy - rimR*Math.sin(rad);
+    // Exit strictly horizontally from the exact middle of the button edge, then flow smoothly into the reactor.
+    const dx=x2-x1,dy=y2-y1;
+    const cp1x=x1 + dx*0.42;
+    const cp1y=y1;
+    const cp2x=x2 - dx*0.18;
+    const cp2y=y2 - Math.abs(dy)*0.36 - 14;
+    const d=`M ${x1.toFixed(1)} ${y1.toFixed(1)} C ${cp1x.toFixed(1)} ${cp1y.toFixed(1)} ${cp2x.toFixed(1)} ${cp2y.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}`;
+    const fc=flowColors[index];
+    const baseGid=`arc-base-${index}`;
+    const pulseGid=`arc-pulse-${index}`;
+    defsHtml+=`<linearGradient id="${baseGid}" gradientUnits="userSpaceOnUse" x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}">`
+      +`<stop offset="0%" stop-color="${fc.c1}"/>`
+      +`<stop offset="55%" stop-color="${fc.c2}"/>`
+      +`<stop offset="100%" stop-color="#8bf4ff"/>`
+      +`</linearGradient>`
+      +`<linearGradient id="${pulseGid}" gradientUnits="userSpaceOnUse" x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}">`
+      +`<stop offset="0%" stop-color="${fc.c2}"/>`
+      +`<stop offset="55%" stop-color="${fc.c1}"/>`
+      +`<stop offset="92%" stop-color="#b8faff"/>`
+      +`<stop offset="100%" stop-color="#ffffff"/>`
+      +`</linearGradient>`;
+    const delay=(-index*0.23).toFixed(2);
+    groupsHtml+=`<g class="arc-flow-group" data-index="${index}" data-active="${index===activeFlowIndex}">`
+      +`<path class="arc-flow-base" d="${d}" stroke="url(#${baseGid})"/>`
+      +`<path class="arc-flow-pulse" d="${d}" stroke="url(#${pulseGid})" style="animation-delay:${delay}s"/>`
+      +`</g>`;
+  });
+  arcFlowsEl.innerHTML=`<defs>${defsHtml}</defs>${groupsHtml}`;
+}
+
+waveOrder.forEach((node,index)=>{
+  if(!node)return;
+  node.addEventListener('pointerenter',()=>{activeFlowIndex=index;updateActiveArcFlow()});
+  node.addEventListener('pointerleave',()=>{if(activeFlowIndex===index){activeFlowIndex=-1;updateActiveArcFlow()}});
+  node.addEventListener('focus',()=>{activeFlowIndex=index;updateActiveArcFlow()});
+  node.addEventListener('blur',()=>{if(activeFlowIndex===index){activeFlowIndex=-1;updateActiveArcFlow()}});
+});
+
 orbit.dataset.moving='true';
 resizeWaveCanvas();
 layOutPlanets();
+drawArcFlows();
 drawWave(waveTime);
-window.addEventListener('resize',()=>{resizeWaveCanvas();drawWave(waveTime);layOutPlanets()});
+window.addEventListener('load',()=>{layOutPlanets();drawArcFlows()});
+window.addEventListener('resize',()=>{resizeWaveCanvas();drawWave(waveTime);layOutPlanets();drawArcFlows()});
 
 function animateOrbit(time){
   const dt=previousTime===null?0:Math.min(Math.max(time-previousTime,0),100);
