@@ -472,17 +472,11 @@ html,body{width:100%;min-height:100%;margin:0}
 .linkedin-caption{display:block;margin:5px 0 2px;font:600 clamp(9px,0.75vw,12px)/1.18 Arial,sans-serif;color:#182b33;text-align:center;overflow-wrap:normal}
 .qr-dialog-caption{margin:12px 0 0;text-align:center;font-size:15px;font-weight:600;color:#20343e}
 
-/* Reserve a compact upper strip for the Stats control without obscuring the wordmark. */
+/* Reserve focus styling for the Stats control and dialog controls. */
 .stats-launch{position:absolute;top:6px;right:4%;z-index:9;display:flex;align-items:center;gap:6px;padding:6px 12px;min-height:30px;border:1px solid #b5cdd1;border-radius:20px;background:#f8fcfce8;color:#174251;cursor:pointer;font:600 12px/1.1 Arial,sans-serif}
 .stats-launch:hover,.stats-launch:focus-visible{border-color:#247f96;box-shadow:0 2px 12px #1a597526}
 .stats-launch:focus-visible,.stats-page button:focus-visible,.stats-page select:focus-visible{outline:2px solid #278aa4;outline-offset:3px}
-@media (min-width:851px) and (orientation:landscape){.portrait-stage{top:36px}}
-@media (max-width:850px),(orientation:portrait){.hero{padding-top:38px}.portrait-stage{top:auto}}
-@media (orientation:portrait) and (min-width:700px){
- .hero-description,.listen-panel{top:calc(var(--tablet-stage)*.38 + 38px)}
- .home-footer{top:calc(var(--tablet-stage) + 38px)}
- .hero[data-listening="true"] .listen-panel{top:auto}
-}
+@media (max-width:850px),(orientation:portrait){.hero{padding-top:0}.portrait-stage{top:auto}}
 .stats-page{position:fixed;inset:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;padding:0;border:0;color:#16313b;background:#eef6f7;overflow:auto;font-family:Arial,sans-serif}
 .stats-page::backdrop{background:#0717259c}
 .stats-shell{max-width:1050px;margin:auto;padding:clamp(16px,4vw,44px) clamp(16px,5vw,50px) 45px}
@@ -513,11 +507,28 @@ html,body{width:100%;min-height:100%;margin:0}
 .stats-chart-dates{display:flex;justify-content:space-between;gap:12px;font-size:11px;color:#56707a;margin-top:8px}
 @media(max-width:500px){.stats-toolbar{margin-bottom:18px}.stats-toolbar h1{width:100%}.stats-kpis{gap:7px}.stats-kpi{padding:11px 8px}.stats-kpi span{font-size:11px}.stats-kpi strong{font-size:26px}.stats-table{font-size:12px}.stats-table th{font-size:11px}}
 
+/* Dark full-width footer bar with left-aligned controls across desktop, tablet, and mobile. */
+.site-footer{width:100%;background:#0e1c22;color:#e8f2f4;border-top:1px solid #24404a;padding:8px 18px calc(8px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:nowrap;flex:0 0 auto;position:relative;z-index:8;font:400 clamp(11px,.8vw,12.5px)/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.012em}
+.site-footer .footer-controls{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+.site-footer .stats-launch,.site-footer .motion-toggle{position:static;inset:auto;top:auto;right:auto;bottom:auto;left:auto;margin:0;display:inline-flex;align-items:center;justify-content:center;min-height:28px;padding:5px 12px;border:1px solid #3c6572;border-radius:16px;background:#162d36;color:#e8f2f4;font:600 11px/1.1 "Helvetica Neue",Helvetica,Arial,sans-serif;white-space:nowrap;cursor:pointer;pointer-events:auto;transition:background .18s,border-color .18s}
+.site-footer .stats-launch:hover,.site-footer .motion-toggle:hover,.site-footer .stats-launch:focus-visible,.site-footer .motion-toggle:focus-visible{background:#1f3f4b;border-color:#5ea2b5;box-shadow:0 0 0 2px #5ea2b533}
+.site-footer .stats-launch:focus-visible,.site-footer .motion-toggle:focus-visible{outline:2px solid #6bc4da;outline-offset:2px}
+.site-footer-text{margin:0;flex:1 1 auto;text-align:center;color:#e8f2f4;text-wrap:balance}
+@media (min-width:851px) and (orientation:landscape){
+ body{display:flex;flex-direction:column;min-height:100vh;min-height:100svh;background:#0e1c22}
+ .hero{flex:1 1 auto;height:auto;min-height:450px}
+ .portrait-stage{top:0}
+}
+@media (max-width:850px),(orientation:portrait){
+ .home-footer{justify-content:flex-end}
+ .site-footer{flex-wrap:wrap;justify-content:flex-start;gap:8px 12px;padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+ .site-footer-text{flex:1 1 100%;font-size:11.5px;line-height:1.42}
+}
+
 </style>
 </head>
 <body>
 <main class="hero" id="hero" data-active="false">
-<button class="stats-launch" id="stats-launch" type="button" aria-label="View visitor statistics">Stats</button>
 <div class="portrait-stage" id="portrait-stage">
 <svg class="tagline" viewBox="0 0 1250 80" preserveAspectRatio="none" role="img" aria-label="AI Native Open Engineering with"><text x="4" y="64" textLength="1209" lengthAdjust="spacing" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="70" font-weight="300" fill="#172329">AI Native Open Engineering with</text></svg>
 <!-- Geometric MOINI wordmark deliberately layered behind the portrait. -->
@@ -567,7 +578,7 @@ html,body{width:100%;min-height:100%;margin:0}
  <audio id="perspective-audio" preload="metadata"></audio>
 </section>
 
-<footer class="home-footer"><button type="button" class="motion-toggle" id="motion-toggle" aria-pressed="true">Motion on</button><button class="linkedin-qr" id="linkedin-qr" type="button" aria-label="Enlarge LinkedIn QR code"><img src="data:image/webp;base64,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" alt="Connect on LinkedIn"><span class="linkedin-caption">Connect on LinkedIn</span></button></footer>
+<footer class="home-footer"><button class="linkedin-qr" id="linkedin-qr" type="button" aria-label="Enlarge LinkedIn QR code"><img src="data:image/webp;base64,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" alt="Connect on LinkedIn"><span class="linkedin-caption">Connect on LinkedIn</span></button></footer>
 <section class="vr-world" id="vr-world" data-open="false" data-detail="false" aria-hidden="true" aria-label="Immersive AI exploration transition">
  <div class="vr-floor" aria-hidden="true"></div>
  <div class="vr-screen" id="vr-screen">
@@ -582,6 +593,7 @@ html,body{width:100%;min-height:100%;margin:0}
 </section>
 
 </main>
+<footer class="site-footer" aria-label="Footer"><div class="footer-controls"><button class="stats-launch" id="stats-launch" type="button" aria-label="View visitor statistics">Stats</button><button type="button" class="motion-toggle" id="motion-toggle" aria-pressed="true">Motion on</button></div><p class="site-footer-text">This point of view is a reflection of the intellectual capital I’ve cultivated and the thought leadership I aim to contribute - Mohammed Abdul Qadeer Moini</p></footer>
 <dialog class="qr-dialog" id="qr-dialog" aria-label="LinkedIn QR code"><img id="qr-large" alt="Connect on LinkedIn QR code"><p class="qr-dialog-caption">Connect on LinkedIn</p><button class="qr-dialog-close" id="qr-close" type="button">Close</button></dialog>
 <dialog class="stats-page" id="visitor-stats" aria-labelledby="stats-title">
  <div class="stats-shell">
@@ -669,7 +681,7 @@ const reduced=matchMedia('(prefers-reduced-motion:reduce)');
 const motionToggle=document.getElementById('motion-toggle');
 let motionOverride=null;
 try{localStorage.removeItem("moini-motion")}catch(e){}
-let motionEnabled=!reduced.matches;
+let motionEnabled=true;
 function syncMotion(){
  hero.dataset.motion=motionEnabled?'on':'off';
  motionToggle.textContent=motionEnabled?'Motion on':'Motion off';
@@ -677,7 +689,7 @@ function syncMotion(){
 }
 syncMotion();
 motionToggle.addEventListener('click',()=>{motionEnabled=!motionEnabled;motionOverride=motionEnabled;syncMotion()});
-function preferenceChanged(){if(motionOverride===null){motionEnabled=!reduced.matches;syncMotion()}}
+function preferenceChanged(){if(motionOverride===null){motionEnabled=true;syncMotion()}}
 if(reduced.addEventListener)reduced.addEventListener('change',preferenceChanged);else if(reduced.addListener)reduced.addListener(preferenceChanged);
 const sequence=[
   'AI Evolution',
@@ -910,7 +922,8 @@ function animateHeadTurn(fromU,toU,durationMs,onProgress){
     turnRaf=requestAnimationFrame(step);
   });
 }
-function setHomeInert(on){Array.from(hero.children).forEach(child=>{if(child!==vrWorld)child.inert=on})}
+const siteFooter=document.querySelector('.site-footer');
+function setHomeInert(on){Array.from(hero.children).forEach(child=>{if(child!==vrWorld)child.inert=on});if(siteFooter)siteFooter.inert=on}
 function prepareVRStage(control){
   const topic=control.dataset.topic;
   vrHeading.textContent=topic||'';
@@ -1056,7 +1069,7 @@ function recordPageVisit(){
  visitInFlight=post();
 }
 recordPageVisit();
-window.addEventListener("pageshow",event=>{if(event.persisted){motionOverride=null;motionEnabled=!reduced.matches;syncMotion();recordPageVisit()}});
+window.addEventListener("pageshow",event=>{if(event.persisted){motionOverride=null;motionEnabled=true;syncMotion();recordPageVisit()}});
 function countryLabel(code){
  if(code==="ZZ")return "Unknown";
  try{return new Intl.DisplayNames(["en"],{type:"region"}).of(code)||code}catch(e){return code}
