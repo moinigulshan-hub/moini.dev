@@ -4,58 +4,128 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>AI Reference Architectures · Moini</title>
-  <link rel="stylesheet" href="../assets/planet-page.css">
+  <link rel="stylesheet" href="../assets/planet-page.css?v=20261227e">
 </head>
 <body data-slug="ai-reference-architectures" data-topic="AI Reference Architectures">
-  <section class="vr-world" id="vr-world" data-open="true" data-detail="false" style="--vr-accent:#abcdea" aria-label="AI Reference Architectures workspace">
+  <section class="vr-world vr-world-arch" id="vr-world" data-open="true" data-detail="false" style="--vr-accent:#abcdea" aria-label="Federated, Composable Enterprise AI Architecture">
     <div class="vr-floor" aria-hidden="true"></div>
     <div class="vr-screen" id="vr-screen">
       <header class="vr-toolbar">
         <a class="vr-back" id="vr-back" href="../index.html?return=ai-reference-architectures">&larr; Return to planets</a>
-        <h1 class="vr-heading" id="vr-heading">AI Reference Architectures</h1>
+        <div class="vr-heading-group">
+          <h1 class="vr-heading" id="vr-heading">Federated, Composable Enterprise AI Architecture</h1>
+        </div>
         <span class="vr-topic-index" id="vr-topic-index">Topic 9 / 10</span>
       </header>
       <div class="vr-divider" aria-hidden="true"></div>
-      <div class="vr-panels" id="vr-panels" aria-label="Topic options">
-    <div class="vr-panel">
-      <button type="button" class="vr-tile" style="--tile-glow:#2c5970" data-question="Which orchestration pattern fits the workflow and risk level?">
-        <span class="vr-tile-title">Agentic architecture</span>
-        <span class="vr-tile-desc">Explore reusable patterns for planning, execution and coordination.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-      <button type="button" class="vr-tile" style="--tile-glow:#4f437d" data-question="How will document ingestion, retrieval and access control work together?">
-        <span class="vr-tile-title">RAG architecture</span>
-        <span class="vr-tile-desc">Connect retrieval, grounding and model reasoning to enterprise knowledge.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-    </div>
-    <div class="vr-panel">
-      <button type="button" class="vr-tile" style="--tile-glow:#366872" data-question="What data architecture supports reliable model context?">
-        <span class="vr-tile-title">Data foundation</span>
-        <span class="vr-tile-desc">Design governed data pipelines and reusable knowledge services.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-      <button type="button" class="vr-tile" style="--tile-glow:#245d58" data-question="How will teams select, monitor and switch models safely?">
-        <span class="vr-tile-title">Model gateway</span>
-        <span class="vr-tile-desc">Abstract model access, routing, policies and consumption controls.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-    </div>
-    <div class="vr-panel">
-      <button type="button" class="vr-tile" style="--tile-glow:#66516e" data-question="What telemetry will reveal failures across the AI stack?">
-        <span class="vr-tile-title">Observability</span>
-        <span class="vr-tile-desc">Capture traces, evaluation signals, costs and operational metrics.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-      <button type="button" class="vr-tile" style="--tile-glow:#4c6490" data-question="Which regulatory, performance and cost requirements determine placement?">
-        <span class="vr-tile-title">Hybrid deployment</span>
-        <span class="vr-tile-desc">Explore secure workload placement across cloud and enterprise environments.</span>
-        <template class="vr-tile-body"></template>
-      </button>
-    </div>
+
+      <div class="vr-panels vr-arch-stage" id="vr-panels" aria-label="Federated, Composable Enterprise AI Architecture diagram">
+        <!-- Top Banner: AI-Native Enterprise -->
+        <button type="button" class="vr-arch-banner" data-arch="enterprise">
+          <span class="vr-arch-banner-title">AI-Native Enterprise</span>
+          <span class="vr-arch-banner-sub">Business innovation &middot; Enterprise intelligence &middot; Measurable outcomes</span>
+        </button>
+
+        <!-- Down Arrow -->
+        <div class="vr-arch-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v13M7 10.5l5 5 5-5"/>
+          </svg>
+        </div>
+
+        <!-- Middle Container: Industrialized AI Delivery -->
+        <div class="vr-arch-mid">
+          <button type="button" class="vr-arch-mid-head" data-arch="delivery">
+            <span class="vr-arch-mid-title">Industrialized AI Delivery</span>
+            <span class="vr-arch-mid-sub">Reusable architecture patterns &middot; AI engineering &middot; AI operations &middot; Outcome engineering</span>
+          </button>
+
+          <div class="vr-arch-ind-label">Industry AI Reference Architectures</div>
+
+          <div class="vr-arch-ind-rows">
+            <div class="vr-arch-ind-row vr-arch-ind-row-7">
+              <a class="vr-arch-pill" href="https://aws.amazon.com/blogs/industries/ai-credit-analytics-across-amazon-s3-and-snowflake-with-amazon-bedrock-agentcore/" target="_blank" rel="noopener noreferrer" data-beam-color="#58b4ea"><span>Banking &amp; Finance</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-pill" href="https://aws.amazon.com/blogs/industries/automated-insurance-claims-processing-using-amazon-bedrock-knowledge-base-and-agents/" target="_blank" rel="noopener noreferrer" data-beam-color="#58b4ea"><span>Insurance</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-pill" href="https://aws.amazon.com/blogs/industries/orchestrating-clinical-generative-ai-workflows-using-aws-step-functions/" target="_blank" rel="noopener noreferrer" data-beam-color="#26c485"><span>Healthcare</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-pill" href="https://aws.amazon.com/blogs/industries/how-contract-manufacturers-can-increase-efficiency-with-generative-ai/" target="_blank" rel="noopener noreferrer" data-beam-color="#f2a452"><span>Manufacturing</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-pill" href="https://docs.cloud.google.com/architecture/genai-product-recommendations?hl=en" target="_blank" rel="noopener noreferrer" data-beam-color="#26c485"><span>Retail &amp; CPG</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-pill" href="https://aws.amazon.com/blogs/industries/building-ai-agents-for-telecom-network-operations/" target="_blank" rel="noopener noreferrer" data-beam-color="#a17cf0"><span>Telecom</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-pill" href="https://aws.amazon.com/blogs/industries/improving-utility-customer-experience-and-field-service-efficiency-using-generative-ai/" target="_blank" rel="noopener noreferrer" data-beam-color="#f2a452"><span>Energy &amp; Utilities</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+            </div>
+            <div class="vr-arch-ind-row vr-arch-ind-row-6">
+              <a class="vr-arch-pill" href="https://aws.amazon.com/blogs/publicsector/architecting-secure-ai-sandboxes-in-aws-govcloud-us/" target="_blank" rel="noopener noreferrer" data-beam-color="#a17cf0"><span>Public Sector</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-pill" href="https://aws.amazon.com/blogs/industries/enterprise-lab-in-the-loop-on-aws-how-sanofi-is-compressing-drug-discovery-from-years-to-weeks/" target="_blank" rel="noopener noreferrer" data-beam-color="#26c485"><span>Life Sciences &amp; Pharma</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-pill" href="https://aws.amazon.com/solutions/guidance/personalized-experiences-with-nlx-conversational-ai-on-aws/" target="_blank" rel="noopener noreferrer" data-beam-color="#58b4ea"><span>Travel &amp; Hospitality</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-pill" href="https://docs.aws.amazon.com/wellarchitected/latest/supply-chain-lens/planning-and-operations.html" target="_blank" rel="noopener noreferrer" data-beam-color="#f2a452"><span>Transport &amp; Logistics</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-pill" href="https://docs.cloud.google.com/architecture/genai-podcasts-from-commentary?hl=en" target="_blank" rel="noopener noreferrer" data-beam-color="#a17cf0"><span>Media &amp; Entertainment</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-pill" href="https://aws.amazon.com/blogs/publicsector/generative-ai-education-building-ai-solutions-using-course-lecture-content/" target="_blank" rel="noopener noreferrer" data-beam-color="#26c485"><span>Education</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Down Arrow -->
+        <div class="vr-arch-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v13M7 10.5l5 5 5-5"/>
+          </svg>
+        </div>
+
+        <!-- Bottom 3 Architecture Pillars -->
+        <div class="vr-arch-cols">
+          <!-- Column 1: Hyperscaler Native -->
+          <div class="vr-arch-col" style="--ac:#38a8e8;--at:#103551;--ab:#081e30">
+            <div class="vr-arch-col-head">
+              <div class="vr-arch-col-title">Hyperscaler Native</div>
+              <div class="vr-arch-col-sub">Speed, scale and integrated cloud services</div>
+              <div class="vr-arch-col-kicker">Official reference architectures</div>
+            </div>
+            <div class="vr-arch-links">
+              <a class="vr-arch-link" href="https://learn.microsoft.com/azure/well-architected/ai/architecture-pattern" target="_blank" rel="noopener noreferrer" data-beam-color="#38a8e8"><span>Microsoft Azure</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-link" href="https://aws.amazon.com/blogs/machine-learning/pluggable-agentic-ai-framework-a-seven-layer-composable-enterprise-agentic-ai-reference-architecture-on-amazon-bedrock-agentcore/" target="_blank" rel="noopener noreferrer" data-beam-color="#38a8e8"><span>AWS</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-link" href="https://docs.cloud.google.com/architecture/single-agent-ai-system-adk-cloud-run" target="_blank" rel="noopener noreferrer" data-beam-color="#38a8e8"><span>Google Cloud</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-link" href="https://docs.oracle.com/en/solutions/oci-genai-enterprise/index.html" target="_blank" rel="noopener noreferrer" data-beam-color="#38a8e8"><span>Oracle Cloud</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-link" href="https://cloud.ibm.com/docs/pattern-customer-managed-watsonx-gen-ai?topic=pattern-customer-managed-watsonx-gen-ai-terraform-ibm-cloudpak-data" target="_blank" rel="noopener noreferrer" data-beam-color="#38a8e8"><span>IBM Cloud</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+            </div>
+          </div>
+
+          <!-- Column 2: Technology Partner Led -->
+          <div class="vr-arch-col" style="--ac:#26c485;--at:#0f3e2e;--ab:#07201a">
+            <div class="vr-arch-col-head">
+              <div class="vr-arch-col-title">Technology Partner Led</div>
+              <div class="vr-arch-col-sub">Specialized and differentiated capabilities</div>
+              <div class="vr-arch-col-kicker">Official reference architectures</div>
+            </div>
+            <div class="vr-arch-links">
+              <a class="vr-arch-link" href="https://docs.databricks.com/gcp/en/assets/files/reference-use-case-gen-ai-agent-for-gcp-bd1da6b404fcef91ea539f19c37efb20.pdf" target="_blank" rel="noopener noreferrer" data-beam-color="#26c485"><span>Databricks</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-link" href="https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-search/cortex-search-agents" target="_blank" rel="noopener noreferrer" data-beam-color="#26c485"><span>Snowflake</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-link" href="https://www.ibm.com/docs/en/watsonx/saas?topic=watsonx-platform-architecture" target="_blank" rel="noopener noreferrer" data-beam-color="#26c485"><span>IBM watsonx</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-link" href="https://help.sap.com/docs/sap-ai-core/generative-ai/integrating-sap-business-data-cloud-with-sap-ai-core" target="_blank" rel="noopener noreferrer" data-beam-color="#26c485"><span>SAP AI</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-link" href="https://developer.salesforce.com/docs/ai/agentforce/guide/get-started.html" target="_blank" rel="noopener noreferrer" data-beam-color="#26c485"><span>Salesforce</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-link" href="https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/brief/servicenow-blueprint-for-agentic-business-the-technical-foundation.pdf" target="_blank" rel="noopener noreferrer" data-beam-color="#26c485"><span>ServiceNow</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+            </div>
+          </div>
+
+          <!-- Column 3: Private & Sovereign AI -->
+          <div class="vr-arch-col" style="--ac:#a17cf0;--at:#2d2051;--ab:#150f29">
+            <div class="vr-arch-col-head">
+              <div class="vr-arch-col-title">Private &amp; Sovereign AI</div>
+              <div class="vr-arch-col-sub">Control, privacy and dedicated capacity</div>
+              <div class="vr-arch-col-kicker">Official reference architectures</div>
+            </div>
+            <div class="vr-arch-links">
+              <a class="vr-arch-link" href="https://docs.nvidia.com/ai-enterprise/ai-factory/start-here/overview" target="_blank" rel="noopener noreferrer" data-beam-color="#a17cf0"><span>NVIDIA AI Factory</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-link" href="https://www.redhat.com/en/resources/openshift-ai-overview" target="_blank" rel="noopener noreferrer" data-beam-color="#a17cf0"><span>Red Hat OpenShift AI</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-link" href="https://www.dell.com/en-us/infohub/articles/dell-ai-factory-observability-with-dynatrace-full-stack-visibility-from-prompt-to-gpu-in-the-dell-ai-factory-lab" target="_blank" rel="noopener noreferrer" data-beam-color="#a17cf0"><span>Dell AI Factory</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-link" href="https://www.hpe.com/in/en/products/private-cloud/pcai.html" target="_blank" rel="noopener noreferrer" data-beam-color="#a17cf0"><span>HPE Private Cloud AI</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+              <a class="vr-arch-link" href="https://www.lenovo.com/in/en/servers-storage/lenovo-ai-infrastructure/" target="_blank" rel="noopener noreferrer" data-beam-color="#a17cf0"><span>Lenovo Hybrid AI</span><svg class="vr-arch-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/></svg></a>
+            </div>
+          </div>
+        </div>
       </div>
+
       <article class="vr-detail" id="vr-detail" hidden>
-        <button type="button" class="vr-detail-back" id="vr-detail-back">&larr; Topic options</button>
+        <button type="button" class="vr-detail-back" id="vr-detail-back">&larr; Reference Architectures</button>
+        <span class="vr-detail-era" id="vr-detail-era" hidden></span>
         <h2 id="vr-detail-title"></h2>
         <p id="vr-detail-description"></p>
         <p class="vr-question" id="vr-detail-question"></p>
@@ -65,15 +135,510 @@
     <div class="vr-avatar" aria-hidden="true"></div>
   </section>
 
-  <!--
-    Add page-specific content for "AI Reference Architectures" in two ways:
-    1) Inside any tile above: put HTML (paragraphs, lists, links, images) inside its <template class="vr-tile-body">...</template>.
-       It will appear automatically inside the detail panel when that tile is clicked.
-    2) Below the VR stage: add <section class="planet-section">...</section> inside <main class="planet-content"> below.
-       When empty, no extra space or scrollbar is shown.
-  -->
   <main class="planet-content" id="planet-content"></main>
 
   <script src="../assets/planet-page.js"></script>
+  <script>
+    (function () {
+      const items = [
+        {
+          id: 'enterprise', era: 'Target State · AI-Native Enterprise', color: '#1fd1b2',
+          title: 'AI-Native Enterprise',
+          desc: 'Business innovation, enterprise intelligence, and measurable outcomes powered by a federated, composable architecture that avoids single-vendor lock-in.',
+          question: 'How do you connect strategic business outcomes cleanly to composable platform choices without fragmenting governance?',
+          col1: ['Reimagined customer & employee journeys', 'Embedded real-time decision intelligence', 'Composable capabilities by workload tier'],
+          col2: ['Unified model gateway & policy layer', 'Federated data, knowledge & context fabric', 'Shared identity, security & observability'],
+          col3: ['Business value realized per domain', 'Time to deploy reusable AI patterns', 'Zero unapproved shadow-AI silos']
+        },
+        {
+          id: 'delivery', era: 'Operating Layer · Industrialized AI Delivery', color: '#6cb8e8',
+          title: 'Industrialized AI Delivery',
+          desc: 'Reusable architecture patterns, AI engineering, AI operations, and outcome engineering that translate enterprise intent into repeatable production systems.',
+          question: 'Which core blueprints — RAG, agentic orchestration, model routing, and LLMOps — should teams standardize once and reuse everywhere?',
+          col1: ['Composable RAG & agentic blueprints', 'Enterprise model & prompt gateway', 'Golden paths for CI/CD & evaluation'],
+          col2: ['LLMOps, AgentOps & drift telemetry', 'FinOps token & GPU cost controls', 'Embedded risk & security gates'],
+          col3: ['% of solutions on standard blueprints', 'Deployment lead time compression', 'Cost per outcome & SLA reliability']
+        },
+        {
+          id: 'banking', era: 'Industry AI Reference Architecture', color: '#58b4ea',
+          title: 'Banking & Finance',
+          desc: 'Regulated, auditable AI patterns for credit underwriting, fraud and AML detection, relationship-manager copilots, and real-time compliance monitoring.',
+          question: 'How do you maintain full explainability, lineage, and model-risk management (SR 11-7) while accelerating agentic workflows?',
+          col1: ['Real-time fraud & AML triage', 'Credit memo & KYC automation', 'Advisor & wealth research copilots'],
+          col2: ['Permissioned core-banking RAG', 'Immutable decision & prompt audit logs', 'Isolated sovereign or VPC inference'],
+          col3: ['False-positive alert reduction', 'KYC / underwriting cycle time', 'Model-risk audit pass rate'],
+          refs: [
+            ['Microsoft Azure AI', 'https://learn.microsoft.com/en-us/azure/architecture/ai-ml/'],
+            ['AWS GenAI', 'https://aws.amazon.com/blogs/architecture/tag/generative-ai/'],
+            ['NVIDIA AI Factory', 'https://docs.nvidia.com/ai-enterprise/ai-factory/start-here/overview']
+          ]
+        },
+        {
+          id: 'insurance', era: 'Industry AI Reference Architecture', color: '#58b4ea',
+          title: 'Insurance',
+          desc: 'Intelligent underwriting, straight-through claims processing, subrogation detection, and personalized servicing anchored by strict fairness controls.',
+          question: 'Which claims and underwriting steps can shift to human-supervised automation without compromising regulatory fairness?',
+          col1: ['Multimodal FNOL & claims triage', 'Underwriting submission extraction', 'Fraud ring & leakage detection'],
+          col2: ['Document intelligence + policy RAG', 'Bias & fairness evaluation gates', 'Human-in-the-loop payout approvals'],
+          col3: ['Claims cycle-time compression', 'Loss-ratio & leakage improvement', 'Straight-through processing %'],
+          refs: [
+            ['Google Cloud AI', 'https://cloud.google.com/architecture/ai-ml'],
+            ['Databricks', 'https://www.databricks.com/product/reference-architectures'],
+            ['ServiceNow AI', 'https://www.servicenow.com/docs/']
+          ]
+        },
+        {
+          id: 'healthcare', era: 'Industry AI Reference Architecture', color: '#26c485',
+          title: 'Healthcare',
+          desc: 'Privacy-preserving clinical documentation, care-pathway coordination, revenue-cycle automation, and diagnostic assistance aligned to HIPAA/GDPR.',
+          question: 'How do you ground clinical AI securely in EHR records with zero PHI leakage and explicit clinician oversight?',
+          col1: ['Ambient clinical note drafting', 'Prior authorization & coding assist', 'Patient triage & discharge guidance'],
+          col2: ['FHIR-grounded retrieval pipelines', 'HIPAA-eligible encrypted inference', 'Mandatory clinician sign-off workflows'],
+          col3: ['Clinician documentation time saved', 'Claim denial rate reduction', 'Clinical grounding accuracy'],
+          refs: [
+            ['Microsoft Azure AI', 'https://learn.microsoft.com/en-us/azure/architecture/ai-ml/'],
+            ['Google Cloud AI', 'https://cloud.google.com/architecture/ai-ml'],
+            ['HPE Private Cloud AI', 'https://developer.hpe.com/']
+          ]
+        },
+        {
+          id: 'manufacturing', era: 'Industry AI Reference Architecture', color: '#f2a452',
+          title: 'Manufacturing',
+          desc: 'Hybrid edge-to-cloud architectures uniting predictive maintenance, computer-vision quality inspection, digital twins, and resilient supply planning.',
+          question: 'Which AI workloads must execute at sub-second factory-edge latency versus central cloud training and fleet orchestration?',
+          col1: ['Predictive asset maintenance', 'Vision-based defect inspection', 'Shop-floor technician copilots'],
+          col2: ['Edge inference + OT/IT data bridge', 'Time-series & sensor lakehouse', 'Digital-twin simulation pipelines'],
+          col3: ['Unplanned downtime reduction', 'First-pass yield improvement', 'OEE & maintenance cost impact'],
+          refs: [
+            ['NVIDIA AI Factory', 'https://docs.nvidia.com/ai-enterprise/ai-factory/start-here/overview'],
+            ['Dell AI Factory', 'https://infohub.delltechnologies.com/'],
+            ['SAP AI', 'https://architecture.learning.sap.com/']
+          ]
+        },
+        {
+          id: 'retail', era: 'Industry AI Reference Architecture', color: '#26c485',
+          title: 'Retail & CPG',
+          desc: 'Real-time personalization, conversational commerce, dynamic pricing, demand sensing, and inventory optimization across omnichannel touchpoints.',
+          question: 'How do you synchronize product catalog, real-time inventory, and customer consent across low-latency shopping experiences?',
+          col1: ['Conversational shopping assistants', 'Hyper-personalized merchandising', 'Demand forecasting & replenishment'],
+          col2: ['Real-time feature & vector store', 'Low-latency edge/CDN model routing', 'Consent-aware CDP grounding'],
+          col3: ['Conversion & average order lift', 'Out-of-stock rate reduction', 'Marketing content velocity'],
+          refs: [
+            ['Databricks', 'https://www.databricks.com/product/reference-architectures'],
+            ['Snowflake', 'https://www.snowflake.com/en/resources/white-paper/snowflake-well-architected-framework/'],
+            ['Salesforce AI', 'https://architect.salesforce.com/diagrams/template-gallery/einstein-system-landscape']
+          ]
+        },
+        {
+          id: 'telecom', era: 'Industry AI Reference Architecture', color: '#a17cf0',
+          title: 'Telecom',
+          desc: 'Autonomous network operations (AIOps), proactive churn prevention, intelligent field dispatch, and high-volume omnichannel care assistants.',
+          question: 'How can telco-grade AI correlate OSS/BSS events safely at petabyte scale to heal networks before customers notice?',
+          col1: ['Closed-loop RAN/core AIOps', 'Customer care & billing copilots', 'Churn propensity & next-best-offer'],
+          col2: ['Streaming telemetry lakehouse', 'Domain-tuned small language models', 'Human-gated network remediation'],
+          col3: ['Network MTTR compression', 'Call-center containment & CSAT', 'OpEx per subscriber reduction'],
+          refs: [
+            ['NVIDIA AI Factory', 'https://docs.nvidia.com/ai-enterprise/ai-factory/start-here/overview'],
+            ['Red Hat OpenShift AI', 'https://access.redhat.com/documentation/en-us/red_hat_openshift_ai/'],
+            ['AWS GenAI', 'https://aws.amazon.com/blogs/architecture/tag/generative-ai/']
+          ]
+        },
+        {
+          id: 'energy', era: 'Industry AI Reference Architecture', color: '#f2a452',
+          title: 'Energy & Utilities',
+          desc: 'Grid load forecasting, distributed energy resource orchestration, asset inspection, outage prediction, and safety-first field engineering.',
+          question: 'How do you combine geospatial, weather, and SCADA telemetry in sovereign, air-gapped or resilient hybrid architectures?',
+          col1: ['Renewable load & grid forecasting', 'Drone/vision line inspection', 'Outage restoration planning'],
+          col2: ['Hardened OT/SCADA isolation', 'Geospatial + time-series fabric', 'Resilient private/hybrid compute'],
+          col3: ['SAIDI / outage duration drop', 'Forecast error (MAPE) improvement', 'Field safety incident reduction'],
+          refs: [
+            ['HPE Private Cloud AI', 'https://developer.hpe.com/'],
+            ['IBM watsonx', 'https://www.ibm.com/architectures/hybrid-cloud/gen-ai-watsonx'],
+            ['Oracle Cloud', 'https://docs.oracle.com/en/solutions/']
+          ]
+        },
+        {
+          id: 'public-sector', era: 'Industry AI Reference Architecture', color: '#a17cf0',
+          title: 'Public Sector',
+          desc: 'Sovereign, transparent citizen-service assistants, policy summarization, document processing, and caseworker augmentation under strict residency rules.',
+          question: 'How do you guarantee full data sovereignty, accessibility, algorithmic transparency, and public auditability?',
+          col1: ['Multilingual citizen portals', 'Benefits & caseworker triage', 'Policy & regulatory synthesis'],
+          col2: ['In-country sovereign cloud / on-prem', 'Zero-data-retention model hosting', 'Accessible, cited public outputs'],
+          col3: ['Case resolution turnaround time', 'Citizen satisfaction & access rate', '100% residency compliance'],
+          refs: [
+            ['Red Hat OpenShift AI', 'https://access.redhat.com/documentation/en-us/red_hat_openshift_ai/'],
+            ['Lenovo Hybrid AI', 'https://lenovopress.lenovo.com/'],
+            ['Oracle Cloud', 'https://docs.oracle.com/en/solutions/']
+          ]
+        },
+        {
+          id: 'life-sciences', era: 'Industry AI Reference Architecture', color: '#26c485',
+          title: 'Life Sciences & Pharma',
+          desc: 'Accelerated drug discovery, clinical-trial protocol drafting, regulatory submission (GxP) automation, and pharmacovigilance signal detection.',
+          question: 'How do you keep R&D IP protected and every generated dossier fully traceable for FDA/EMA GxP validation?',
+          col1: ['Literature & target synthesis', 'Clinical trial site & patient match', 'Regulatory dossier co-authoring'],
+          col2: ['Private HPC + GPU training clusters', 'Validated GxP version & lineage logs', 'Citation-locked scientific RAG'],
+          col3: ['Trial recruitment cycle reduction', 'Submission prep time saved', 'IP & GxP audit compliance'],
+          refs: [
+            ['NVIDIA AI Factory', 'https://docs.nvidia.com/ai-enterprise/ai-factory/start-here/overview'],
+            ['Databricks', 'https://www.databricks.com/product/reference-architectures'],
+            ['AWS GenAI', 'https://aws.amazon.com/blogs/architecture/tag/generative-ai/']
+          ]
+        },
+        {
+          id: 'travel', era: 'Industry AI Reference Architecture', color: '#58b4ea',
+          title: 'Travel & Hospitality',
+          desc: 'Multilingual trip concierges, dynamic revenue management, disruption rebooking agents, and hyper-personalized loyalty engagement.',
+          question: 'How can agentic workflows rebook passengers and orchestrate partners in real time during peak weather disruptions?',
+          col1: ['Conversational booking & concierge', 'Disruption recovery & rebooking', 'Dynamic pricing & yield AI'],
+          col2: ['Event-driven reservation APIs', 'Multilingual guardrail layer', 'Real-time loyalty & inventory sync'],
+          col3: ['Self-service rebooking rate', 'RevPAR / ancillary lift', 'Support wait-time reduction'],
+          refs: [
+            ['Google Cloud AI', 'https://cloud.google.com/architecture/ai-ml'],
+            ['Salesforce AI', 'https://architect.salesforce.com/diagrams/template-gallery/einstein-system-landscape'],
+            ['Microsoft Azure AI', 'https://learn.microsoft.com/en-us/azure/architecture/ai-ml/']
+          ]
+        },
+        {
+          id: 'transport', era: 'Industry AI Reference Architecture', color: '#f2a452',
+          title: 'Transport & Logistics',
+          desc: 'Dynamic route optimization, customs & bill-of-lading automation, warehouse robotics coordination, and predictive ETA intelligence.',
+          question: 'How do you orchestrate multimodal freight signals across partners while maintaining sub-minute routing resilience?',
+          col1: ['Dynamic routing & load balancing', 'Automated customs documentation', 'Disruption & ETA prediction'],
+          col2: ['Real-time telematics & event hub', 'Document OCR + ERP integration', 'Graph-based supply-chain models'],
+          col3: ['On-time-in-full (OTIF) rate', 'Fuel & empty-mile reduction', 'Customs clearance speed'],
+          refs: [
+            ['SAP AI', 'https://architecture.learning.sap.com/'],
+            ['Snowflake', 'https://www.snowflake.com/en/resources/white-paper/snowflake-well-architected-framework/'],
+            ['IBM Cloud', 'https://www.ibm.com/architectures']
+          ]
+        },
+        {
+          id: 'media', era: 'Industry AI Reference Architecture', color: '#a17cf0',
+          title: 'Media & Entertainment',
+          desc: 'Rights-safe content localization, multimodal asset tagging, personalized discovery, ad-yield optimization, and audience analytics.',
+          question: 'How do you preserve IP rights, talent likeness permissions, and brand voice across global generative workflows?',
+          col1: ['Automated dubbing & localization', 'Frame-level metadata & search', 'Discovery & recommendation engines'],
+          col2: ['Rights & watermark provenance', 'Multimodal vector asset catalog', 'Brand-safety moderation pipelines'],
+          col3: ['Localization turnaround speed', 'Subscriber engagement & retention', 'Rights-compliance accuracy'],
+          refs: [
+            ['Google Cloud AI', 'https://cloud.google.com/architecture/ai-ml'],
+            ['AWS GenAI', 'https://aws.amazon.com/blogs/architecture/tag/generative-ai/'],
+            ['NVIDIA AI Factory', 'https://docs.nvidia.com/ai-enterprise/ai-factory/start-here/overview']
+          ]
+        },
+        {
+          id: 'education', era: 'Industry AI Reference Architecture', color: '#26c485',
+          title: 'Education',
+          desc: 'Personalized adaptive tutoring, academic advisor copilots, curriculum authoring, and student-retention analytics with strong child-safety controls.',
+          question: 'How do you ensure pedagogical rigor, academic integrity, and FERPA/GDPR student privacy across AI learning tools?',
+          col1: ['Adaptive Socratic tutoring', 'Faculty grading & prep assist', 'Early-warning student support'],
+          col2: ['Curriculum-grounded RAG guardrails', 'Age-appropriate safety filtering', 'Strict student data minimization'],
+          col3: ['Mastery & completion rate lift', 'Faculty prep hours reclaimed', 'Privacy & safety compliance'],
+          refs: [
+            ['Microsoft Azure AI', 'https://learn.microsoft.com/en-us/azure/architecture/ai-ml/'],
+            ['Google Cloud AI', 'https://cloud.google.com/architecture/ai-ml'],
+            ['IBM Cloud', 'https://www.ibm.com/architectures']
+          ]
+        }
+      ];
+
+      const vrWorld = document.getElementById('vr-world');
+      const vrAvatar = vrWorld ? vrWorld.querySelector('.vr-avatar') : null;
+      const vrPanels = document.getElementById('vr-panels');
+      const vrDetail = document.getElementById('vr-detail');
+      const vrDetailBack = document.getElementById('vr-detail-back');
+      const vrDetailEra = document.getElementById('vr-detail-era');
+      const vrDetailTitle = document.getElementById('vr-detail-title');
+      const vrDetailDescription = document.getElementById('vr-detail-description');
+      const vrDetailQuestion = document.getElementById('vr-detail-question');
+      const vrDetailExtra = document.getElementById('vr-detail-extra');
+      const motionOff = () => document.body.dataset.motion === 'off';
+
+      let activeId = null;
+      let lastTrigger = null;
+
+      function makeListCard(heading, entries) {
+        const card = document.createElement('div');
+        card.className = 'vr-maturity-mini';
+        const strong = document.createElement('strong');
+        strong.textContent = heading;
+        const ul = document.createElement('ul');
+        entries.forEach((text) => {
+          const li = document.createElement('li');
+          li.textContent = text;
+          ul.appendChild(li);
+        });
+        card.append(strong, ul);
+        return card;
+      }
+
+      function openItem(id, trigger) {
+        const idx = items.findIndex((x) => x.id === id);
+        if (idx < 0) return;
+        const item = items[idx];
+        activeId = item.id;
+        lastTrigger = trigger || document.querySelector('[data-arch="' + item.id + '"]');
+        hideBeam();
+
+        vrDetail.style.setProperty('--detail-accent', item.color);
+        vrDetailEra.textContent = item.era;
+        vrDetailEra.hidden = false;
+        vrDetailTitle.textContent = item.title;
+        vrDetailDescription.textContent = item.desc;
+        vrDetailQuestion.textContent = item.question;
+        vrDetailQuestion.hidden = false;
+
+        vrDetailExtra.replaceChildren();
+        const grid = document.createElement('div');
+        grid.className = 'vr-maturity-grid';
+        grid.append(
+          makeListCard('Priority AI Use Cases', item.col1),
+          makeListCard('Reference Stack Elements', item.col2),
+          makeListCard('Key Outcomes & Metrics', item.col3)
+        );
+        vrDetailExtra.appendChild(grid);
+
+        if (item.refs && item.refs.length) {
+          const refsWrap = document.createElement('div');
+          refsWrap.className = 'vr-arch-refs';
+          const lbl = document.createElement('span');
+          lbl.className = 'vr-arch-refs-label';
+          lbl.textContent = 'Official platform blueprints:';
+          refsWrap.appendChild(lbl);
+          item.refs.forEach((pair) => {
+            const a = document.createElement('a');
+            a.className = 'vr-arch-ref-btn';
+            a.href = pair[1];
+            a.target = '_blank';
+            a.rel = 'noopener noreferrer';
+            a.textContent = pair[0] + ' ↗';
+            refsWrap.appendChild(a);
+          });
+          vrDetailExtra.appendChild(refsWrap);
+        }
+
+        const nav = document.createElement('div');
+        nav.className = 'vr-maturity-nav';
+        const prev = items[(idx - 1 + items.length) % items.length];
+        const next = items[(idx + 1) % items.length];
+        const prevBtn = document.createElement('button');
+        prevBtn.type = 'button';
+        prevBtn.textContent = '← ' + prev.title;
+        prevBtn.addEventListener('click', () => openItem(prev.id));
+        const nextBtn = document.createElement('button');
+        nextBtn.type = 'button';
+        nextBtn.textContent = next.title + ' →';
+        nextBtn.addEventListener('click', () => openItem(next.id));
+        nav.append(prevBtn, nextBtn);
+        vrDetailExtra.appendChild(nav);
+        vrDetailExtra.hidden = false;
+
+        vrPanels.hidden = true;
+        vrDetail.hidden = false;
+        vrWorld.dataset.detail = 'true';
+        vrDetail.scrollTop = 0;
+        vrDetailBack.focus({ preventScroll: true });
+      }
+
+      // Dynamic holographic laser beam from the VR avatar headset
+      const SVG_NS = 'http://www.w3.org/2000/svg';
+      let beamSvg = null, beamCone = null, beamGlow = null, beamCore = null, beamPulse = null;
+      let beamSrcHalo = null, beamDstHalo = null, beamDstDot = null;
+      let beamGrad = null, beamConeGrad = null, beamSrcGrad = null, beamDstGrad = null;
+      let beamTarget = null, beamRaf = null, beamInit = false;
+      let sx = 0, sy = 0, tx = 0, ty = 0, cx = 0, cy = 0;
+
+      function mk(tag, attrs) {
+        const el = document.createElementNS(SVG_NS, tag);
+        Object.keys(attrs || {}).forEach((k) => el.setAttribute(k, String(attrs[k])));
+        return el;
+      }
+
+      function ensureBeam() {
+        if (beamSvg || !vrWorld || !vrAvatar) return beamSvg;
+        beamSvg = mk('svg', { class: 'vr-beam-layer', 'aria-hidden': 'true' });
+        const defs = mk('defs');
+        beamGrad = mk('linearGradient', { id: 'a-beam-grad', gradientUnits: 'userSpaceOnUse' });
+        beamGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.94' }),
+          mk('stop', { offset: '40%', 'stop-color': '#38a8e8', 'stop-opacity': '0.88' }),
+          mk('stop', { offset: '100%', 'stop-color': '#ffffff', 'stop-opacity': '0.94' })
+        );
+        beamConeGrad = mk('linearGradient', { id: 'a-beam-cone', gradientUnits: 'userSpaceOnUse' });
+        beamConeGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#38a8e8', 'stop-opacity': '0.28' }),
+          mk('stop', { offset: '65%', 'stop-color': '#38a8e8', 'stop-opacity': '0.13' }),
+          mk('stop', { offset: '100%', 'stop-color': '#38a8e8', 'stop-opacity': '0.02' })
+        );
+        beamSrcGrad = mk('radialGradient', { id: 'a-beam-src' });
+        beamSrcGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.95' }),
+          mk('stop', { offset: '45%', 'stop-color': '#38a8e8', 'stop-opacity': '0.52' }),
+          mk('stop', { offset: '100%', 'stop-color': '#38a8e8', 'stop-opacity': '0' })
+        );
+        beamDstGrad = mk('radialGradient', { id: 'a-beam-dst' });
+        beamDstGrad.append(
+          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.94' }),
+          mk('stop', { offset: '40%', 'stop-color': '#38a8e8', 'stop-opacity': '0.52' }),
+          mk('stop', { offset: '100%', 'stop-color': '#38a8e8', 'stop-opacity': '0' })
+        );
+        const blur = mk('filter', { id: 'a-beam-blur', x: '-40%', y: '-40%', width: '180%', height: '180%' });
+        blur.append(mk('feGaussianBlur', { stdDeviation: '3.6' }));
+        defs.append(beamGrad, beamConeGrad, beamSrcGrad, beamDstGrad, blur);
+
+        beamCone = mk('polygon', { fill: 'url(#a-beam-cone)' });
+        beamGlow = mk('line', { stroke: 'url(#a-beam-grad)', 'stroke-width': '6.8', 'stroke-linecap': 'round', filter: 'url(#a-beam-blur)', opacity: '0.75' });
+        beamCore = mk('line', { stroke: 'url(#a-beam-grad)', 'stroke-width': '1.9', 'stroke-linecap': 'round', opacity: '0.94' });
+        beamPulse = mk('line', { class: 'vr-beam-pulse', stroke: '#ffffff', 'stroke-width': '2.5', 'stroke-linecap': 'round', opacity: '0.9' });
+        beamSrcHalo = mk('circle', { r: '17', fill: 'url(#a-beam-src)' });
+        beamDstHalo = mk('circle', { r: '25', fill: 'url(#a-beam-dst)' });
+        beamDstDot = mk('circle', { r: '3.1', fill: '#ffffff' });
+
+        beamSvg.append(defs, beamCone, beamGlow, beamCore, beamPulse, beamSrcHalo, beamDstHalo, beamDstDot);
+        vrWorld.appendChild(beamSvg);
+        return beamSvg;
+      }
+
+      function setBeamColor(accent) {
+        beamGrad.children[1].setAttribute('stop-color', accent);
+        [0, 1, 2].forEach((i) => beamConeGrad.children[i].setAttribute('stop-color', accent));
+        [1, 2].forEach((i) => {
+          beamSrcGrad.children[i].setAttribute('stop-color', accent);
+          beamDstGrad.children[i].setAttribute('stop-color', accent);
+        });
+      }
+
+      function measure(el) {
+        const w = vrWorld.getBoundingClientRect();
+        const a = vrAvatar.getBoundingClientRect();
+        const t = el.getBoundingClientRect();
+        sx = a.left + a.width * 0.5 - w.left;
+        sy = a.top + a.height * 0.28 - w.top;
+        tx = t.left + t.width * 0.5 - w.left;
+        ty = t.top + t.height * 0.5 - w.top;
+        beamSvg.setAttribute('viewBox', '0 0 ' + Math.max(1, w.width) + ' ' + Math.max(1, w.height));
+      }
+
+      function paint(x, y) {
+        const dx = x - sx, dy = y - sy;
+        const len = Math.hypot(dx, dy) || 1;
+        const nx = -dy / len, ny = dx / len;
+        beamCone.setAttribute('points',
+          (sx + nx * 4.5).toFixed(1) + ',' + (sy + ny * 4.5).toFixed(1) + ' ' +
+          (sx - nx * 4.5).toFixed(1) + ',' + (sy - ny * 4.5).toFixed(1) + ' ' +
+          (x - nx * 30).toFixed(1) + ',' + (y - ny * 30).toFixed(1) + ' ' +
+          (x + nx * 30).toFixed(1) + ',' + (y + ny * 30).toFixed(1)
+        );
+        [beamGrad, beamConeGrad].forEach((g) => {
+          g.setAttribute('x1', sx.toFixed(1));
+          g.setAttribute('y1', sy.toFixed(1));
+          g.setAttribute('x2', x.toFixed(1));
+          g.setAttribute('y2', y.toFixed(1));
+        });
+        [beamGlow, beamCore, beamPulse].forEach((l) => {
+          l.setAttribute('x1', sx.toFixed(1));
+          l.setAttribute('y1', sy.toFixed(1));
+          l.setAttribute('x2', x.toFixed(1));
+          l.setAttribute('y2', y.toFixed(1));
+        });
+        beamSrcHalo.setAttribute('cx', sx.toFixed(1));
+        beamSrcHalo.setAttribute('cy', sy.toFixed(1));
+        beamDstHalo.setAttribute('cx', x.toFixed(1));
+        beamDstHalo.setAttribute('cy', y.toFixed(1));
+        beamDstDot.setAttribute('cx', x.toFixed(1));
+        beamDstDot.setAttribute('cy', y.toFixed(1));
+      }
+
+      function step() {
+        if (!beamTarget) { beamRaf = null; return; }
+        measure(beamTarget);
+        const ease = motionOff() ? 1 : 0.24;
+        cx += (tx - cx) * ease;
+        cy += (ty - cy) * ease;
+        paint(cx, cy);
+        if (Math.hypot(tx - cx, ty - cy) > 0.6) {
+          beamRaf = requestAnimationFrame(step);
+        } else {
+          cx = tx; cy = ty;
+          paint(cx, cy);
+          beamRaf = null;
+        }
+      }
+
+      function showBeam(el, accent) {
+        if (!vrDetail.hidden || !ensureBeam()) return;
+        beamTarget = el;
+        setBeamColor(accent || '#38a8e8');
+        measure(el);
+        if (!beamInit || motionOff()) {
+          cx = tx; cy = ty; beamInit = true;
+        }
+        paint(cx, cy);
+        beamSvg.dataset.active = 'true';
+        if (beamRaf === null && !motionOff()) {
+          beamRaf = requestAnimationFrame(step);
+        }
+      }
+
+      function hideBeam() {
+        beamTarget = null;
+        if (beamRaf !== null) {
+          cancelAnimationFrame(beamRaf);
+          beamRaf = null;
+        }
+        if (beamSvg) beamSvg.dataset.active = 'false';
+      }
+
+      function bindBeam(el, accent) {
+        el.addEventListener('pointerenter', (event) => {
+          if (event.pointerType === 'mouse') showBeam(el, accent);
+        });
+        el.addEventListener('pointerleave', (event) => {
+          if (event.pointerType === 'mouse' && beamTarget === el) hideBeam();
+        });
+        el.addEventListener('focus', () => {
+          if (el.matches(':focus-visible')) showBeam(el, accent);
+        });
+        el.addEventListener('blur', () => {
+          if (beamTarget === el) hideBeam();
+        });
+      }
+
+      document.querySelectorAll('[data-arch]').forEach((el) => {
+        const id = el.dataset.arch;
+        const found = items.find((x) => x.id === id);
+        el.addEventListener('click', () => openItem(id, el));
+        bindBeam(el, found ? found.color : '#38a8e8');
+      });
+
+      document.querySelectorAll('.vr-arch-link, .vr-arch-pill').forEach((el) => {
+        bindBeam(el, el.dataset.beamColor || '#38a8e8');
+      });
+
+      if (vrDetailBack) {
+        vrDetailBack.addEventListener('click', () => {
+          activeId = null;
+          hideBeam();
+          if (lastTrigger) requestAnimationFrame(() => lastTrigger.focus({ preventScroll: true }));
+        });
+      }
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !vrDetail.hidden && activeId !== null) {
+          activeId = null;
+          hideBeam();
+          if (lastTrigger) requestAnimationFrame(() => lastTrigger.focus({ preventScroll: true }));
+        }
+      }, true);
+
+      window.addEventListener('resize', () => {
+        if (beamTarget) {
+          measure(beamTarget);
+          paint(cx, cy);
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
