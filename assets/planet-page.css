@@ -2202,10 +2202,12 @@ body[data-motion="off"] .vr-strat-link {
 }
 
 .vr-world.vr-world-journey .vr-screen {
+  --screen-pad-x: clamp(16px, 2vw, 28px);
   top: 2%;
   height: 75%;
-  padding: clamp(12px, 1.5vh, 18px) clamp(16px, 2vw, 28px);
+  padding: clamp(12px, 1.5vh, 18px) var(--screen-pad-x) var(--screen-pad-x);
   gap: clamp(8px, 1.1vh, 13px);
+  border-radius: 10px;
   background:
     linear-gradient(180deg, rgba(8, 19, 36, 0.96) 0%, rgba(6, 15, 29, 0.98) 100%);
   border-color: rgba(120, 194, 236, 0.36);
@@ -2218,6 +2220,11 @@ body[data-motion="off"] .vr-strat-link {
   flex-direction: column;
 }
 
+.vr-world.vr-world-journey .vr-screen::before,
+.vr-world.vr-world-journey .vr-screen::after {
+  display: none;
+}
+
 /* Part 1: Clean header strip with back button left and prominent centered title */
 .vr-world.vr-world-journey .vr-toolbar {
   position: relative;
@@ -2227,11 +2234,33 @@ body[data-motion="off"] .vr-strat-link {
   align-items: center;
   margin: 0;
   padding: 2px 4px clamp(6px, .9vh, 10px);
-  border-bottom: 1px solid rgba(112, 178, 214, 0.18);
+  border-bottom: 0;
 }
 
 .vr-world.vr-world-journey .vr-back {
   justify-self: start;
+  padding: 5px 12px;
+  line-height: 1.15;
+  font-size: clamp(11px, .84vw, 12.5px);
+  border: 1px solid rgba(218, 178, 86, 0.62);
+  border-radius: 5px;
+  background: linear-gradient(180deg, #6e531e 0%, #3d2c0d 100%);
+  color: #f7e6b8;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 228, 152, 0.24),
+    0 3px 10px rgba(0, 0, 0, 0.35);
+  transition: background .16s ease, border-color .16s ease, color .16s ease, box-shadow .16s ease;
+}
+
+.vr-world.vr-world-journey .vr-back:hover,
+.vr-world.vr-world-journey .vr-back:focus-visible {
+  background: linear-gradient(180deg, #8a6825 0%, #523b12 100%);
+  border-color: rgba(242, 204, 112, 0.9);
+  color: #fff6d9;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 236, 176, 0.34),
+    0 0 14px rgba(218, 178, 86, 0.28);
+  outline: none;
 }
 
 .vr-world.vr-world-journey .vr-heading {
@@ -2248,7 +2277,7 @@ body[data-motion="off"] .vr-strat-link {
   display: flex;
   flex-direction: column;
   padding: clamp(14px, 1.85vh, 22px) clamp(18px, 2.1vw, 30px);
-  border-radius: 14px;
+  border-radius: 8px;
   border: 1px solid rgba(112, 188, 228, 0.34);
   background:
     radial-gradient(ellipse at 50% 35%, #1b3656 0%, #0f233b 48%, #091628 100%);
@@ -2414,14 +2443,14 @@ a.vr-resource-chip:focus-visible {
   transform-style: flat;
 }
 
-/* Corporate header strip + 9-dot spectrum legend */
+/* Corporate top headline statement */
 .vr-corp-head {
   flex: 0 0 auto;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 0 1.2%;
+  justify-content: center;
+  padding: 2px 2% clamp(4px, .6vh, 8px);
+  text-align: center;
 }
 
 .vr-corp-brand {
@@ -2433,6 +2462,7 @@ a.vr-resource-chip:focus-visible {
 .vr-corp-brand.vr-corp-brand-inline {
   flex-direction: row;
   align-items: center;
+  justify-content: center;
   flex-wrap: wrap;
   gap: 8px 12px;
 }
@@ -2446,11 +2476,16 @@ a.vr-resource-chip:focus-visible {
 }
 
 .vr-corp-subtitle {
-  font-size: clamp(11px, .92vw, 13.5px);
-  font-weight: 500;
-  line-height: 1.3;
-  letter-spacing: .01em;
-  color: #d8e8f6;
+  margin: 0;
+  max-width: 100%;
+  white-space: nowrap;
+  font-size: clamp(11.5px, 1.15vw, 17px);
+  font-weight: 700;
+  line-height: 1.32;
+  letter-spacing: -.012em;
+  color: #f6fbff;
+  text-align: center;
+  text-shadow: 0 1px 12px rgba(4, 14, 28, 0.65);
 }
 
 .vr-corp-subrow {
@@ -2851,37 +2886,66 @@ body[data-motion="off"] .vr-corp-ribbon-flow {
 }
 
 .vr-corp-card[data-expanded="true"] {
+  z-index: 12;
   border-color: var(--nc);
   box-shadow:
-    0 10px 26px color-mix(in srgb, var(--nc) 32%, rgba(0, 4, 14, 0.6)),
-    inset 0 1px 0 color-mix(in srgb, var(--nc) 40%, transparent);
+    0 10px 28px color-mix(in srgb, var(--nc) 38%, rgba(0, 4, 14, 0.68)),
+    inset 0 1px 0 color-mix(in srgb, var(--nc) 45%, transparent);
 }
 
-/* Hover-expand rich preview popover floating cleanly inside #vr-body-frame */
+/* Depth-of-field blur on non-hovered milestones so the hovered block & expanded reading card stand out */
+.vr-corp-card,
+.vr-corp-node,
+.vr-corp-rail,
+.vr-corp-today {
+  transition: transform .18s ease, background .18s ease, border-color .18s ease, box-shadow .18s ease, filter .22s ease, opacity .22s ease;
+}
+
+.vr-corp-stage[data-has-focus="true"] .vr-corp-card:not([data-expanded="true"]) {
+  filter: blur(3.5px);
+  opacity: 0.30;
+}
+
+.vr-corp-stage[data-has-focus="true"] .vr-corp-node:not([data-hover="true"]) {
+  filter: blur(2.5px);
+  opacity: 0.28;
+}
+
+.vr-corp-stage[data-has-focus="true"] .vr-corp-rail {
+  filter: blur(1.5px);
+  opacity: 0.40;
+}
+
+.vr-corp-stage[data-has-focus="true"] .vr-corp-today:not([data-active="true"]) {
+  filter: blur(2px);
+  opacity: 0.30;
+}
+
+/* Hover-expand rich preview panel positioned on the opposite side of the hovered block */
 .vr-corp-expand {
   --exp-accent: #f5b05e;
   position: absolute;
   z-index: 25;
-  width: clamp(300px, 28vw, 392px);
-  max-height: calc(100% - 20px);
+  width: clamp(390px, 38vw, 520px);
+  max-height: calc(100% - 26px);
   overflow-y: auto;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding: 14px 16px 15px;
-  border-radius: 13px;
+  gap: 8px;
+  padding: 13px 16px 14px;
+  border-radius: 12px;
   border: 1.5px solid color-mix(in srgb, var(--exp-accent) 82%, rgba(255, 255, 255, 0.25));
-  background: linear-gradient(165deg, color-mix(in srgb, var(--exp-accent) 13%, #142c49) 0%, #091729 68%, #071222 100%);
+  background: linear-gradient(165deg, color-mix(in srgb, var(--exp-accent) 14%, #142c49) 0%, #091729 68%, #071222 100%);
   color: #eef5fc;
   box-shadow:
-    0 20px 52px rgba(0, 3, 12, 0.82),
-    0 0 28px color-mix(in srgb, var(--exp-accent) 26%, transparent),
+    0 22px 58px rgba(0, 3, 12, 0.86),
+    0 0 32px color-mix(in srgb, var(--exp-accent) 28%, transparent),
     inset 0 1px 0 rgba(255, 255, 255, 0.16);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  cursor: pointer;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  pointer-events: none;
   transform-origin: center;
-  animation: corp-expand-in .18s cubic-bezier(.16, .84, .32, 1);
+  animation: corp-expand-in .2s cubic-bezier(.16, .84, .32, 1);
 }
 
 .vr-corp-expand[hidden] {
@@ -3003,12 +3067,24 @@ body[data-motion="off"] .vr-corp-expand {
   color: #cfe1f2;
 }
 
+.vr-corp-expand-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.vr-corp-expand-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+
 .vr-corp-expand-ex-block {
   display: flex;
   flex-direction: column;
-  gap: 5px;
-  padding: 8px 10px;
-  border-radius: 9px;
+  gap: 4px;
+  padding: 7px 10px;
+  border-radius: 8px;
   background: rgba(7, 18, 34, 0.62);
   border: 1px solid color-mix(in srgb, var(--exp-accent) 20%, rgba(145, 194, 232, 0.14));
 }
@@ -3043,9 +3119,21 @@ body[data-motion="off"] .vr-corp-expand {
   color: var(--exp-accent);
 }
 
-/* Matching relatable examples block inside the deep-dive #vr-detail view */
+/* Matching relatable examples, tools, and personas inside the deep-dive #vr-detail view */
 .vr-detail-examples {
   margin: 12px 0 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vr-detail-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.vr-detail-sub-block {
   padding: 10px 14px;
   border-radius: 10px;
   background: rgba(8, 21, 38, 0.72);
@@ -3122,8 +3210,21 @@ body[data-motion="off"] .vr-corp-expand {
     padding-bottom: 8px;
   }
 
+  .vr-detail-examples {
+    gap: 8px;
+  }
+
+  .vr-detail-pair {
+    grid-template-columns: 1fr;
+  }
+
   .vr-corp-hint {
     display: none;
+  }
+
+  .vr-corp-subtitle {
+    white-space: normal;
+    font-size: clamp(13px, 3.2vw, 16px);
   }
 
   .vr-corp-wave-wrap {

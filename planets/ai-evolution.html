@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>AI Evolution · Moini</title>
-  <link rel="stylesheet" href="../assets/planet-page.css?v=20261229w">
+  <link rel="stylesheet" href="../assets/planet-page.css?v=20261229ae">
 </head>
 <body data-slug="ai-evolution" data-topic="AI Evolution">
   <section class="vr-world vr-world-journey" id="vr-world" data-open="true" data-detail="false" style="--vr-accent:#f5b05e" aria-label="AI Evolution timeline">
@@ -22,23 +22,11 @@
       <!-- Part 2: Stand-out Main Body -->
       <div class="vr-body-frame" id="vr-body-frame">
         <div class="vr-panels vr-corp-stage" id="vr-panels" aria-label="AI Evolution timeline diagram">
-        <!-- Corporate top header & 9-dot spectrum legend -->
+        <!-- Corporate top headline statement -->
         <div class="vr-corp-head">
           <div class="vr-corp-brand vr-corp-brand-inline">
-            <span class="vr-corp-dots" aria-label="Milestone shortcuts">
-              <button type="button" class="vr-corp-dot-btn" data-step="1" style="--dot-color:#9f94d8" aria-label="01 Rule Based Expert Systems"></button>
-              <button type="button" class="vr-corp-dot-btn" data-step="2" style="--dot-color:#28add1" aria-label="02 Robotic Process Automation"></button>
-              <button type="button" class="vr-corp-dot-btn" data-step="3" style="--dot-color:#4cb69f" aria-label="03 Predictive AI"></button>
-              <button type="button" class="vr-corp-dot-btn" data-step="4" style="--dot-color:#a6cf68" aria-label="04 Generative AI"></button>
-              <button type="button" class="vr-corp-dot-btn" data-step="5" style="--dot-color:#f5b05e" aria-label="05 Agentic AI"></button>
-              <button type="button" class="vr-corp-dot-btn" data-step="6" style="--dot-color:#f2dc58" aria-label="06 Artificial General Intelligence"></button>
-              <button type="button" class="vr-corp-dot-btn" data-step="7" style="--dot-color:#f2885b" aria-label="07 Recursive Self-Improvement"></button>
-              <button type="button" class="vr-corp-dot-btn" data-step="8" style="--dot-color:#ec6e78" aria-label="08 Superintelligence"></button>
-              <button type="button" class="vr-corp-dot-btn" data-step="9" style="--dot-color:#c47be8" aria-label="09 Technological Singularity"></button>
-            </span>
-            <span class="vr-corp-subtitle">From rule-based automation to the possibility of superintelligence and technological singularity</span>
+            <h2 class="vr-corp-subtitle">In just a few decades, AI has evolved from executing predefined rules to learning, reasoning, creating and acting autonomously,<br>so could the next two decades fundamentally redefine the boundaries of intelligence itself?</h2>
           </div>
-          <span class="vr-corp-hint">Select any milestone to explore</span>
         </div>
 
         <!-- Bold smooth color-gradient timeline wave with zero text overlap -->
@@ -306,6 +294,8 @@
           desc: 'Expert systems apply deterministic human-written rules to make auditable decisions.',
           summary: 'These systems encode specialist knowledge into explicit if-then rules rather than learning from raw data. Given the same inputs, they always produce the exact same traceable answer, which makes compliance and auditing straightforward.',
           examples: ['Tax filing eligibility checks', 'Bank loan underwriting rules', 'Early medical diagnosis trees'],
+          tools: ['IBM ODM', 'Drools', 'FICO Blaze Advisor', 'CLIPS'],
+          personas: ['Risk & Compliance Officers', 'Loan Underwriters', 'Policy Analysts', 'Claims Adjudicators'],
           question: 'Which decisions in your enterprise still demand deterministic, auditable human-written rules?'
         },
         {
@@ -313,6 +303,8 @@
           desc: 'Software bots execute structured, repetitive workflows at high speed.',
           summary: 'Software bots mimic human clicks, keystrokes, and copy-paste routines across existing business apps without changing the underlying software. They shine on high-volume, predictable back-office tasks where speed and zero typos matter most.',
           examples: ['Invoice data entry into ERP', 'Automated payroll processing', 'Customer onboarding form sync'],
+          tools: ['UiPath', 'Automation Anywhere', 'Blue Prism', 'Microsoft Power Automate'],
+          personas: ['Operations Managers', 'Finance & AP Teams', 'HR Shared Services', 'RPA Developers'],
           question: 'Which repetitive workflows should remain scripted RPA versus evolve into adaptive automation?'
         },
         {
@@ -320,6 +312,8 @@
           desc: 'Machine learning models learn patterns from historical data to forecast outcomes.',
           summary: 'Instead of following hand-coded rules, models study millions of past records to detect hidden correlations and score what is likely to happen next. They improve as fresh data arrives, turning historical logs into forward-looking decisions.',
           examples: ['Email spam & fraud detection', 'Netflix & shopping recommendations', 'Demand & churn forecasting'],
+          tools: ['Databricks', 'DataRobot', 'Amazon SageMaker', 'SAS Viya'],
+          personas: ['Data Scientists', 'Demand Planners', 'Fraud Analysts', 'Growth Marketers'],
           question: 'Which forecasting decisions benefit most from statistical and machine-learning models?'
         },
         {
@@ -327,6 +321,8 @@
           desc: 'Foundation models synthesize natural text, imagery, audio, and production code.',
           summary: 'Large foundation models learn the structure of language, visuals, and software from vast datasets to create brand-new content on demand. By responding to plain-language prompts, they turn everyday workers into faster writers, analysts, and builders.',
           examples: ['ChatGPT & Microsoft Copilot', 'Midjourney image generation', 'GitHub Copilot coding assistant'],
+          tools: ['ChatGPT Enterprise', 'Microsoft Copilot', 'Claude', 'GitHub Copilot'],
+          personas: ['Software Engineers', 'Product Managers', 'Marketing & Content Teams', 'Business Analysts'],
           question: 'Where does content generation deliver durable business value versus superficial productivity?'
         },
         {
@@ -334,6 +330,8 @@
           desc: 'Autonomous AI systems plan, call tools, and act iteratively to achieve goals.',
           summary: 'Going beyond single question-and-answer prompts, AI agents break a broad objective into steps, use real tools and APIs, and verify their own progress. They can coordinate multi-step work across systems while escalating edge cases to humans.',
           examples: ['Autonomous coding & PR agents', 'End-to-end travel booking bots', 'IT helpdesk resolution agents'],
+          tools: ['LangGraph', 'Salesforce Agentforce', 'CrewAI', 'ServiceNow AI Agents'],
+          personas: ['AI Engineers', 'IT & Service Desk Ops', 'Customer Support Leads', 'Process Owners'],
           question: 'Which goals should agents pursue autonomously, and where must humans retain approval authority?'
         },
         {
@@ -341,6 +339,8 @@
           desc: 'AI systems could match human reasoning and adaptability across broad domains.',
           summary: 'Unlike today’s narrow models tuned for specific jobs, AGI would reason, transfer knowledge, and learn unfamiliar skills with human-level flexibility. A single system could seamlessly shift from scientific research to product strategy and creative problem-solving.',
           examples: ['One AI mastering any office role', 'Cross-domain R&D hypothesis lab', 'General-purpose personal tutor'],
+          tools: ['Frontier reasoning models', 'Unified multimodal stacks', 'Embodied robotics platforms', 'Next-gen AI OS layers'],
+          personas: ['Chief AI Officers', 'Enterprise Architects', 'R&D Directors', 'Executive Leadership'],
           question: 'How should enterprises design resilient architectures regardless of when or whether AGI arrives?'
         },
         {
@@ -348,6 +348,8 @@
           desc: 'AI could refine its own algorithms, training loops, and learning efficiency.',
           summary: 'Systems at this stage could diagnose weaknesses in their own architecture, write improved training pipelines, and test stronger successors around the clock. Each generation would accelerate the next, shifting innovation cycles from years to weeks or days.',
           examples: ['AI inventing better AI architectures', 'Automated model tuning & repair', 'Self-evolving software kernels'],
+          tools: ['AutoML & NAS precursors', 'Automated eval harnesses', 'Evolutionary code engines', 'Self-tuning training stacks'],
+          personas: ['AI Research Scientists', 'MLOps & Platform Leads', 'Model Safety Engineers', 'AI Governance Boards'],
           question: 'What evaluation gates and containment rules must govern systems that optimize themselves?'
         },
         {
@@ -355,6 +357,8 @@
           desc: 'AI could outperform human experts across science, engineering, and strategy.',
           summary: 'ASI describes intelligence far surpassing the best human minds across every creative, scientific, and strategic discipline. It could uncover breakthroughs in medicine, energy, and materials that might otherwise take humanity decades or centuries.',
           examples: ['Rapid cures for complex diseases', 'Breakthrough clean-energy materials', 'Planetary-scale climate modeling'],
+          tools: ['Autonomous discovery labs', 'Global simulation engines', 'Alignment & control stacks', 'Hypothetical post-AGI suites'],
+          personas: ['Board & Policy Leaders', 'AI Safety Officers', 'Chief Risk Officers', 'Scientific R&D Heads'],
           question: 'How would human oversight, ethics, and governance need to scale ahead of superhuman capability?'
         },
         {
@@ -362,6 +366,8 @@
           desc: 'Accelerating technological progress could surpass conventional human forecasting.',
           summary: 'A hypothetical tipping point where compounding advances in intelligence transform economics, science, and daily life faster than human institutions can predict. Navigating this horizon depends on strong alignment, adaptability, and shared human values.',
           examples: ['Unpredictable economic paradigms', 'Real-time scientific convergence', 'Human–AI cognitive co-evolution'],
+          tools: ['Conceptual horizon only', 'Human–AI cognitive meshes', 'Real-time governance fabrics', 'Planetary compute networks'],
+          personas: ['Strategy & Vision Leaders', 'Public Policy Regulators', 'AI Ethics Committees', 'Enterprise Futurists'],
           question: 'What adaptable principles keep organizations safe when technological change accelerates exponentially?'
         }
       ];
@@ -388,20 +394,38 @@
       let hoveredStep = null;
       let hideTimer = null;
 
-      function renderExamplesList(container, examples, compact) {
-        container.replaceChildren();
+      function renderBulletGroup(heading, items, compact) {
+        const box = document.createElement('div');
+        box.className = compact ? 'vr-corp-expand-ex-block' : 'vr-detail-sub-block';
         const label = document.createElement('span');
         label.className = compact ? 'vr-corp-expand-label' : 'vr-detail-examples-label';
-        label.textContent = 'Relatable Examples';
-        container.appendChild(label);
+        label.textContent = heading;
+        box.appendChild(label);
         const list = document.createElement('ul');
         list.className = compact ? 'vr-corp-expand-examples' : 'vr-detail-examples-list';
-        examples.forEach((ex) => {
+        items.forEach((item) => {
           const li = document.createElement('li');
-          li.textContent = ex;
+          li.textContent = item;
           list.appendChild(li);
         });
-        container.appendChild(list);
+        box.appendChild(list);
+        return box;
+      }
+
+      function renderExamplesList(container, m, compact) {
+        container.replaceChildren();
+        container.appendChild(renderBulletGroup('Relatable Examples', m.examples || [], compact));
+        if ((m.tools && m.tools.length) || (m.personas && m.personas.length)) {
+          const pair = document.createElement('div');
+          pair.className = compact ? 'vr-corp-expand-pair' : 'vr-detail-pair';
+          if (m.tools && m.tools.length) {
+            pair.appendChild(renderBulletGroup('Popular Tools & Platforms', m.tools, compact));
+          }
+          if (m.personas && m.personas.length) {
+            pair.appendChild(renderBulletGroup('Enterprise Personas', m.personas, compact));
+          }
+          container.appendChild(pair);
+        }
       }
 
       function hideExpand(immediate) {
@@ -414,7 +438,11 @@
           if (vrExpand) {
             vrExpand.hidden = true;
             vrExpand.dataset.open = 'false';
+            vrExpand.dataset.side = '';
           }
+          if (vrPanels) vrPanels.dataset.hasFocus = 'false';
+          const todayBadge = document.querySelector('.vr-corp-today');
+          if (todayBadge) todayBadge.dataset.active = 'false';
           document.querySelectorAll('.vr-corp-card[data-expanded="true"]').forEach((c) => {
             c.dataset.expanded = 'false';
           });
@@ -447,6 +475,9 @@
         document.querySelectorAll('.vr-corp-card').forEach((c) => {
           c.dataset.expanded = c === card ? 'true' : 'false';
         });
+        if (vrPanels) vrPanels.dataset.hasFocus = 'true';
+        const todayBadge = document.querySelector('.vr-corp-today');
+        if (todayBadge) todayBadge.dataset.active = m.step === 5 ? 'true' : 'false';
 
         if (!isSame) {
           vrExpand.style.setProperty('--exp-accent', m.color);
@@ -500,33 +531,32 @@
           summary.className = 'vr-corp-expand-desc';
           summary.textContent = m.summary;
 
-          const exBlock = document.createElement('div');
-          exBlock.className = 'vr-corp-expand-ex-block';
-          renderExamplesList(exBlock, m.examples, true);
+          const exWrap = document.createElement('div');
+          exWrap.className = 'vr-corp-expand-sections';
+          renderExamplesList(exWrap, m, true);
 
-          vrExpand.append(head, summary, exBlock);
+          vrExpand.append(head, summary, exWrap);
         }
 
+        // Show the expanded panel on the opposite side of the hovered block for effortless reading.
+        const showOnRight = m.step <= 5;
+        vrExpand.dataset.side = showOnRight ? 'right' : 'left';
         vrExpand.hidden = false;
         vrExpand.dataset.open = 'true';
 
-        // Measure and strictly clamp inside #vr-body-frame so edge/center blocks never clip.
         const fRect = vrBodyFrame.getBoundingClientRect();
-        const cRect = card.getBoundingClientRect();
         const pRect = vrExpand.getBoundingClientRect();
-        const padX = 12;
-        const padY = 10;
+        const padX = 24;
+        const left = showOnRight
+          ? (fRect.width - pRect.width - padX)
+          : padX;
 
-        let left = (cRect.left - fRect.left) + (cRect.width - pRect.width) * 0.5;
-        left = Math.max(padX, Math.min(left, fRect.width - pRect.width - padX));
-
-        let top;
-        if (card.classList.contains('is-odd')) {
-          top = (cRect.top - fRect.top) - 4;
-        } else {
-          top = (cRect.bottom - fRect.top) - pRect.height + 4;
-        }
-        top = Math.max(padY, Math.min(top, fRect.height - pRect.height - padY));
+        const headEl = vrPanels ? vrPanels.querySelector('.vr-corp-head') : null;
+        const headBottom = headEl ? (headEl.getBoundingClientRect().bottom - fRect.top) : 0;
+        const areaTop = headBottom + 10;
+        const areaBottom = fRect.height - 12;
+        let top = areaTop + (areaBottom - areaTop - pRect.height) * 0.5;
+        top = Math.max(areaTop, Math.min(top, fRect.height - pRect.height - 12));
 
         vrExpand.style.left = Math.round(left) + 'px';
         vrExpand.style.top = Math.round(top) + 'px';
@@ -547,7 +577,7 @@
         vrDetailTitle.textContent = m.title;
         vrDetailDescription.textContent = m.summary || m.desc;
         if (vrDetailExamples && Array.isArray(m.examples) && m.examples.length) {
-          renderExamplesList(vrDetailExamples, m.examples, false);
+          renderExamplesList(vrDetailExamples, m, false);
           vrDetailExamples.hidden = false;
         } else if (vrDetailExamples) {
           vrDetailExamples.hidden = true;
@@ -660,28 +690,8 @@
         const t = el.getBoundingClientRect();
         sx = a.left + a.width * 0.5 - w.left;
         sy = a.top + a.height * 0.28 - w.top;
-        if (el === vrExpand) {
-          const left = t.left - w.left;
-          const right = t.right - w.left;
-          const top = t.top - w.top;
-          const bottom = t.bottom - w.top;
-          tx = Math.max(left, Math.min(sx, right));
-          ty = Math.max(top, Math.min(sy, bottom));
-          if (sx > left && sx < right && sy > top && sy < bottom) {
-            const dLeft = sx - left;
-            const dRight = right - sx;
-            const dTop = sy - top;
-            const dBottom = bottom - sy;
-            const dMin = Math.min(dLeft, dRight, dTop, dBottom);
-            if (dMin === dBottom) ty = bottom;
-            else if (dMin === dTop) ty = top;
-            else if (dMin === dLeft) tx = left;
-            else tx = right;
-          }
-        } else {
-          tx = t.left + t.width * 0.5 - w.left;
-          ty = t.top + t.height * 0.5 - w.top;
-        }
+        tx = t.left + t.width * 0.5 - w.left;
+        ty = t.top + t.height * 0.5 - w.top;
         beamSvg.setAttribute('viewBox', '0 0 ' + Math.max(1, w.width) + ' ' + Math.max(1, w.height));
       }
 
@@ -741,11 +751,9 @@
           n.dataset.hover = n === node ? 'true' : 'false';
         });
         if (!ensureBeam()) return;
-        const expandVisible = vrExpand && !vrExpand.hidden && hoveredStep === Number(stepNum);
+        // Keep the holographic light beam locked directly onto the hovered block's icon.
         const icon = document.querySelector('.vr-corp-card[data-step="' + stepNum + '"] .vr-corp-icon');
-        const target = expandVisible
-          ? vrExpand
-          : ((icon && icon.offsetParent) ? icon : (node.offsetParent ? node : document.querySelector('.vr-corp-card[data-step="' + stepNum + '"]')));
+        const target = (icon && icon.offsetParent) ? icon : (node.offsetParent ? node : document.querySelector('.vr-corp-card[data-step="' + stepNum + '"]'));
         if (!target) return;
         beamTarget = target;
         setBeamColor(m.color);
