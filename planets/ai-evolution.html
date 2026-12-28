@@ -4,99 +4,112 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>AI Evolution · Moini</title>
-  <link rel="stylesheet" href="../assets/planet-page.css?v=20261227">
+  <link rel="stylesheet" href="../assets/planet-page.css?v=20261229w">
 </head>
 <body data-slug="ai-evolution" data-topic="AI Evolution">
   <section class="vr-world vr-world-journey" id="vr-world" data-open="true" data-detail="false" style="--vr-accent:#f5b05e" aria-label="AI Evolution timeline">
     <div class="vr-floor" aria-hidden="true"></div>
     <div class="vr-screen" id="vr-screen">
+      <!-- Part 1: Header -->
       <header class="vr-toolbar">
-        <a class="vr-back" id="vr-back" href="../index.html?return=ai-evolution">&larr; Return to planets</a>
+        <a class="vr-back" id="vr-back" href="../index.html?return=ai-evolution">&larr; Return to Launch Page</a>
         <div class="vr-heading-group">
           <h1 class="vr-heading" id="vr-heading">AI Evolution</h1>
-          <p class="vr-subtitle">From rule-based automation to the possibility of superintelligence and technological singularity</p>
         </div>
-        <span class="vr-topic-index" id="vr-topic-index">Topic 1 / 10</span>
+        <span class="vr-toolbar-spacer" aria-hidden="true"></span>
       </header>
-      <div class="vr-divider" aria-hidden="true"></div>
 
-      <div class="vr-panels vr-corp-stage" id="vr-panels" aria-label="AI Evolution timeline diagram">
+      <!-- Part 2: Stand-out Main Body -->
+      <div class="vr-body-frame" id="vr-body-frame">
+        <div class="vr-panels vr-corp-stage" id="vr-panels" aria-label="AI Evolution timeline diagram">
         <!-- Corporate top header & 9-dot spectrum legend -->
         <div class="vr-corp-head">
-          <div class="vr-corp-brand">
-            <span class="vr-corp-kicker">AI Evolution Timeline</span>
-            <span class="vr-corp-subrow">
-              <span>1950s &mdash; 2046</span>
-              <span class="vr-corp-dots" aria-label="Milestone shortcuts">
-                <button type="button" class="vr-corp-dot-btn" data-step="1" style="--dot-color:#9f94d8" aria-label="01 Rule Based Expert Systems"></button>
-                <button type="button" class="vr-corp-dot-btn" data-step="2" style="--dot-color:#28add1" aria-label="02 Robotic Process Automation"></button>
-                <button type="button" class="vr-corp-dot-btn" data-step="3" style="--dot-color:#4cb69f" aria-label="03 Predictive AI"></button>
-                <button type="button" class="vr-corp-dot-btn" data-step="4" style="--dot-color:#a6cf68" aria-label="04 Generative AI"></button>
-                <button type="button" class="vr-corp-dot-btn" data-step="5" style="--dot-color:#f5b05e" aria-label="05 Agentic AI"></button>
-                <button type="button" class="vr-corp-dot-btn" data-step="6" style="--dot-color:#f2dc58" aria-label="06 Artificial General Intelligence"></button>
-                <button type="button" class="vr-corp-dot-btn" data-step="7" style="--dot-color:#f2885b" aria-label="07 Recursive Self-Improvement"></button>
-                <button type="button" class="vr-corp-dot-btn" data-step="8" style="--dot-color:#ec6e78" aria-label="08 Superintelligence"></button>
-                <button type="button" class="vr-corp-dot-btn" data-step="9" style="--dot-color:#c47be8" aria-label="09 Technological Singularity"></button>
-              </span>
+          <div class="vr-corp-brand vr-corp-brand-inline">
+            <span class="vr-corp-dots" aria-label="Milestone shortcuts">
+              <button type="button" class="vr-corp-dot-btn" data-step="1" style="--dot-color:#9f94d8" aria-label="01 Rule Based Expert Systems"></button>
+              <button type="button" class="vr-corp-dot-btn" data-step="2" style="--dot-color:#28add1" aria-label="02 Robotic Process Automation"></button>
+              <button type="button" class="vr-corp-dot-btn" data-step="3" style="--dot-color:#4cb69f" aria-label="03 Predictive AI"></button>
+              <button type="button" class="vr-corp-dot-btn" data-step="4" style="--dot-color:#a6cf68" aria-label="04 Generative AI"></button>
+              <button type="button" class="vr-corp-dot-btn" data-step="5" style="--dot-color:#f5b05e" aria-label="05 Agentic AI"></button>
+              <button type="button" class="vr-corp-dot-btn" data-step="6" style="--dot-color:#f2dc58" aria-label="06 Artificial General Intelligence"></button>
+              <button type="button" class="vr-corp-dot-btn" data-step="7" style="--dot-color:#f2885b" aria-label="07 Recursive Self-Improvement"></button>
+              <button type="button" class="vr-corp-dot-btn" data-step="8" style="--dot-color:#ec6e78" aria-label="08 Superintelligence"></button>
+              <button type="button" class="vr-corp-dot-btn" data-step="9" style="--dot-color:#c47be8" aria-label="09 Technological Singularity"></button>
             </span>
+            <span class="vr-corp-subtitle">From rule-based automation to the possibility of superintelligence and technological singularity</span>
           </div>
           <span class="vr-corp-hint">Select any milestone to explore</span>
         </div>
 
-        <!-- Bold solid undulating corporate ribbon wave -->
+        <!-- Bold smooth color-gradient timeline wave with zero text overlap -->
         <div class="vr-corp-wave-wrap">
           <div class="vr-corp-wave" id="corp-wave">
-            <svg class="vr-corp-svg" viewBox="0 0 1320 430" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-              <defs>
-                <filter id="corp-ribbon-glow" x="-4%" y="-12%" width="108%" height="124%">
-                  <feGaussianBlur stdDeviation="5" result="blur"/>
-                  <feMerge>
-                    <feMergeNode in="blur"/>
-                    <feMergeNode in="SourceGraphic"/>
-                  </feMerge>
-                </filter>
-              </defs>
-              <!-- Soft ambient under-glow behind the solid ribbon -->
-              <g fill="none" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity=".22" filter="url(#corp-ribbon-glow)">
-                <path d="M 0 261 L 12 261 A 54 54 0 0 0 66 207 L 66 163 A 66 66 0 0 1 198 163 L 198 215" stroke="#9f94d8"/>
-                <path d="M 198 215 L 198 261 A 66 66 0 0 0 330 261 L 330 215" stroke="#28add1"/>
-                <path d="M 330 215 L 330 147 A 66 66 0 0 1 462 147 L 462 215" stroke="#4cb69f"/>
-                <path d="M 462 215 L 462 257 A 66 66 0 0 0 594 257 L 594 215" stroke="#a6cf68"/>
-                <path d="M 594 215 L 594 157 A 66 66 0 0 1 726 157 L 726 215" stroke="#f5b05e"/>
-                <path d="M 726 215 L 726 277 A 66 66 0 0 0 858 277 L 858 215" stroke="#f2dc58"/>
-                <path d="M 858 215 L 858 171 A 66 66 0 0 1 990 171 L 990 215" stroke="#f2885b"/>
-                <path d="M 990 215 L 990 269 A 66 66 0 0 0 1122 269 L 1122 215" stroke="#ec6e78"/>
-                <path d="M 1122 215 L 1122 149 A 66 66 0 0 1 1254 149 L 1254 207 A 54 54 0 0 0 1308 261 L 1320 261" stroke="#c47be8"/>
-              </g>
-              <!-- Crisp solid color-segmented ribbon -->
-              <g fill="none" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round" class="vr-corp-ribbon-path">
-                <path d="M 0 261 L 12 261 A 54 54 0 0 0 66 207 L 66 163 A 66 66 0 0 1 198 163 L 198 215" stroke="#9f94d8"/>
-                <path d="M 198 215 L 198 261 A 66 66 0 0 0 330 261 L 330 215" stroke="#28add1"/>
-                <path d="M 330 215 L 330 147 A 66 66 0 0 1 462 147 L 462 215" stroke="#4cb69f"/>
-                <path d="M 462 215 L 462 257 A 66 66 0 0 0 594 257 L 594 215" stroke="#a6cf68"/>
-                <path d="M 594 215 L 594 157 A 66 66 0 0 1 726 157 L 726 215" stroke="#f5b05e"/>
-                <path d="M 726 215 L 726 277 A 66 66 0 0 0 858 277 L 858 215" stroke="#f2dc58"/>
-                <path d="M 858 215 L 858 171 A 66 66 0 0 1 990 171 L 990 215" stroke="#f2885b"/>
-                <path d="M 990 215 L 990 269 A 66 66 0 0 0 1122 269 L 1122 215" stroke="#ec6e78"/>
-                <path d="M 1122 215 L 1122 149 A 66 66 0 0 1 1254 149 L 1254 207 A 54 54 0 0 0 1308 261 L 1320 261" stroke="#c47be8"/>
-              </g>
-            </svg>
+            <!-- Dedicated middle ribbon rail (Grid row 2, all 9 columns) -->
+            <div class="vr-corp-rail" aria-hidden="true">
+              <svg class="vr-corp-svg" viewBox="0 0 900 100" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="corp-wave-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="5.5%" stop-color="#9f94d8"/>
+                    <stop offset="16.7%" stop-color="#28add1"/>
+                    <stop offset="27.8%" stop-color="#4cb69f"/>
+                    <stop offset="38.9%" stop-color="#a6cf68"/>
+                    <stop offset="50%" stop-color="#f5b05e"/>
+                    <stop offset="61.1%" stop-color="#f2dc58"/>
+                    <stop offset="72.2%" stop-color="#f2885b"/>
+                    <stop offset="83.3%" stop-color="#ec6e78"/>
+                    <stop offset="94.5%" stop-color="#c47be8"/>
+                  </linearGradient>
+                  <linearGradient id="corp-wave-flow" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#ffffff" stop-opacity=".95"/>
+                    <stop offset="50%" stop-color="#b8f4ff" stop-opacity="1"/>
+                    <stop offset="100%" stop-color="#f2d6ff" stop-opacity=".95"/>
+                  </linearGradient>
+                  <filter id="corp-ribbon-glow" x="-4%" y="-40%" width="108%" height="180%">
+                    <feGaussianBlur stdDeviation="4" result="blur"/>
+                    <feMerge>
+                      <feMergeNode in="blur"/>
+                      <feMergeNode in="SourceGraphic"/>
+                    </feMerge>
+                  </filter>
+                </defs>
+                <path class="vr-corp-ribbon-glow"
+                  d="M 0 50 C 20 50, 28 18, 50 18 C 92 18, 108 82, 150 82 C 192 82, 208 18, 250 18 C 292 18, 308 82, 350 82 C 392 82, 408 18, 450 18 C 492 18, 508 82, 550 82 C 592 82, 608 18, 650 18 C 692 18, 708 82, 750 82 C 792 82, 808 18, 850 18 C 872 18, 880 50, 900 50"
+                  fill="none" stroke="url(#corp-wave-grad)" stroke-width="11" stroke-linecap="round" opacity=".28" filter="url(#corp-ribbon-glow)" vector-effect="non-scaling-stroke"/>
+                <!-- Past to Present (01 -> 05): solid established trajectory -->
+                <path class="vr-corp-ribbon-path"
+                  d="M 0 50 C 20 50, 28 18, 50 18 C 92 18, 108 82, 150 82 C 192 82, 208 18, 250 18 C 292 18, 308 82, 350 82 C 392 82, 408 18, 450 18"
+                  fill="none" stroke="url(#corp-wave-grad)" stroke-width="7.5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                <!-- Future horizon (05 -> 09): dashed projected trajectory marching left -> right -->
+                <path class="vr-corp-ribbon-future" pathLength="500"
+                  d="M 450 18 C 492 18, 508 82, 550 82 C 592 82, 608 18, 650 18 C 692 18, 708 82, 750 82 C 792 82, 808 18, 850 18 C 872 18, 880 50, 900 50"
+                  fill="none" stroke="url(#corp-wave-grad)" stroke-width="6.5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                <!-- Continuous left-to-right flowing bright energy pulse along the entire sine line -->
+                <path class="vr-corp-ribbon-flow" pathLength="1000"
+                  d="M 0 50 C 20 50, 28 18, 50 18 C 92 18, 108 82, 150 82 C 192 82, 208 18, 250 18 C 292 18, 308 82, 350 82 C 392 82, 408 18, 450 18 C 492 18, 508 82, 550 82 C 592 82, 608 18, 650 18 C 692 18, 708 82, 750 82 C 792 82, 808 18, 850 18 C 872 18, 880 50, 900 50"
+                  fill="none" stroke="url(#corp-wave-flow)" stroke-width="5.5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                <!-- Secondary staggered traveling shimmer beam for rich continuous motion -->
+                <path class="vr-corp-ribbon-flow vr-corp-ribbon-flow-2" pathLength="1000"
+                  d="M 0 50 C 20 50, 28 18, 50 18 C 92 18, 108 82, 150 82 C 192 82, 208 18, 250 18 C 292 18, 308 82, 350 82 C 392 82, 408 18, 450 18 C 492 18, 508 82, 550 82 C 592 82, 608 18, 650 18 C 692 18, 708 82, 750 82 C 792 82, 808 18, 850 18 C 872 18, 880 50, 900 50"
+                  fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+              </svg>
+            </div>
 
-            <!-- 9 Solid Cutout Milestone Dots -->
-            <button type="button" class="vr-corp-node" data-step="1" style="--nx:10.00%;--ny:22.56%;--nc:#9f94d8" aria-label="01 Rule Based Expert Systems">01</button>
-            <button type="button" class="vr-corp-node" data-step="2" style="--nx:20.00%;--ny:76.05%;--nc:#28add1" aria-label="02 Robotic Process Automation">02</button>
-            <button type="button" class="vr-corp-node" data-step="3" style="--nx:30.00%;--ny:18.84%;--nc:#4cb69f" aria-label="03 Predictive AI">03</button>
-            <button type="button" class="vr-corp-node" data-step="4" style="--nx:40.00%;--ny:75.12%;--nc:#a6cf68" aria-label="04 Generative AI">04</button>
-            <span class="vr-corp-today" style="--nx:50.00%;--ny:21.16%">Today</span>
-            <button type="button" class="vr-corp-node" data-step="5" data-featured="true" style="--nx:50.00%;--ny:21.16%;--nc:#f5b05e" aria-label="05 Agentic AI (Present)">05</button>
-            <button type="button" class="vr-corp-node" data-step="6" style="--nx:60.00%;--ny:79.77%;--nc:#f2dc58" aria-label="06 Artificial General Intelligence">06</button>
-            <button type="button" class="vr-corp-node" data-step="7" style="--nx:70.00%;--ny:24.42%;--nc:#f2885b" aria-label="07 Recursive Self-Improvement">07</button>
-            <button type="button" class="vr-corp-node" data-step="8" style="--nx:80.00%;--ny:77.91%;--nc:#ec6e78" aria-label="08 Superintelligence">08</button>
-            <button type="button" class="vr-corp-node" data-step="9" style="--nx:90.00%;--ny:19.30%;--nc:#c47be8" aria-label="09 Technological Singularity">09</button>
+            <!-- 9 Solid Cutout Milestone Dots locked to exact column centers & peaks/troughs -->
+            <button type="button" class="vr-corp-node is-odd" data-step="1" style="--col:1;--nc:#9f94d8" aria-label="01 Rule Based Expert Systems">01</button>
+            <button type="button" class="vr-corp-node is-even" data-step="2" style="--col:2;--nc:#28add1" aria-label="02 Robotic Process Automation">02</button>
+            <button type="button" class="vr-corp-node is-odd" data-step="3" style="--col:3;--nc:#4cb69f" aria-label="03 Predictive AI">03</button>
+            <button type="button" class="vr-corp-node is-even" data-step="4" style="--col:4;--nc:#a6cf68" aria-label="04 Generative AI">04</button>
+            <span class="vr-corp-today" style="--col:5">Today</span>
+            <button type="button" class="vr-corp-node is-odd" data-step="5" data-featured="true" style="--col:5;--nc:#f5b05e" aria-label="05 Agentic AI (Present)">05</button>
+            <button type="button" class="vr-corp-node is-even is-future" data-step="6" style="--col:6;--nc:#f2dc58" aria-label="06 Artificial General Intelligence (Future)">06</button>
+            <button type="button" class="vr-corp-node is-odd is-future" data-step="7" style="--col:7;--nc:#f2885b" aria-label="07 Recursive Self-Improvement (Future)">07</button>
+            <button type="button" class="vr-corp-node is-even is-future" data-step="8" style="--col:8;--nc:#ec6e78" aria-label="08 Superintelligence (Future)">08</button>
+            <button type="button" class="vr-corp-node is-odd is-future" data-step="9" style="--col:9;--nc:#c47be8" aria-label="09 Technological Singularity (Future)">09</button>
 
-            <!-- 9 Crisp Editorial Icon + Title Cards nestled inside alternating wave pockets -->
-            <button type="button" class="vr-corp-card" data-step="1" style="--nx:10.00%;--cy:47%;--nc:#9f94d8">
-              <span class="vr-corp-icon" aria-hidden="true">
+            <!-- 9 Crisp Editorial Icon + Title Cards placed cleanly ABOVE (odd) and BELOW (even) the wave -->
+            <button type="button" class="vr-corp-card is-odd is-edge-start" data-step="1" style="--col:1;--nc:#9f94d8">
+              <span class="vr-corp-card-top">
+                <span class="vr-corp-icon" aria-hidden="true">
                 <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="28" y="12" width="24" height="16" rx="4"/>
                   <path d="M40 28v13M16 41h48M16 41v9M40 41v9M64 41v9"/>
@@ -105,15 +118,17 @@
                   <rect x="54" y="50" width="20" height="15" rx="3.5"/>
                 </svg>
               </span>
-              <span class="vr-corp-card-meta">
                 <span class="vr-corp-era">1950s–1990s</span>
+              </span>
+              <span class="vr-corp-card-meta">
                 <span class="vr-corp-title">Rule Based Expert Systems</span>
                 <span class="vr-corp-desc">Applies rules to make decisions.</span>
               </span>
             </button>
 
-            <button type="button" class="vr-corp-card" data-step="2" style="--nx:20.00%;--cy:50%;--nc:#28add1">
-              <span class="vr-corp-icon" aria-hidden="true">
+            <button type="button" class="vr-corp-card is-even" data-step="2" style="--col:2;--nc:#28add1">
+              <span class="vr-corp-card-top">
+                <span class="vr-corp-icon" aria-hidden="true">
                 <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round">
                   <circle cx="30" cy="46" r="14"/>
                   <circle cx="30" cy="46" r="5"/>
@@ -122,15 +137,17 @@
                   <circle cx="54" cy="27" r="3.2"/>
                 </svg>
               </span>
-              <span class="vr-corp-card-meta">
                 <span class="vr-corp-era">2000s</span>
+              </span>
+              <span class="vr-corp-card-meta">
                 <span class="vr-corp-title">Robotic Process Automation</span>
                 <span class="vr-corp-desc">Bots automate repetitive tasks.</span>
               </span>
             </button>
 
-            <button type="button" class="vr-corp-card" data-step="3" style="--nx:30.00%;--cy:43%;--nc:#4cb69f">
-              <span class="vr-corp-icon" aria-hidden="true">
+            <button type="button" class="vr-corp-card is-odd" data-step="3" style="--col:3;--nc:#4cb69f">
+              <span class="vr-corp-card-top">
+                <span class="vr-corp-icon" aria-hidden="true">
                 <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="13" y="48" width="9" height="17" rx="1.5"/>
                   <rect x="27" y="41" width="9" height="24" rx="1.5"/>
@@ -139,30 +156,34 @@
                   <path d="M12 40c16-4 32-12 47-27M49 13h10v10"/>
                 </svg>
               </span>
-              <span class="vr-corp-card-meta">
                 <span class="vr-corp-era">2010s</span>
+              </span>
+              <span class="vr-corp-card-meta">
                 <span class="vr-corp-title">Predictive AI</span>
                 <span class="vr-corp-desc">Uses past data to predict outcomes.</span>
               </span>
             </button>
 
-            <button type="button" class="vr-corp-card" data-step="4" style="--nx:40.00%;--cy:50%;--nc:#a6cf68">
-              <span class="vr-corp-icon" aria-hidden="true">
+            <button type="button" class="vr-corp-card is-even" data-step="4" style="--col:4;--nc:#a6cf68">
+              <span class="vr-corp-card-top">
+                <span class="vr-corp-icon" aria-hidden="true">
                 <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round">
                   <path d="M46 10c1 12 6 17 18 18-12 1-17 6-18 18-1-12-6-17-18-18 12-1 17-6 18-18Z"/>
                   <path d="M23 32c.8 8 4 11.2 12 12-8 .8-11.2 4-12 12-.8-8-4-11.2-12-12 8-.8 11.2-4 12-12Z"/>
                   <path d="M51 47c.5 6 3 8.5 9 9-6 .5-8.5 3-9 9-.5-6-3-8.5-9-9 6-.5 8.5-3 9-9Z"/>
                 </svg>
               </span>
-              <span class="vr-corp-card-meta">
                 <span class="vr-corp-era">2022–2024</span>
+              </span>
+              <span class="vr-corp-card-meta">
                 <span class="vr-corp-title">Generative AI</span>
                 <span class="vr-corp-desc">Creates text, images and code.</span>
               </span>
             </button>
 
-            <button type="button" class="vr-corp-card" data-step="5" style="--nx:50.00%;--cy:46%;--nc:#f5b05e">
-              <span class="vr-corp-icon" aria-hidden="true">
+            <button type="button" class="vr-corp-card is-odd" data-step="5" data-featured="true" style="--col:5;--nc:#f5b05e">
+              <span class="vr-corp-card-top">
+                <span class="vr-corp-icon" aria-hidden="true">
                 <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M18 62c12-2 18-10 21-18 4-9 17-7 23-18"/>
                   <path d="M18 60c-4.5-6.2-6.5-10-6.5-13.2a6.5 6.5 0 1 1 13 0C24.5 50 22.5 53.8 18 60Z"/>
@@ -170,44 +191,53 @@
                   <path d="M62 28c-4.5-6.2-6.5-10-6.5-13.2a6.5 6.5 0 1 1 13 0C68.5 18 66.5 21.8 62 28Z"/>
                 </svg>
               </span>
-              <span class="vr-corp-card-meta">
                 <span class="vr-corp-era">2025–Present</span>
+              </span>
+              <span class="vr-corp-card-meta">
                 <span class="vr-corp-title">Agentic AI</span>
                 <span class="vr-corp-desc">Plans and acts to reach goals.</span>
               </span>
             </button>
 
-            <button type="button" class="vr-corp-card" data-step="6" style="--nx:60.00%;--cy:53%;--nc:#f2dc58">
-              <span class="vr-corp-icon" aria-hidden="true">
+            <button type="button" class="vr-corp-card is-even is-future" data-step="6" style="--col:6;--nc:#f2dc58">
+              <span class="vr-corp-future-tag" aria-hidden="true">Future</span>
+              <span class="vr-corp-card-top">
+                <span class="vr-corp-icon" aria-hidden="true">
                 <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M39 18c-3-4-11-3-13 2-5 0-9 5-7 10-5 2-6 9-2 13-3 5 0 11 5 12 1 6 8 9 13 6 2 2 4 2 4 0V18Z"/>
                   <path d="M41 18c3-4 11-3 13 2 5 0 9 5 7 10 5 2 6 9 2 13 3 5 0 11-5 12-1 6-8 9-13 6-2 2-4 2-4 0V18Z"/>
                   <path d="M27 30c4 0 6 3 6 6M22 43c5-1 8 2 10 6M53 30c-4 0-6 3-6 6M58 43c-5-1-8 2-10 6"/>
                 </svg>
               </span>
-              <span class="vr-corp-card-meta">
                 <span class="vr-corp-era">2027–2031</span>
+              </span>
+              <span class="vr-corp-card-meta">
                 <span class="vr-corp-title">Artificial General Intelligence</span>
                 <span class="vr-corp-desc">Matches human skills across tasks.</span>
               </span>
             </button>
 
-            <button type="button" class="vr-corp-card" data-step="7" style="--nx:70.00%;--cy:48%;--nc:#f2885b">
-              <span class="vr-corp-icon" aria-hidden="true">
+            <button type="button" class="vr-corp-card is-odd is-future" data-step="7" style="--col:7;--nc:#f2885b">
+              <span class="vr-corp-future-tag" aria-hidden="true">Future</span>
+              <span class="vr-corp-card-top">
+                <span class="vr-corp-icon" aria-hidden="true">
                 <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M18 35a23 23 0 0 1 39-12l6 6M64 16v13H51"/>
                   <path d="M62 45a23 23 0 0 1-39 12l-6-6M16 64V51h13"/>
                 </svg>
               </span>
-              <span class="vr-corp-card-meta">
                 <span class="vr-corp-era">2032–2036</span>
+              </span>
+              <span class="vr-corp-card-meta">
                 <span class="vr-corp-title">Recursive Self-Improvement</span>
                 <span class="vr-corp-desc">Improves its own learning ability.</span>
               </span>
             </button>
 
-            <button type="button" class="vr-corp-card" data-step="8" style="--nx:80.00%;--cy:52%;--nc:#ec6e78">
-              <span class="vr-corp-icon" aria-hidden="true">
+            <button type="button" class="vr-corp-card is-even is-future" data-step="8" style="--col:8;--nc:#ec6e78">
+              <span class="vr-corp-future-tag" aria-hidden="true">Future</span>
+              <span class="vr-corp-card-top">
+                <span class="vr-corp-icon" aria-hidden="true">
                 <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.6">
                   <circle cx="40" cy="40" r="25" stroke-width="3"/>
                   <ellipse cx="40" cy="40" rx="25" ry="10.5"/>
@@ -216,15 +246,18 @@
                   <circle cx="40" cy="40" r="3" fill="currentColor"/>
                 </svg>
               </span>
-              <span class="vr-corp-card-meta">
                 <span class="vr-corp-era">2037–2041</span>
+              </span>
+              <span class="vr-corp-card-meta">
                 <span class="vr-corp-title">Superintelligence (ASI)</span>
                 <span class="vr-corp-desc">Outperforms humans in most fields.</span>
               </span>
             </button>
 
-            <button type="button" class="vr-corp-card" data-step="9" style="--nx:90.00%;--cy:43%;--nc:#c47be8">
-              <span class="vr-corp-icon" aria-hidden="true">
+            <button type="button" class="vr-corp-card is-odd is-edge-end is-future" data-step="9" style="--col:9;--nc:#c47be8">
+              <span class="vr-corp-future-tag" aria-hidden="true">Future</span>
+              <span class="vr-corp-card-top">
+                <span class="vr-corp-icon" aria-hidden="true">
                 <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-linecap="round">
                   <g transform="rotate(-18 40 40)">
                     <ellipse cx="40" cy="40" rx="29" ry="14" stroke-width="2.8" opacity=".65"/>
@@ -233,8 +266,9 @@
                   </g>
                 </svg>
               </span>
-              <span class="vr-corp-card-meta">
                 <span class="vr-corp-era">2042–2046</span>
+              </span>
+              <span class="vr-corp-card-meta">
                 <span class="vr-corp-title">Technological Singularity</span>
                 <span class="vr-corp-desc">Advances faster than we predict.</span>
               </span>
@@ -243,49 +277,260 @@
         </div>
       </div>
 
-      <article class="vr-detail" id="vr-detail" hidden>
-        <button type="button" class="vr-detail-back" id="vr-detail-back">&larr; Timeline</button>
-        <span class="vr-detail-era" id="vr-detail-era" hidden></span>
-        <h2 id="vr-detail-title"></h2>
-        <p id="vr-detail-description"></p>
-        <p class="vr-question" id="vr-detail-question"></p>
-        <div class="vr-detail-extra" id="vr-detail-extra" hidden></div>
-      </article>
+        <article class="vr-detail" id="vr-detail" hidden>
+          <button type="button" class="vr-detail-back" id="vr-detail-back">&larr; Timeline</button>
+          <span class="vr-detail-era" id="vr-detail-era" hidden></span>
+          <h2 id="vr-detail-title"></h2>
+          <p id="vr-detail-description"></p>
+          <div class="vr-detail-examples" id="vr-detail-examples" hidden></div>
+          <p class="vr-question" id="vr-detail-question"></p>
+          <div class="vr-detail-extra" id="vr-detail-extra" hidden></div>
+        </article>
+
+        <div class="vr-corp-expand" id="vr-corp-expand" hidden role="region" aria-label="Milestone preview"></div>
+      </div>
+
     </div>
     <div class="vr-avatar" aria-hidden="true"></div>
   </section>
 
   <main class="planet-content" id="planet-content"></main>
 
-  <script src="../assets/planet-page.js"></script>
+  <script src="../assets/resources-data.js?v=20261229p"></script>
+  <script src="../assets/planet-page.js?v=20261229w"></script>
   <script>
     (function () {
       const milestones = [
-        { step: 1, era: '1950s–1990s', color: '#9f94d8', title: 'Rule Based Expert Systems', desc: 'Expert systems apply deterministic human-written rules to make auditable decisions.', question: 'Which decisions in your enterprise still demand deterministic, auditable human-written rules?' },
-        { step: 2, era: '2000s', color: '#28add1', title: 'Robotic Process Automation', desc: 'Software bots execute structured, repetitive workflows at high speed.', question: 'Which repetitive workflows should remain scripted RPA versus evolve into adaptive automation?' },
-        { step: 3, era: '2010s', color: '#4cb69f', title: 'Predictive AI', desc: 'Machine learning models learn patterns from historical data to forecast outcomes.', question: 'Which forecasting decisions benefit most from statistical and machine-learning models?' },
-        { step: 4, era: '2022–2024', color: '#a6cf68', title: 'Generative AI', desc: 'Foundation models synthesize natural text, imagery, audio, and production code.', question: 'Where does content generation deliver durable business value versus superficial productivity?' },
-        { step: 5, era: '2025–PRESENT', color: '#f5b05e', title: 'Agentic AI', desc: 'Autonomous AI systems plan, call tools, and act iteratively to achieve goals.', question: 'Which goals should agents pursue autonomously, and where must humans retain approval authority?' },
-        { step: 6, era: '2027–2031', color: '#f2dc58', title: 'Artificial General Intelligence (AGI)', desc: 'AI systems could match human reasoning and adaptability across broad domains.', question: 'How should enterprises design resilient architectures regardless of when or whether AGI arrives?' },
-        { step: 7, era: '2032–2036', color: '#f2885b', title: 'Recursive Self-Improvement', desc: 'AI could refine its own algorithms, training loops, and learning efficiency.', question: 'What evaluation gates and containment rules must govern systems that optimize themselves?' },
-        { step: 8, era: '2037–2041', color: '#ec6e78', title: 'Superintelligence (ASI)', desc: 'AI could outperform human experts across science, engineering, and strategy.', question: 'How would human oversight, ethics, and governance need to scale ahead of superhuman capability?' },
-        { step: 9, era: '2042–2046', color: '#c47be8', title: 'Technological Singularity', desc: 'Accelerating technological progress could surpass conventional human forecasting.', question: 'What adaptable principles keep organizations safe when technological change accelerates exponentially?' }
+        {
+          step: 1, era: '1950s–1990s', color: '#9f94d8', title: 'Rule Based Expert Systems',
+          desc: 'Expert systems apply deterministic human-written rules to make auditable decisions.',
+          summary: 'These systems encode specialist knowledge into explicit if-then rules rather than learning from raw data. Given the same inputs, they always produce the exact same traceable answer, which makes compliance and auditing straightforward.',
+          examples: ['Tax filing eligibility checks', 'Bank loan underwriting rules', 'Early medical diagnosis trees'],
+          question: 'Which decisions in your enterprise still demand deterministic, auditable human-written rules?'
+        },
+        {
+          step: 2, era: '2000s', color: '#28add1', title: 'Robotic Process Automation',
+          desc: 'Software bots execute structured, repetitive workflows at high speed.',
+          summary: 'Software bots mimic human clicks, keystrokes, and copy-paste routines across existing business apps without changing the underlying software. They shine on high-volume, predictable back-office tasks where speed and zero typos matter most.',
+          examples: ['Invoice data entry into ERP', 'Automated payroll processing', 'Customer onboarding form sync'],
+          question: 'Which repetitive workflows should remain scripted RPA versus evolve into adaptive automation?'
+        },
+        {
+          step: 3, era: '2010s', color: '#4cb69f', title: 'Predictive AI',
+          desc: 'Machine learning models learn patterns from historical data to forecast outcomes.',
+          summary: 'Instead of following hand-coded rules, models study millions of past records to detect hidden correlations and score what is likely to happen next. They improve as fresh data arrives, turning historical logs into forward-looking decisions.',
+          examples: ['Email spam & fraud detection', 'Netflix & shopping recommendations', 'Demand & churn forecasting'],
+          question: 'Which forecasting decisions benefit most from statistical and machine-learning models?'
+        },
+        {
+          step: 4, era: '2022–2024', color: '#a6cf68', title: 'Generative AI',
+          desc: 'Foundation models synthesize natural text, imagery, audio, and production code.',
+          summary: 'Large foundation models learn the structure of language, visuals, and software from vast datasets to create brand-new content on demand. By responding to plain-language prompts, they turn everyday workers into faster writers, analysts, and builders.',
+          examples: ['ChatGPT & Microsoft Copilot', 'Midjourney image generation', 'GitHub Copilot coding assistant'],
+          question: 'Where does content generation deliver durable business value versus superficial productivity?'
+        },
+        {
+          step: 5, era: '2025–PRESENT', color: '#f5b05e', title: 'Agentic AI',
+          desc: 'Autonomous AI systems plan, call tools, and act iteratively to achieve goals.',
+          summary: 'Going beyond single question-and-answer prompts, AI agents break a broad objective into steps, use real tools and APIs, and verify their own progress. They can coordinate multi-step work across systems while escalating edge cases to humans.',
+          examples: ['Autonomous coding & PR agents', 'End-to-end travel booking bots', 'IT helpdesk resolution agents'],
+          question: 'Which goals should agents pursue autonomously, and where must humans retain approval authority?'
+        },
+        {
+          step: 6, era: '2027–2031', color: '#f2dc58', title: 'Artificial General Intelligence (AGI)',
+          desc: 'AI systems could match human reasoning and adaptability across broad domains.',
+          summary: 'Unlike today’s narrow models tuned for specific jobs, AGI would reason, transfer knowledge, and learn unfamiliar skills with human-level flexibility. A single system could seamlessly shift from scientific research to product strategy and creative problem-solving.',
+          examples: ['One AI mastering any office role', 'Cross-domain R&D hypothesis lab', 'General-purpose personal tutor'],
+          question: 'How should enterprises design resilient architectures regardless of when or whether AGI arrives?'
+        },
+        {
+          step: 7, era: '2032–2036', color: '#f2885b', title: 'Recursive Self-Improvement',
+          desc: 'AI could refine its own algorithms, training loops, and learning efficiency.',
+          summary: 'Systems at this stage could diagnose weaknesses in their own architecture, write improved training pipelines, and test stronger successors around the clock. Each generation would accelerate the next, shifting innovation cycles from years to weeks or days.',
+          examples: ['AI inventing better AI architectures', 'Automated model tuning & repair', 'Self-evolving software kernels'],
+          question: 'What evaluation gates and containment rules must govern systems that optimize themselves?'
+        },
+        {
+          step: 8, era: '2037–2041', color: '#ec6e78', title: 'Superintelligence (ASI)',
+          desc: 'AI could outperform human experts across science, engineering, and strategy.',
+          summary: 'ASI describes intelligence far surpassing the best human minds across every creative, scientific, and strategic discipline. It could uncover breakthroughs in medicine, energy, and materials that might otherwise take humanity decades or centuries.',
+          examples: ['Rapid cures for complex diseases', 'Breakthrough clean-energy materials', 'Planetary-scale climate modeling'],
+          question: 'How would human oversight, ethics, and governance need to scale ahead of superhuman capability?'
+        },
+        {
+          step: 9, era: '2042–2046', color: '#c47be8', title: 'Technological Singularity',
+          desc: 'Accelerating technological progress could surpass conventional human forecasting.',
+          summary: 'A hypothetical tipping point where compounding advances in intelligence transform economics, science, and daily life faster than human institutions can predict. Navigating this horizon depends on strong alignment, adaptability, and shared human values.',
+          examples: ['Unpredictable economic paradigms', 'Real-time scientific convergence', 'Human–AI cognitive co-evolution'],
+          question: 'What adaptable principles keep organizations safe when technological change accelerates exponentially?'
+        }
       ];
 
       const vrWorld = document.getElementById('vr-world');
+      const vrScreen = document.getElementById('vr-screen');
       const vrAvatar = vrWorld ? vrWorld.querySelector('.vr-avatar') : null;
+      const vrBodyFrame = document.getElementById('vr-body-frame');
       const vrPanels = document.getElementById('vr-panels');
+      const vrExpand = document.getElementById('vr-corp-expand');
       const vrDetail = document.getElementById('vr-detail');
       const vrDetailBack = document.getElementById('vr-detail-back');
       const vrDetailEra = document.getElementById('vr-detail-era');
       const vrDetailTitle = document.getElementById('vr-detail-title');
       const vrDetailDescription = document.getElementById('vr-detail-description');
+      const vrDetailExamples = document.getElementById('vr-detail-examples');
       const vrDetailQuestion = document.getElementById('vr-detail-question');
       const vrDetailExtra = document.getElementById('vr-detail-extra');
       const motionOff = () => document.body.dataset.motion === 'off';
+      const narrowView = () => window.matchMedia('(max-width: 900px), (orientation: portrait)').matches;
 
       let activeStep = null;
       let lastTrigger = null;
+      let hoveredStep = null;
+      let hideTimer = null;
+
+      function renderExamplesList(container, examples, compact) {
+        container.replaceChildren();
+        const label = document.createElement('span');
+        label.className = compact ? 'vr-corp-expand-label' : 'vr-detail-examples-label';
+        label.textContent = 'Relatable Examples';
+        container.appendChild(label);
+        const list = document.createElement('ul');
+        list.className = compact ? 'vr-corp-expand-examples' : 'vr-detail-examples-list';
+        examples.forEach((ex) => {
+          const li = document.createElement('li');
+          li.textContent = ex;
+          list.appendChild(li);
+        });
+        container.appendChild(list);
+      }
+
+      function hideExpand(immediate) {
+        if (hideTimer) {
+          clearTimeout(hideTimer);
+          hideTimer = null;
+        }
+        const doHide = () => {
+          hoveredStep = null;
+          if (vrExpand) {
+            vrExpand.hidden = true;
+            vrExpand.dataset.open = 'false';
+          }
+          document.querySelectorAll('.vr-corp-card[data-expanded="true"]').forEach((c) => {
+            c.dataset.expanded = 'false';
+          });
+        };
+        if (immediate) {
+          doHide();
+        } else {
+          hideTimer = setTimeout(() => {
+            doHide();
+            clearHover();
+          }, 150);
+        }
+      }
+
+      function showExpand(stepNum, triggerEl) {
+        if (!vrExpand || !vrBodyFrame || !vrDetail.hidden || narrowView()) return;
+        if (vrScreen && vrScreen.dataset.resourcesOpen === 'true') return;
+        const m = milestones.find((x) => x.step === Number(stepNum));
+        const card = document.querySelector('.vr-corp-card[data-step="' + stepNum + '"]');
+        if (!m || !card) return;
+
+        if (hideTimer) {
+          clearTimeout(hideTimer);
+          hideTimer = null;
+        }
+
+        const isSame = hoveredStep === m.step && !vrExpand.hidden;
+        hoveredStep = m.step;
+
+        document.querySelectorAll('.vr-corp-card').forEach((c) => {
+          c.dataset.expanded = c === card ? 'true' : 'false';
+        });
+
+        if (!isSame) {
+          vrExpand.style.setProperty('--exp-accent', m.color);
+          vrExpand.replaceChildren();
+
+          const head = document.createElement('div');
+          head.className = 'vr-corp-expand-head';
+
+          const iconWrap = document.createElement('span');
+          iconWrap.className = 'vr-corp-expand-icon';
+          const srcIcon = card.querySelector('.vr-corp-icon svg');
+          if (srcIcon) iconWrap.appendChild(srcIcon.cloneNode(true));
+          head.appendChild(iconWrap);
+
+          const meta = document.createElement('div');
+          meta.className = 'vr-corp-expand-meta';
+          const eraLine = document.createElement('div');
+          eraLine.className = 'vr-corp-expand-era-row';
+
+          const stepPill = document.createElement('span');
+          stepPill.className = 'vr-corp-expand-step';
+          stepPill.textContent = '0' + m.step;
+          eraLine.appendChild(stepPill);
+
+          const eraText = document.createElement('span');
+          eraText.className = 'vr-corp-expand-era';
+          eraText.textContent = m.era;
+          eraLine.appendChild(eraText);
+
+          if (m.step === 5) {
+            const badge = document.createElement('span');
+            badge.className = 'vr-corp-expand-badge is-today';
+            badge.textContent = 'Today';
+            eraLine.appendChild(badge);
+          } else if (m.step >= 6) {
+            const badge = document.createElement('span');
+            badge.className = 'vr-corp-expand-badge is-future';
+            badge.textContent = 'Future';
+            eraLine.appendChild(badge);
+          }
+
+          meta.appendChild(eraLine);
+
+          const title = document.createElement('h3');
+          title.className = 'vr-corp-expand-title';
+          title.textContent = m.title;
+          meta.appendChild(title);
+          head.appendChild(meta);
+
+          const summary = document.createElement('p');
+          summary.className = 'vr-corp-expand-desc';
+          summary.textContent = m.summary;
+
+          const exBlock = document.createElement('div');
+          exBlock.className = 'vr-corp-expand-ex-block';
+          renderExamplesList(exBlock, m.examples, true);
+
+          vrExpand.append(head, summary, exBlock);
+        }
+
+        vrExpand.hidden = false;
+        vrExpand.dataset.open = 'true';
+
+        // Measure and strictly clamp inside #vr-body-frame so edge/center blocks never clip.
+        const fRect = vrBodyFrame.getBoundingClientRect();
+        const cRect = card.getBoundingClientRect();
+        const pRect = vrExpand.getBoundingClientRect();
+        const padX = 12;
+        const padY = 10;
+
+        let left = (cRect.left - fRect.left) + (cRect.width - pRect.width) * 0.5;
+        left = Math.max(padX, Math.min(left, fRect.width - pRect.width - padX));
+
+        let top;
+        if (card.classList.contains('is-odd')) {
+          top = (cRect.top - fRect.top) - 4;
+        } else {
+          top = (cRect.bottom - fRect.top) - pRect.height + 4;
+        }
+        top = Math.max(padY, Math.min(top, fRect.height - pRect.height - padY));
+
+        vrExpand.style.left = Math.round(left) + 'px';
+        vrExpand.style.top = Math.round(top) + 'px';
+      }
 
       function openMilestone(stepNum, trigger) {
         const idx = milestones.findIndex((m) => m.step === Number(stepNum));
@@ -293,13 +538,20 @@
         const m = milestones[idx];
         activeStep = m.step;
         lastTrigger = trigger || document.querySelector('.vr-corp-node[data-step="' + m.step + '"]');
+        hideExpand(true);
         clearHover();
 
         vrDetail.style.setProperty('--detail-accent', m.color);
         vrDetailEra.textContent = '0' + m.step + ' · ' + m.era;
         vrDetailEra.hidden = false;
         vrDetailTitle.textContent = m.title;
-        vrDetailDescription.textContent = m.desc;
+        vrDetailDescription.textContent = m.summary || m.desc;
+        if (vrDetailExamples && Array.isArray(m.examples) && m.examples.length) {
+          renderExamplesList(vrDetailExamples, m.examples, false);
+          vrDetailExamples.hidden = false;
+        } else if (vrDetailExamples) {
+          vrDetailExamples.hidden = true;
+        }
         vrDetailQuestion.textContent = m.question;
         vrDetailQuestion.hidden = false;
 
@@ -408,8 +660,28 @@
         const t = el.getBoundingClientRect();
         sx = a.left + a.width * 0.5 - w.left;
         sy = a.top + a.height * 0.28 - w.top;
-        tx = t.left + t.width * 0.5 - w.left;
-        ty = t.top + t.height * 0.5 - w.top;
+        if (el === vrExpand) {
+          const left = t.left - w.left;
+          const right = t.right - w.left;
+          const top = t.top - w.top;
+          const bottom = t.bottom - w.top;
+          tx = Math.max(left, Math.min(sx, right));
+          ty = Math.max(top, Math.min(sy, bottom));
+          if (sx > left && sx < right && sy > top && sy < bottom) {
+            const dLeft = sx - left;
+            const dRight = right - sx;
+            const dTop = sy - top;
+            const dBottom = bottom - sy;
+            const dMin = Math.min(dLeft, dRight, dTop, dBottom);
+            if (dMin === dBottom) ty = bottom;
+            else if (dMin === dTop) ty = top;
+            else if (dMin === dLeft) tx = left;
+            else tx = right;
+          }
+        } else {
+          tx = t.left + t.width * 0.5 - w.left;
+          ty = t.top + t.height * 0.5 - w.top;
+        }
         beamSvg.setAttribute('viewBox', '0 0 ' + Math.max(1, w.width) + ' ' + Math.max(1, w.height));
       }
 
@@ -461,6 +733,7 @@
 
       function setHover(stepNum) {
         if (!vrDetail.hidden) return;
+        if (vrScreen && vrScreen.dataset.resourcesOpen === 'true') return;
         const m = milestones.find((x) => x.step === Number(stepNum));
         const node = document.querySelector('.vr-corp-node[data-step="' + stepNum + '"]');
         if (!m || !node) return;
@@ -468,7 +741,11 @@
           n.dataset.hover = n === node ? 'true' : 'false';
         });
         if (!ensureBeam()) return;
-        const target = node.offsetParent ? node : document.querySelector('.vr-corp-card[data-step="' + stepNum + '"]');
+        const expandVisible = vrExpand && !vrExpand.hidden && hoveredStep === Number(stepNum);
+        const icon = document.querySelector('.vr-corp-card[data-step="' + stepNum + '"] .vr-corp-icon');
+        const target = expandVisible
+          ? vrExpand
+          : ((icon && icon.offsetParent) ? icon : (node.offsetParent ? node : document.querySelector('.vr-corp-card[data-step="' + stepNum + '"]')));
         if (!target) return;
         beamTarget = target;
         setBeamColor(m.color);
@@ -497,34 +774,77 @@
         const s = Number(el.dataset.step);
         el.addEventListener('click', () => openMilestone(s, el));
         el.addEventListener('pointerenter', (event) => {
-          if (event.pointerType === 'mouse') setHover(s);
+          if (event.pointerType === 'mouse') {
+            showExpand(s, el);
+            setHover(s);
+          }
         });
         el.addEventListener('pointerleave', (event) => {
-          if (event.pointerType === 'mouse') clearHover();
+          if (event.pointerType === 'mouse') {
+            hideExpand(false);
+          }
         });
         el.addEventListener('focus', () => {
-          if (el.matches(':focus-visible')) setHover(s);
+          if (el.matches(':focus-visible')) {
+            showExpand(s, el);
+            setHover(s);
+          }
         });
-        el.addEventListener('blur', clearHover);
+        el.addEventListener('blur', (event) => {
+          if (vrExpand && event.relatedTarget && vrExpand.contains(event.relatedTarget)) return;
+          hideExpand(false);
+        });
       });
+
+      if (vrExpand) {
+        vrExpand.addEventListener('click', () => {
+          if (hoveredStep !== null) {
+            const card = document.querySelector('.vr-corp-card[data-step="' + hoveredStep + '"]');
+            openMilestone(hoveredStep, card);
+          }
+        });
+        vrExpand.addEventListener('pointerenter', (event) => {
+          if (event.pointerType === 'mouse' && hideTimer) {
+            clearTimeout(hideTimer);
+            hideTimer = null;
+          }
+        });
+        vrExpand.addEventListener('pointerleave', (event) => {
+          if (event.pointerType === 'mouse') {
+            hideExpand(false);
+          }
+        });
+      }
 
       if (vrDetailBack) {
         vrDetailBack.addEventListener('click', () => {
           activeStep = null;
+          hideExpand(true);
           clearHover();
           if (lastTrigger) requestAnimationFrame(() => lastTrigger.focus({ preventScroll: true }));
         });
       }
 
       document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape' && !vrDetail.hidden && activeStep !== null) {
-          activeStep = null;
-          clearHover();
-          if (lastTrigger) requestAnimationFrame(() => lastTrigger.focus({ preventScroll: true }));
+        if (event.key === 'Escape') {
+          if (vrScreen && vrScreen.dataset.resourcesOpen === 'true') return;
+          if (!vrDetail.hidden && activeStep !== null) {
+            activeStep = null;
+            clearHover();
+            if (lastTrigger) requestAnimationFrame(() => lastTrigger.focus({ preventScroll: true }));
+          } else if (vrExpand && !vrExpand.hidden) {
+            hideExpand(true);
+            clearHover();
+          }
         }
       }, true);
 
       window.addEventListener('resize', () => {
+        if (narrowView()) {
+          hideExpand(true);
+        } else if (hoveredStep !== null && vrExpand && !vrExpand.hidden) {
+          showExpand(hoveredStep);
+        }
         if (beamTarget) {
           measure(beamTarget);
           paint(cx, cy);

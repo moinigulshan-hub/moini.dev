@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Resources Configuration · Moini</title>
+  <style>
+    :root {
+      --bg: #050c18;
+      --panel: #0c192d;
+      --card: #12233d;
+      --card-2: #172b4a;
+      --line: rgba(132, 184, 224, 0.22);
+      --text: #edf5fc;
+      --muted: #98b4ce;
+      --accent: #5ec9e6;
+      --wp: #c47be8;
+      --links: #4eb7e6;
+      --assets: #4cb69f;
+      --media: #f5b05e;
+      --danger: #e46778;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse at 20% 0%, #102846 0%, #06101f 55%, #030811 100%);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px 18px;
+      padding: 14px 24px;
+      background: rgba(7, 17, 32, 0.94);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(10px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .home-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+      background: #0f223d;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .home-link:hover { border-color: var(--accent); background: #173257; }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -.01em;
+    }
+
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+      background: #142844;
+      color: var(--text);
+      font: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background .15s, border-color .15s, transform .12s;
+    }
+
+    .btn:hover { background: #1c365c; border-color: var(--accent); }
+    .btn:active { transform: translateY(1px); }
+
+    .btn-primary {
+      background: linear-gradient(180deg, #4dbde0, #2594ba);
+      border-color: #7ee1ff;
+      color: #031320;
+    }
+
+    .btn-primary:hover { background: linear-gradient(180deg, #6bd0f0, #32a8cf); }
+
+    .btn-success {
+      background: linear-gradient(180deg, #54c9ae, #2e9a81);
+      border-color: #82e8cf;
+      color: #031712;
+    }
+
+    .btn-success:hover { background: linear-gradient(180deg, #6cd8bf, #3ab095); }
+
+    .btn-danger {
+      color: #ffd5dc;
+      border-color: rgba(228, 103, 120, 0.42);
+      background: rgba(88, 22, 34, 0.55);
+    }
+
+    .btn-danger:hover { border-color: var(--danger); background: rgba(124, 30, 46, 0.72); }
+
+    .layout {
+      flex: 1 1 auto;
+      display: grid;
+      grid-template-columns: 280px minmax(0, 1fr);
+      min-height: 0;
+    }
+
+    .sidebar {
+      padding: 18px 14px;
+      background: rgba(8, 19, 36, 0.85);
+      border-right: 1px solid var(--line);
+      overflow-y: auto;
+    }
+
+    .sidebar-label {
+      margin: 0 8px 10px;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .page-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .page-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 11px;
+      border: 1px solid transparent;
+      border-radius: 7px;
+      background: transparent;
+      color: #c8ddef;
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      transition: background .15s, border-color .15s, color .15s;
+    }
+
+    .page-btn:hover { background: rgba(24, 48, 82, 0.55); color: #fff; }
+    .page-btn[aria-selected="true"] {
+      background: #142a49;
+      border-color: rgba(94, 201, 230, 0.52);
+      color: #ffffff;
+    }
+
+    .page-dot {
+      flex: 0 0 8px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+    }
+
+    .page-btn-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+    }
+
+    .page-btn-name {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .page-count {
+      flex: 0 0 auto;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(15, 34, 60, 0.9);
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    .main {
+      padding: 22px 28px 40px;
+      overflow-y: auto;
+      max-width: 1120px;
+      width: 100%;
+    }
+
+    .notice {
+      margin-bottom: 18px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      border: 1px solid rgba(94, 201, 230, 0.28);
+      background: rgba(14, 34, 58, 0.72);
+      color: #cfe4f5;
+      font-size: 12.5px;
+      line-height: 1.5;
+    }
+
+    .notice strong { color: #fff; }
+    .notice code {
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: rgba(6, 15, 28, 0.8);
+      color: #8ee5ff;
+      font-size: 11.5px;
+    }
+
+    .page-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .page-header h2 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .page-slug {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      font-family: Consolas, monospace;
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .tab-btn {
+      --tc: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--tc);
+      border-radius: 2px;
+      background: #23262b;
+      color: #dce5ee;
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+      transition: background .15s, border-color .15s;
+    }
+
+    .tab-btn:hover { background: #2c3037; }
+    .tab-btn[aria-selected="true"] {
+      background: #2e343d;
+      border-color: color-mix(in srgb, var(--tc) 72%, rgba(255, 255, 255, 0.2));
+      color: #ffffff;
+    }
+
+    .tab-badge {
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(8, 16, 28, 0.72);
+      color: var(--tc);
+      font-size: 10.5px;
+      font-weight: 800;
+    }
+
+    .items-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .item-card {
+      --tc: var(--accent);
+      padding: 16px 18px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--tc);
+      background: var(--card);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .item-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .item-title-label {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--tc);
+    }
+
+    .item-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .icon-btn {
+      padding: 4px 8px;
+      border-radius: 5px;
+      border: 1px solid var(--line);
+      background: #0e1e36;
+      color: #d6e8f8;
+      font: inherit;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .icon-btn:hover { border-color: var(--accent); color: #fff; }
+    .icon-btn:disabled { opacity: .4; cursor: not-allowed; }
+    .icon-btn.del:hover { border-color: var(--danger); color: #ffcad2; }
+
+    .item-body {
+      display: grid;
+      grid-template-columns: 150px minmax(0, 1fr);
+      gap: 16px;
+      align-items: start;
+    }
+
+    .item-body.no-thumb {
+      grid-template-columns: 1fr;
+    }
+
+    .thumb-box {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .thumb-preview {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: 7px;
+      border: 1px dashed rgba(145, 194, 232, 0.34);
+      background: #081526;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      color: var(--muted);
+      font-size: 11px;
+      text-align: center;
+      padding: 6px;
+    }
+
+    .thumb-preview img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .file-label {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      padding: 6px 8px;
+      border-radius: 5px;
+      border: 1px solid var(--line);
+      background: #173052;
+      color: #e4f2fc;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .file-label:hover { border-color: var(--accent); }
+    .file-label input { display: none; }
+
+    .fields {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px 12px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    .field label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: .03em;
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 6px;
+      border: 1px solid rgba(132, 184, 224, 0.28);
+      background: #091729;
+      color: #f3f9ff;
+      font: inherit;
+      font-size: 13px;
+      outline: none;
+    }
+
+    .field textarea {
+      min-height: 62px;
+      resize: vertical;
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(94, 201, 230, 0.16);
+    }
+
+    .empty {
+      padding: 28px 18px;
+      text-align: center;
+      border-radius: 10px;
+      border: 1px dashed var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+    }
+
+    .toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 100;
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: 1px solid rgba(126, 225, 255, 0.55);
+      background: rgba(11, 32, 54, 0.96);
+      color: #eef8ff;
+      font-size: 12.5px;
+      font-weight: 700;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity .2s, transform .2s;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { border-right: 0; border-bottom: 1px solid var(--line); }
+      .tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .item-body { grid-template-columns: 1fr; }
+      .fields { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <a class="home-link" href="index.html">&larr; Launch Page</a>
+      <div>
+        <h1>Resources Configuration</h1>
+        <p>Manage Whitepapers, Important Links, Assets &amp; Templates, and Media Library across all 10 pages</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button type="button" class="btn btn-primary" id="save-local-btn">Save Preview Locally</button>
+      <button type="button" class="btn btn-success" id="download-js-btn">Download resources-data.js</button>
+      <button type="button" class="btn" id="copy-js-btn">Copy JS</button>
+      <button type="button" class="btn btn-danger" id="reset-all-btn">Reset to Defaults</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-label">Planet Pages (10)</div>
+      <ul class="page-list" id="page-list"></ul>
+    </aside>
+
+    <main class="main">
+      <div class="notice">
+        <strong>How saving works:</strong> Click <strong>Save Preview Locally</strong> to see changes immediately on any planet page in this browser.
+        When you're ready to publish for everyone on GitHub Pages, click <strong>Download resources-data.js</strong>, replace
+        <code>assets/resources-data.js</code>, and push. For thumbnails, you can either paste an image path/URL (recommended:
+        <code>../assets/whitepapers/file.png</code>) or pick a local image to preview directly.
+      </div>
+
+      <div class="page-header">
+        <div>
+          <h2 id="active-page-title"></h2>
+          <div class="page-slug" id="active-page-slug"></div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <a class="btn" id="open-preview-link" href="planets/ai-evolution.html" target="_blank" rel="noopener">Open Page Preview &nearr;</a>
+        </div>
+      </div>
+
+      <div class="tabs" id="section-tabs"></div>
+      <div class="items-wrap" id="items-wrap"></div>
+
+      <div class="footer-bar">
+        <button type="button" class="btn btn-primary" id="add-item-btn">+ Add Item</button>
+        <span style="font-size:12px;color:var(--muted)" id="save-status">Ready</span>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/resources-data.js?v=20261229p"></script>
+  <script>
+    (function () {
+      const STORAGE_KEY = 'moini_resources_v1';
+      const PAGES = [
+        { slug: 'ai-evolution', name: 'AI Evolution', color: '#f5b05e' },
+        { slug: 'enterprise-ai-maturity', name: 'Enterprise AI Maturity', color: '#bb9bf0' },
+        { slug: 'ai-native-strategy', name: 'AI Native Strategy', color: '#3d9be6' },
+        { slug: 'ai-adoption', name: 'AI Adoption', color: '#c2ef8b' },
+        { slug: 'ai-native-engineering', name: 'AI-Native Engineering', color: '#63dcc1' },
+        { slug: 'ai-roles-transformation', name: 'AI-Native Roles Transformation', color: '#f78cc5' },
+        { slug: 'ai-native-security', name: 'AI-Native Security', color: '#c96b83' },
+        { slug: 'ai-reference-architectures', name: 'AI Reference Architectures', color: '#abcdea' },
+        { slug: 'outcome-engineering-with-ai', name: 'Outcomes Engineering with AI', color: '#8ee5ea' },
+        { slug: 'return-on-ai-investment', name: 'Return on AI Investment (ROAI)', color: '#efcd65' }
+      ];
+
+      const SECTIONS = [
+        { key: 'whitepapers', label: 'Whitepapers', color: '#c47be8', hasThumb: true, singular: 'Whitepaper', urlLabel: 'Whitepaper Link (PDF / URL)' },
+        { key: 'importantLinks', label: 'Important Links', color: '#4eb7e6', hasThumb: false, singular: 'Important Link', urlLabel: 'Link URL' },
+        { key: 'assets', label: 'Assets & Templates', color: '#4cb69f', hasThumb: false, singular: 'Asset / Template', urlLabel: 'Asset / Template Link' },
+        { key: 'media', label: 'Media Library', color: '#f5b05e', hasThumb: true, singular: 'Media Item', urlLabel: 'Media Content Link (Video / Audio / Deck)' }
+      ];
+
+      function clone(obj) {
+        return JSON.parse(JSON.stringify(obj));
+      }
+
+      function emptyPage() {
+        return { whitepapers: [], importantLinks: [], assets: [], media: [] };
+      }
+
+      function loadState() {
+        const base = clone(window.MOINI_RESOURCES || {});
+        PAGES.forEach((p) => {
+          if (!base[p.slug]) base[p.slug] = emptyPage();
+          SECTIONS.forEach((s) => {
+            if (!Array.isArray(base[p.slug][s.key])) base[p.slug][s.key] = [];
+          });
+        });
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const saved = JSON.parse(raw);
+            PAGES.forEach((p) => {
+              if (saved && saved[p.slug]) {
+                SECTIONS.forEach((s) => {
+                  if (Array.isArray(saved[p.slug][s.key])) {
+                    base[p.slug][s.key] = saved[p.slug][s.key];
+                  }
+                });
+              }
+            });
+          }
+        } catch (e) {
+          // Ignore malformed localStorage
+        }
+        return base;
+      }
+
+      let state = loadState();
+      let activeSlug = PAGES[0].slug;
+      let activeSection = SECTIONS[0].key;
+      let dirty = false;
+
+      const pageListEl = document.getElementById('page-list');
+      const activePageTitleEl = document.getElementById('active-page-title');
+      const activePageSlugEl = document.getElementById('active-page-slug');
+      const openPreviewLinkEl = document.getElementById('open-preview-link');
+      const sectionTabsEl = document.getElementById('section-tabs');
+      const itemsWrapEl = document.getElementById('items-wrap');
+      const addItemBtn = document.getElementById('add-item-btn');
+      const saveStatusEl = document.getElementById('save-status');
+      const toastEl = document.getElementById('toast');
+
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+      }
+
+      function markDirty() {
+        dirty = true;
+        saveStatusEl.textContent = 'Unsaved changes — click "Save Preview Locally" or "Download resources-data.js"';
+      }
+
+      function totalCount(slug) {
+        const p = state[slug] || emptyPage();
+        return SECTIONS.reduce((sum, s) => sum + ((p[s.key] || []).length), 0);
+      }
+
+      function resolvePreviewSrc(thumb) {
+        const v = (thumb || '').trim();
+        if (!v) return '';
+        if (v.startsWith('../')) return v.slice(3);
+        return v;
+      }
+
+      function renderSidebar() {
+        pageListEl.replaceChildren();
+        PAGES.forEach((p) => {
+          const li = document.createElement('li');
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'page-btn';
+          btn.setAttribute('aria-selected', p.slug === activeSlug ? 'true' : 'false');
+
+          const left = document.createElement('span');
+          left.className = 'page-btn-left';
+          const dot = document.createElement('span');
+          dot.className = 'page-dot';
+          dot.style.background = p.color;
+          const name = document.createElement('span');
+          name.className = 'page-btn-name';
+          name.textContent = p.name;
+          left.append(dot, name);
+
+          const count = document.createElement('span');
+          count.className = 'page-count';
+          count.textContent = String(totalCount(p.slug));
+
+          btn.append(left, count);
+          btn.addEventListener('click', () => {
+            activeSlug = p.slug;
+            renderAll();
+          });
+          li.appendChild(btn);
+          pageListEl.appendChild(li);
+        });
+      }
+
+      function renderTabs() {
+        sectionTabsEl.replaceChildren();
+        const pageData = state[activeSlug];
+        SECTIONS.forEach((s) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'tab-btn';
+          btn.style.setProperty('--tc', s.color);
+          btn.setAttribute('aria-selected', s.key === activeSection ? 'true' : 'false');
+
+          const label = document.createElement('span');
+          label.textContent = s.label;
+          const badge = document.createElement('span');
+          badge.className = 'tab-badge';
+          badge.textContent = String((pageData[s.key] || []).length);
+
+          btn.append(label, badge);
+          btn.addEventListener('click', () => {
+            activeSection = s.key;
+            renderTabs();
+            renderItems();
+          });
+          sectionTabsEl.appendChild(btn);
+        });
+      }
+
+      function renderItems() {
+        itemsWrapEl.replaceChildren();
+        const sec = SECTIONS.find((s) => s.key === activeSection);
+        const list = state[activeSlug][activeSection];
+        addItemBtn.textContent = '+ Add ' + sec.singular;
+
+        if (!list.length) {
+          const empty = document.createElement('div');
+          empty.className = 'empty';
+          empty.textContent = 'No ' + sec.label.toLowerCase() + ' configured for this page yet. Click "+ Add ' + sec.singular + '" below to add one.';
+          itemsWrapEl.appendChild(empty);
+          return;
+        }
+
+        list.forEach((item, idx) => {
+          const card = document.createElement('div');
+          card.className = 'item-card';
+          card.style.setProperty('--tc', sec.color);
+
+          const head = document.createElement('div');
+          head.className = 'item-head';
+          const lbl = document.createElement('span');
+          lbl.className = 'item-title-label';
+          lbl.textContent = sec.singular + ' ' + String(idx + 1).padStart(2, '0');
+
+          const ctrls = document.createElement('div');
+          ctrls.className = 'item-controls';
+
+          const upBtn = document.createElement('button');
+          upBtn.type = 'button';
+          upBtn.className = 'icon-btn';
+          upBtn.textContent = '↑';
+          upBtn.disabled = idx === 0;
+          upBtn.title = 'Move up';
+          upBtn.addEventListener('click', () => {
+            const tmp = list[idx - 1];
+            list[idx - 1] = list[idx];
+            list[idx] = tmp;
+            markDirty();
+            renderItems();
+          });
+
+          const downBtn = document.createElement('button');
+          downBtn.type = 'button';
+          downBtn.className = 'icon-btn';
+          downBtn.textContent = '↓';
+          downBtn.disabled = idx === list.length - 1;
+          downBtn.title = 'Move down';
+          downBtn.addEventListener('click', () => {
+            const tmp = list[idx + 1];
+            list[idx + 1] = list[idx];
+            list[idx] = tmp;
+            markDirty();
+            renderItems();
+          });
+
+          const delBtn = document.createElement('button');
+          delBtn.type = 'button';
+          delBtn.className = 'icon-btn del';
+          delBtn.textContent = 'Delete';
+          delBtn.addEventListener('click', () => {
+            list.splice(idx, 1);
+            markDirty();
+            renderSidebar();
+            renderTabs();
+            renderItems();
+          });
+
+          ctrls.append(upBtn, downBtn, delBtn);
+          head.append(lbl, ctrls);
+
+          const body = document.createElement('div');
+          body.className = sec.hasThumb ? 'item-body' : 'item-body no-thumb';
+
+          if (sec.hasThumb) {
+            const thumbBox = document.createElement('div');
+            thumbBox.className = 'thumb-box';
+            const preview = document.createElement('div');
+            preview.className = 'thumb-preview';
+
+            function paintPreview() {
+              preview.replaceChildren();
+              const src = resolvePreviewSrc(item.thumb);
+              if (src) {
+                const img = document.createElement('img');
+                img.src = src;
+                img.alt = item.title || 'Thumbnail preview';
+                img.onerror = () => {
+                  preview.replaceChildren();
+                  preview.textContent = 'Image not found';
+                };
+                preview.appendChild(img);
+              } else {
+                preview.textContent = 'No thumbnail';
+              }
+            }
+            paintPreview();
+
+            const fileLabel = document.createElement('label');
+            fileLabel.className = 'file-label';
+            fileLabel.textContent = 'Choose Image';
+            const fileInput = document.createElement('input');
+            fileInput.type = 'file';
+            fileInput.accept = 'image/*';
+            fileInput.addEventListener('change', (e) => {
+              const file = e.target.files && e.target.files[0];
+              if (!file) return;
+              const reader = new FileReader();
+              reader.onload = () => {
+                item.thumb = String(reader.result || '');
+                thumbInput.value = item.thumb;
+                paintPreview();
+                markDirty();
+                showToast('Thumbnail loaded for preview');
+              };
+              reader.readAsDataURL(file);
+            });
+            fileLabel.appendChild(fileInput);
+            thumbBox.append(preview, fileLabel);
+            body.appendChild(thumbBox);
+            var updateThumbPreview = paintPreview;
+          }
+
+          const fields = document.createElement('div');
+          fields.className = 'fields';
+
+          // Title
+          const titleField = document.createElement('div');
+          titleField.className = 'field';
+          const titleLbl = document.createElement('label');
+          titleLbl.textContent = 'Title';
+          const titleInput = document.createElement('input');
+          titleInput.type = 'text';
+          titleInput.placeholder = 'Enter title';
+          titleInput.value = item.title || '';
+          titleInput.addEventListener('input', () => {
+            item.title = titleInput.value;
+            markDirty();
+          });
+          titleField.append(titleLbl, titleInput);
+
+          // Link URL
+          const urlField = document.createElement('div');
+          urlField.className = 'field';
+          const urlLbl = document.createElement('label');
+          urlLbl.textContent = sec.urlLabel;
+          const urlInput = document.createElement('input');
+          urlInput.type = 'text';
+          urlInput.placeholder = 'https://... or ../assets/...';
+          urlInput.value = item.url || '';
+          urlInput.addEventListener('input', () => {
+            item.url = urlInput.value;
+            markDirty();
+          });
+          urlField.append(urlLbl, urlInput);
+
+          // Description
+          const descField = document.createElement('div');
+          descField.className = 'field full';
+          const descLbl = document.createElement('label');
+          descLbl.textContent = 'Description';
+          const descInput = document.createElement('textarea');
+          descInput.placeholder = 'Short, clear description shown in the slide-up drawer';
+          descInput.value = item.desc || '';
+          descInput.addEventListener('input', () => {
+            item.desc = descInput.value;
+            markDirty();
+          });
+          descField.append(descLbl, descInput);
+
+          fields.append(titleField, urlField, descField);
+
+          if (sec.hasThumb) {
+            var thumbField = document.createElement('div');
+            thumbField.className = 'field full';
+            const thumbLbl = document.createElement('label');
+            thumbLbl.textContent = 'Thumbnail Image Path or URL (e.g. ../assets/whitepapers/cover.png)';
+            var thumbInput = document.createElement('input');
+            thumbInput.type = 'text';
+            thumbInput.placeholder = '../assets/whitepapers/example.png or https://...';
+            thumbInput.value = item.thumb || '';
+            thumbInput.addEventListener('input', () => {
+              item.thumb = thumbInput.value;
+              if (updateThumbPreview) updateThumbPreview();
+              markDirty();
+            });
+            thumbField.append(thumbLbl, thumbInput);
+            fields.appendChild(thumbField);
+          }
+
+          body.appendChild(fields);
+          card.append(head, body);
+          itemsWrapEl.appendChild(card);
+        });
+      }
+
+      function renderAll() {
+        const page = PAGES.find((p) => p.slug === activeSlug) || PAGES[0];
+        activePageTitleEl.textContent = page.name;
+        activePageTitleEl.style.color = '#ffffff';
+        activePageSlugEl.textContent = 'planets/' + page.slug + '.html';
+        openPreviewLinkEl.href = 'planets/' + page.slug + '.html';
+        renderSidebar();
+        renderTabs();
+        renderItems();
+      }
+
+      function buildJsOutput() {
+        return '/*\n'
+          + ' * Central configuration for Whitepapers, Important Links, Assets & Templates,\n'
+          + ' * and Media Library across all 10 planet pages.\n'
+          + ' *\n'
+          + ' * Generated from /resources-config.html\n'
+          + ' */\n'
+          + 'window.MOINI_RESOURCES = ' + JSON.stringify(state, null, 2) + ';\n';
+      }
+
+      addItemBtn.addEventListener('click', () => {
+        const sec = SECTIONS.find((s) => s.key === activeSection);
+        const list = state[activeSlug][activeSection];
+        const nextNum = String(list.length + 1).padStart(2, '0');
+        const entry = {
+          title: sec.singular + ' ' + nextNum,
+          desc: '',
+          url: ''
+        };
+        if (sec.hasThumb) entry.thumb = '';
+        list.push(entry);
+        markDirty();
+        renderSidebar();
+        renderTabs();
+        renderItems();
+      });
+
+      document.getElementById('save-local-btn').addEventListener('click', () => {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+          dirty = false;
+          saveStatusEl.textContent = 'Saved locally at ' + new Date().toLocaleTimeString() + ' — refresh any planet page to view.';
+          showToast('Saved locally! Refresh any planet page to preview.');
+        } catch (e) {
+          showToast('Could not save locally (storage limit reached — use smaller images or file paths).');
+        }
+      });
+
+      document.getElementById('download-js-btn').addEventListener('click', () => {
+        const blob = new Blob([buildJsOutput()], { type: 'application/javascript;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'resources-data.js';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast('Downloaded resources-data.js — replace assets/resources-data.js to publish.');
+      });
+
+      document.getElementById('copy-js-btn').addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(buildJsOutput());
+          showToast('Copied resources-data.js code to clipboard.');
+        } catch (e) {
+          showToast('Copy failed — use Download resources-data.js instead.');
+        }
+      });
+
+      document.getElementById('reset-all-btn').addEventListener('click', () => {
+        if (!confirm('Clear local preview overrides and reload defaults from assets/resources-data.js?')) return;
+        localStorage.removeItem(STORAGE_KEY);
+        state = loadState();
+        dirty = false;
+        saveStatusEl.textContent = 'Reset to assets/resources-data.js defaults.';
+        renderAll();
+        showToast('Reset to file defaults.');
+      });
+
+      renderAll();
+    })();
+  </script>
+</body>
+</html>
