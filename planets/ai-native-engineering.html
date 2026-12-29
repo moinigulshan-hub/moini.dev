@@ -4,141 +4,501 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>AI Native Engineering · Moini</title>
-  <link rel="stylesheet" href="../assets/planet-page.css?v=20261229w">
+  <link rel="stylesheet" href="../assets/planet-page.css?v=20261229ay">
 </head>
 <body data-slug="ai-native-engineering" data-topic="AI Native Engineering">
-  <section class="vr-world vr-world-eng" id="vr-world" data-open="true" data-detail="false" style="--vr-accent:#63dcc1" aria-label="AI-Native Engineering framework">
+  <section class="vr-world vr-world-eng" id="vr-world" data-open="true" data-detail="false" style="--vr-accent:#63dcc1" aria-label="AI-Native Engineering digital twin">
     <div class="vr-floor" aria-hidden="true"></div>
     <div class="vr-screen" id="vr-screen">
       <header class="vr-toolbar">
-        <a class="vr-back" id="vr-back" href="../index.html?return=ai-native-engineering">&larr; Return to planets</a>
+        <a class="vr-back" id="vr-back" href="../index.html?return=ai-native-engineering">&larr; Return to Launch Page</a>
         <div class="vr-heading-group">
           <h1 class="vr-heading" id="vr-heading">AI-Native Engineering</h1>
-          <p class="vr-subtitle">Transforming what we engineer, how we engineer and how we create intelligence.</p>
         </div>
-        <span class="vr-topic-index" id="vr-topic-index">Topic 4 / 10</span>
+        <span class="vr-toolbar-spacer" aria-hidden="true"></span>
       </header>
-      <div class="vr-divider" aria-hidden="true"></div>
 
-      <div class="vr-panels vr-eng-stage" id="vr-panels" aria-label="AI-Native Engineering pillars and shared foundations">
-        <!-- 3 Executive Pillars -->
-        <div class="vr-eng-pillars">
-          <!-- Pillar 1: Teal -->
-          <div class="vr-eng-col">
-            <button type="button" class="vr-eng-pillar" data-eng="biz" style="--p-accent:#34b8a1;--p-top:#19635b;--p-bot:#0b2829">
-              <span class="vr-eng-pillar-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="3" y="10" width="5.5" height="5.5" rx="1"/>
-                  <rect x="10" y="10" width="5.5" height="5.5" rx="1"/>
-                  <rect x="10" y="16.5" width="5.5" height="5" rx="1"/>
-                  <rect x="13" y="3" width="7.5" height="5.5" rx="1"/>
-                </svg>
-              </span>
-              <span class="vr-eng-pillar-title">AI-Native Business<br>Engineering</span>
-              <span class="vr-eng-pillar-sub">Engineering AI INTO Solutions</span>
-              <span class="vr-eng-rule" aria-hidden="true"></span>
-              <span class="vr-eng-pillar-desc">Reimagining business solutions through intelligent products, agentic applications, business process reengineering, intelligent decision systems, adaptive experiences, human&ndash;AI collaboration and autonomous workflows.</span>
-            </button>
-            <div class="vr-eng-caption" style="--p-accent:#34b8a1">AI as a business capability</div>
-          </div>
+      <div class="vr-body-frame" id="vr-body-frame">
+        <div class="vr-panels vr-dt-stage" id="vr-panels" aria-label="AI-Native Engineering interactive digital twin">
+          <!-- Crisp Isometric 3D Holographic Digital Twin SVG -->
+          <svg class="dt-svg" id="dt-svg" viewBox="-16 -18 1232 572" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Interactive isometric digital twin of the three AI-Native Engineering pillars connected to seven Shared Foundational Capabilities">
+            <defs>
+              <!-- Atmospheric radial glows behind each tower -->
+              <radialGradient id="dt-glow-biz" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#2ee6b8" stop-opacity=".42"/>
+                <stop offset="100%" stop-color="#2ee6b8" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="dt-glow-sol" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#38a5ff" stop-opacity=".46"/>
+                <stop offset="100%" stop-color="#38a5ff" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="dt-glow-sys" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#a86bff" stop-opacity=".44"/>
+                <stop offset="100%" stop-color="#a86bff" stop-opacity="0"/>
+              </radialGradient>
 
-          <!-- Pillar 2: Royal Blue -->
-          <div class="vr-eng-col">
-            <button type="button" class="vr-eng-pillar" data-eng="sol" style="--p-accent:#4b89ff;--p-top:#1b4596;--p-bot:#0d2049">
-              <span class="vr-eng-pillar-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M8.5 8l-4 4 4 4"/>
-                  <path d="M15.5 8l4 4-4 4"/>
-                  <path d="M13.5 5.5l-3 13"/>
-                </svg>
-              </span>
-              <span class="vr-eng-pillar-title">AI-Native Solution<br>Engineering</span>
-              <span class="vr-eng-pillar-sub">Engineering WITH AI</span>
-              <span class="vr-eng-rule" aria-hidden="true"></span>
-              <span class="vr-eng-pillar-desc">Leveraging AI across the engineering lifecycle, encompassing requirements, architecture, design, software development, application modernization, intelligent testing, engineering automation and application operations.</span>
-            </button>
-            <div class="vr-eng-caption" style="--p-accent:#4b89ff">AI as an engineering mechanism</div>
-          </div>
+              <!-- Pillar 1 (Teal) isometric faces -->
+              <linearGradient id="dt-biz-top" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#cafff2"/>
+                <stop offset="45%" stop-color="#4ef5c9"/>
+                <stop offset="100%" stop-color="#19b892"/>
+              </linearGradient>
+              <linearGradient id="dt-biz-left" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#29d6aa" stop-opacity=".86"/>
+                <stop offset="55%" stop-color="#0e5b52" stop-opacity=".92"/>
+                <stop offset="100%" stop-color="#08282c" stop-opacity=".98"/>
+              </linearGradient>
+              <linearGradient id="dt-biz-right" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#149678" stop-opacity=".82"/>
+                <stop offset="60%" stop-color="#0a393a" stop-opacity=".94"/>
+                <stop offset="100%" stop-color="#051c20" stop-opacity=".98"/>
+              </linearGradient>
+              <linearGradient id="dt-biz-beam" x1="0%" y1="100%" x2="0%" y2="0%">
+                <stop offset="0%" stop-color="#3ef7c9" stop-opacity=".45"/>
+                <stop offset="70%" stop-color="#3ef7c9" stop-opacity=".10"/>
+                <stop offset="100%" stop-color="#3ef7c9" stop-opacity="0"/>
+              </linearGradient>
 
-          <!-- Pillar 3: Electric Violet -->
-          <div class="vr-eng-col">
-            <button type="button" class="vr-eng-pillar" data-eng="sys" style="--p-accent:#9a6bff;--p-top:#4c2696;--p-bot:#211143">
-              <span class="vr-eng-pillar-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 4.5a3 3 0 0 0-5.4 1.6 2.8 2.8 0 0 0-1.9 4.5 3 3 0 0 0 1 5.1 2.8 2.8 0 0 0 4.3 3.4c.7.4 1.5.4 2 0V4.5Z"/>
-                  <path d="M12 8h5M12 12h7M12 16h5"/>
-                  <circle cx="17.8" cy="8" r="1" fill="currentColor" stroke="none"/>
-                  <circle cx="19.8" cy="12" r="1" fill="currentColor" stroke="none"/>
-                  <circle cx="17.8" cy="16" r="1" fill="currentColor" stroke="none"/>
-                </svg>
-              </span>
-              <span class="vr-eng-pillar-title">AI-Native AI Systems<br>Engineering</span>
-              <span class="vr-eng-pillar-sub">Engineering AI WITH AI</span>
-              <span class="vr-eng-rule" aria-hidden="true"></span>
-              <span class="vr-eng-pillar-desc">Leveraging AI to engineer AI models, intelligent agents, multi-agent systems, AI platforms and infrastructure, including model evaluation, continuous optimization, LLMOps and AgentOps.</span>
-            </button>
-            <div class="vr-eng-caption" style="--p-accent:#9a6bff">AI as the subject of engineering</div>
-          </div>
+              <!-- Pillar 2 (Electric Blue) isometric faces -->
+              <linearGradient id="dt-sol-top" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#d8f2ff"/>
+                <stop offset="45%" stop-color="#5ec2ff"/>
+                <stop offset="100%" stop-color="#1f86e8"/>
+              </linearGradient>
+              <linearGradient id="dt-sol-left" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#38a5ff" stop-opacity=".88"/>
+                <stop offset="55%" stop-color="#114685" stop-opacity=".93"/>
+                <stop offset="100%" stop-color="#081e3f" stop-opacity=".98"/>
+              </linearGradient>
+              <linearGradient id="dt-sol-right" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#1c72c9" stop-opacity=".84"/>
+                <stop offset="60%" stop-color="#0c2e5c" stop-opacity=".94"/>
+                <stop offset="100%" stop-color="#061630" stop-opacity=".98"/>
+              </linearGradient>
+              <linearGradient id="dt-sol-beam" x1="0%" y1="100%" x2="0%" y2="0%">
+                <stop offset="0%" stop-color="#4fb8ff" stop-opacity=".48"/>
+                <stop offset="70%" stop-color="#4fb8ff" stop-opacity=".11"/>
+                <stop offset="100%" stop-color="#4fb8ff" stop-opacity="0"/>
+              </linearGradient>
+
+              <!-- Pillar 3 (Purple) isometric faces -->
+              <linearGradient id="dt-sys-top" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f2dcff"/>
+                <stop offset="45%" stop-color="#c38dff"/>
+                <stop offset="100%" stop-color="#8748f0"/>
+              </linearGradient>
+              <linearGradient id="dt-sys-left" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#a86bff" stop-opacity=".86"/>
+                <stop offset="55%" stop-color="#452082" stop-opacity=".93"/>
+                <stop offset="100%" stop-color="#1d0d3d" stop-opacity=".98"/>
+              </linearGradient>
+              <linearGradient id="dt-sys-right" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#7c42d9" stop-opacity=".82"/>
+                <stop offset="60%" stop-color="#2e175c" stop-opacity=".94"/>
+                <stop offset="100%" stop-color="#130a29" stop-opacity=".98"/>
+              </linearGradient>
+              <linearGradient id="dt-sys-beam" x1="0%" y1="100%" x2="0%" y2="0%">
+                <stop offset="0%" stop-color="#b578ff" stop-opacity=".46"/>
+                <stop offset="70%" stop-color="#b578ff" stop-opacity=".10"/>
+                <stop offset="100%" stop-color="#b578ff" stop-opacity="0"/>
+              </linearGradient>
+
+              <!-- Multi-color flowing pulse gradients for the 21 optical-fiber bus lines -->
+              <linearGradient id="dt-mc-a" gradientUnits="userSpaceOnUse" x1="20" y1="240" x2="1180" y2="430">
+                <stop offset="0%" stop-color="#2ee6b8"/>
+                <stop offset="22%" stop-color="#38d9ff"/>
+                <stop offset="44%" stop-color="#4c8dff"/>
+                <stop offset="66%" stop-color="#a86bff"/>
+                <stop offset="84%" stop-color="#ff5ec4"/>
+                <stop offset="100%" stop-color="#ffd166"/>
+              </linearGradient>
+              <linearGradient id="dt-mc-b" gradientUnits="userSpaceOnUse" x1="20" y1="430" x2="1180" y2="240">
+                <stop offset="0%" stop-color="#ffd166"/>
+                <stop offset="20%" stop-color="#ff7a59"/>
+                <stop offset="40%" stop-color="#ff5ec4"/>
+                <stop offset="62%" stop-color="#9b6bff"/>
+                <stop offset="82%" stop-color="#38a5ff"/>
+                <stop offset="100%" stop-color="#2ee6b8"/>
+              </linearGradient>
+              <linearGradient id="dt-mc-c" gradientUnits="userSpaceOnUse" x1="1180" y1="300" x2="20" y2="420">
+                <stop offset="0%" stop-color="#4cc9f0"/>
+                <stop offset="24%" stop-color="#2ee6b8"/>
+                <stop offset="48%" stop-color="#ffe066"/>
+                <stop offset="70%" stop-color="#ff6b9d"/>
+                <stop offset="88%" stop-color="#b06bff"/>
+                <stop offset="100%" stop-color="#4c8dff"/>
+              </linearGradient>
+
+              <!-- Dark golden 3D sphere for numbered badges 1, 2, 3, 4 -->
+              <radialGradient id="dt-gold-sphere" cx="36%" cy="30%" r="68%" fx="32%" fy="26%">
+                <stop offset="0%" stop-color="#ffe79a"/>
+                <stop offset="22%" stop-color="#c48e22"/>
+                <stop offset="56%" stop-color="#764d0a"/>
+                <stop offset="86%" stop-color="#3a2304"/>
+                <stop offset="100%" stop-color="#1e1102"/>
+              </radialGradient>
+
+              <filter id="dt-soft-glow" x="-30%" y="-30%" width="160%" height="160%">
+                <feGaussianBlur stdDeviation="4" result="b"/>
+                <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+
+              <filter id="dt-line-glow" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="2" result="b"/>
+                <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+
+            <!-- Isometric circuit board floor grid (shifted up with towers) -->
+            <g class="dt-floor-grid" transform="translate(0, -14)" stroke="rgba(96, 178, 224, 0.14)" stroke-width="1" fill="none" aria-hidden="true">
+              <path d="M 48 336 L 600 108 L 1152 336 L 600 490 Z" fill="rgba(10, 26, 46, 0.42)" stroke="rgba(96, 188, 232, 0.24)"/>
+              <path d="M 185 394 L 735 164M 325 436 L 875 218M 465 466 L 1015 276"/>
+              <path d="M 1015 394 L 465 164M 875 436 L 325 218M 735 466 L 185 276"/>
+              <!-- Peripheral circuit spurs -->
+              <path d="M 86 350 L 52 372 L 18 372M 122 364 L 84 390 L 38 390M 1114 350 L 1148 372 L 1182 372M 1078 364 L 1116 390 L 1162 390" stroke="rgba(92, 210, 238, 0.28)"/>
+              <circle cx="18" cy="372" r="2.6" fill="#2ee6b8"/>
+              <circle cx="38" cy="390" r="2.6" fill="#38a5ff"/>
+              <circle cx="1182" cy="372" r="2.6" fill="#a86bff"/>
+              <circle cx="1162" cy="390" r="2.6" fill="#38a5ff"/>
+            </g>
+
+            <!-- Soft atmospheric halos behind each tower (aligned at exact same height) -->
+            <ellipse cx="232" cy="181" rx="155" ry="165" fill="url(#dt-glow-biz)" pointer-events="none"/>
+            <ellipse cx="600" cy="181" rx="165" ry="165" fill="url(#dt-glow-sol)" pointer-events="none"/>
+            <ellipse cx="968" cy="181" rx="155" ry="165" fill="url(#dt-glow-sys)" pointer-events="none"/>
+
+            <!-- 21 Individual Flowing Optical-Fiber Lines (7 foundations x 3 towers) are injected below towers so every edge junction stays crisp -->
+
+            <!-- ================== PILLAR 1: AI-NATIVE BUSINESS ENGINEERING (TEAL, aligned to Tower 2) ================== -->
+            <g class="dt-tower" transform="translate(0, -14)" data-eng="biz" role="button" tabindex="0" aria-label="AI-Native Business Engineering: Engineering AI Into Solutions" style="--tc:#2ee6b8">
+              <!-- Stepped isometric base pedestal -->
+              <polygon points="232,282 340,326 232,370 124,326" fill="#0b3638" stroke="#2ee6b8" stroke-width="1.4" opacity=".92"/>
+              <polygon points="124,326 232,370 232,384 124,340" fill="#062226" stroke="#2ee6b8" stroke-width=".9" opacity=".92"/>
+              <polygon points="232,370 340,326 340,340 232,384" fill="#04181c" stroke="#2ee6b8" stroke-width=".9" opacity=".92"/>
+
+              <!-- Tower left & right glass faces (exact Tower 2 height: 116..334) -->
+              <polygon points="172,116 232,144 232,334 172,306" fill="url(#dt-biz-left)" stroke="#63ffd8" stroke-width="1.3"/>
+              <polygon points="232,144 292,116 292,306 232,334" fill="url(#dt-biz-right)" stroke="#2ee6b8" stroke-width="1.2"/>
+              <!-- Subtle internal digital rack lines -->
+              <g stroke="rgba(182, 255, 236, 0.24)" stroke-width=".9" pointer-events="none">
+                <path d="M 180 158 L 224 178M 180 186 L 224 206M 180 214 L 224 234M 180 242 L 224 262M 180 270 L 224 290M 180 296 L 224 316"/>
+                <path d="M 240 178 L 284 158M 240 206 L 284 186M 240 234 L 284 214M 240 262 L 284 242M 240 290 L 284 270M 240 316 L 284 296"/>
+              </g>
+              <!-- Glowing isometric top cap -->
+              <polygon class="dt-cap" points="232,88 292,116 232,144 172,116" fill="url(#dt-biz-top)" stroke="#eafffa" stroke-width="1.5" filter="url(#dt-soft-glow)"/>
+              <polygon points="232,98 274,116 232,134 190,116" fill="#ffffff" opacity=".48"/>
+
+              <!-- Rising holographic light cone + floating icons -->
+              <polygon points="182,112 282,112 302,8 162,8" fill="url(#dt-biz-beam)" pointer-events="none"/>
+              <g class="dt-holo-float" stroke="#9dffe6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#dt-line-glow)">
+                <!-- Handshake -->
+                <g transform="translate(188, 22)">
+                  <path d="M 2 16 L 10 8 L 18 16 L 26 8 L 36 18 L 28 26 L 18 22 L 10 26 Z" fill="#2ee6b8" fill-opacity=".22"/>
+                  <path d="M 10 16 L 16 22 M 18 14 L 24 20 M 25 12 L 30 17"/>
+                </g>
+                <!-- Network ring -->
+                <g transform="translate(238, 16)">
+                  <circle cx="18" cy="18" r="14" stroke-dasharray="3 3" opacity=".8"/>
+                  <circle cx="18" cy="18" r="6" fill="#2ee6b8" fill-opacity=".28"/>
+                  <circle cx="18" cy="4" r="2.6" fill="#cafff2"/>
+                  <circle cx="31" cy="12" r="2.6" fill="#cafff2"/>
+                  <circle cx="31" cy="24" r="2.6" fill="#cafff2"/>
+                  <circle cx="18" cy="32" r="2.6" fill="#cafff2"/>
+                  <circle cx="5" cy="24" r="2.6" fill="#cafff2"/>
+                  <circle cx="5" cy="12" r="2.6" fill="#cafff2"/>
+                </g>
+              </g>
+
+              <!-- 5 Callout tags connected with outward flowing leader lines -->
+              <g class="dt-callouts" font-size="11" font-weight="700" fill="#f2fffb">
+                <path class="dt-out-flow" d="M 172 124 L 150 124" stroke="#2ee6b8" stroke-width="1.8"/>
+                <polygon points="150,124 156,120.5 156,127.5" fill="#63ffd8"/>
+                <rect x="-2" y="106" width="152" height="36" rx="7" fill="rgba(7, 30, 35, 0.94)" stroke="#2ee6b8" stroke-width="1.2"/>
+                <text x="9" y="121.5">Intelligent Products</text>
+                <text x="9" y="135">&amp; Agentic Apps</text>
+
+                <path class="dt-out-flow" d="M 172 168 L 150 168" stroke="#2ee6b8" stroke-width="1.8" style="animation-delay:-.2s"/>
+                <polygon points="150,168 156,164.5 156,171.5" fill="#63ffd8"/>
+                <rect x="-2" y="150" width="152" height="36" rx="7" fill="rgba(7, 30, 35, 0.94)" stroke="#2ee6b8" stroke-width="1.2"/>
+                <text x="9" y="165.5">Business Process</text>
+                <text x="9" y="179">Reengineering</text>
+
+                <path class="dt-out-flow" d="M 172 212 L 150 212" stroke="#2ee6b8" stroke-width="1.8" style="animation-delay:-.4s"/>
+                <polygon points="150,212 156,208.5 156,215.5" fill="#63ffd8"/>
+                <rect x="-2" y="194" width="152" height="36" rx="7" fill="rgba(7, 30, 35, 0.94)" stroke="#2ee6b8" stroke-width="1.2"/>
+                <text x="9" y="209.5">Intelligent Decision</text>
+                <text x="9" y="223">Systems</text>
+
+                <path class="dt-out-flow" d="M 172 256 L 150 256" stroke="#2ee6b8" stroke-width="1.8" style="animation-delay:-.6s"/>
+                <polygon points="150,256 156,252.5 156,259.5" fill="#63ffd8"/>
+                <rect x="-2" y="238" width="152" height="36" rx="7" fill="rgba(7, 30, 35, 0.94)" stroke="#2ee6b8" stroke-width="1.2"/>
+                <text x="9" y="253.5">Adaptive User</text>
+                <text x="9" y="267">Experiences</text>
+
+                <path class="dt-out-flow" d="M 172 300 L 150 300" stroke="#2ee6b8" stroke-width="1.8" style="animation-delay:-.8s"/>
+                <polygon points="150,300 156,296.5 156,303.5" fill="#63ffd8"/>
+                <rect x="-2" y="282" width="152" height="36" rx="7" fill="rgba(7, 30, 35, 0.94)" stroke="#2ee6b8" stroke-width="1.2"/>
+                <text x="9" y="297.5">Human-AI Collaboration</text>
+                <text x="9" y="311">&amp; Autonomous Cap.</text>
+              </g>
+
+              <!-- Centered Slim Rounded Title Block (70% width, fits cleanly inside tower) -->
+              <g class="dt-title-card" transform="translate(232, 222)" filter="url(#dt-soft-glow)">
+                <rect x="-56" y="-35" width="112" height="72" rx="10" fill="rgba(5, 22, 26, 0.94)" stroke="#2ee6b8" stroke-width="1.6"/>
+                <circle cx="0" cy="-35" r="13.5" fill="url(#dt-gold-sphere)" stroke="#e8bd54" stroke-width="1.8"/>
+                <text x="0" y="-30.2" text-anchor="middle" fill="#fff8de" font-size="13" font-weight="800">1</text>
+                <text x="0" y="-6" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800" letter-spacing=".2">AI-Native</text>
+                <text x="0" y="10" text-anchor="middle" fill="#7dffdc" font-size="12.4" font-weight="800">Business</text>
+                <text x="0" y="25" text-anchor="middle" fill="#7dffdc" font-size="12.4" font-weight="800">Engineering</text>
+              </g>
+
+              <!-- Tower 1 Pill Badge centered between top holographic icons and tower cap -->
+              <rect x="124" y="58" width="216" height="19" rx="9.5" fill="rgba(7, 34, 38, 0.94)" stroke="#2ee6b8" stroke-width="1.1"/>
+              <text x="232" y="70.5" text-anchor="middle" fill="#e8fff9" font-size="8.2" font-weight="800" letter-spacing=".5">AI AS A BUSINESS CAPABILITY</text>
+            </g>
+
+            <!-- ================== PILLAR 2: AI-NATIVE SOLUTION ENGINEERING (HERO BLUE) ================== -->
+            <g class="dt-tower is-hero" transform="translate(0, -14)" data-eng="sol" role="button" tabindex="0" aria-label="AI-Native Solution Engineering: Engineering With AI" style="--tc:#38a5ff">
+              <!-- Stepped isometric base pedestal -->
+              <polygon points="600,282 708,326 600,370 492,326" fill="#0d2c54" stroke="#38a5ff" stroke-width="1.4" opacity=".92"/>
+              <polygon points="492,326 600,370 600,384 492,340" fill="#071d3a" stroke="#38a5ff" stroke-width=".9" opacity=".92"/>
+              <polygon points="600,370 708,326 708,340 600,384" fill="#05142a" stroke="#38a5ff" stroke-width=".9" opacity=".92"/>
+
+              <!-- Taller Hero Tower left & right glass faces -->
+              <polygon points="540,116 600,144 600,334 540,306" fill="url(#dt-sol-left)" stroke="#86cbff" stroke-width="1.3"/>
+              <polygon points="600,144 660,116 660,306 600,334" fill="url(#dt-sol-right)" stroke="#38a5ff" stroke-width="1.2"/>
+              <g stroke="rgba(182, 226, 255, 0.24)" stroke-width=".9" pointer-events="none">
+                <path d="M 548 158 L 592 178M 548 186 L 592 206M 548 214 L 592 234M 548 242 L 592 262M 548 270 L 592 290M 548 296 L 592 316"/>
+                <path d="M 608 178 L 652 158M 608 206 L 652 186M 608 234 L 652 214M 608 262 L 652 242M 608 290 L 652 270M 608 316 L 652 296"/>
+              </g>
+              <!-- Glowing isometric top cap -->
+              <polygon class="dt-cap" points="600,88 660,116 600,144 540,116" fill="url(#dt-sol-top)" stroke="#eef9ff" stroke-width="1.5" filter="url(#dt-soft-glow)"/>
+              <polygon points="600,98 642,116 600,134 558,116" fill="#ffffff" opacity=".48"/>
+
+              <!-- Rising holographic light cone + floating DevOps/code icons -->
+              <polygon points="550,112 650,112 670,8 530,8" fill="url(#dt-sol-beam)" pointer-events="none"/>
+              <g class="dt-holo-float" style="animation-delay:-1.2s" stroke="#b6e2ff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#dt-line-glow)">
+                <!-- Code window -->
+                <g transform="translate(556, 22)">
+                  <rect x="0" y="0" width="38" height="28" rx="4" fill="#38a5ff" fill-opacity=".22"/>
+                  <path d="M 0 8 H 38M 14 14 L 9 18.5 L 14 23M 24 14 L 29 18.5 L 24 23M 20 13 L 18 24"/>
+                </g>
+                <!-- Sync / DevOps cycle -->
+                <g transform="translate(608, 18)">
+                  <path d="M 6 18 A 14 14 0 0 1 28 8" stroke-width="2.2"/>
+                  <path d="M 24 3 L 29 8 L 22 10" stroke-width="2"/>
+                  <path d="M 32 18 A 14 14 0 0 1 10 28" stroke-width="2.2"/>
+                  <path d="M 14 33 L 9 28 L 16 26" stroke-width="2"/>
+                  <circle cx="19" cy="18" r="3" fill="#d8f2ff"/>
+                </g>
+              </g>
+
+              <!-- 6 Symmetrical Callout tags (3 left, 3 right) with outward flowing lines -->
+              <g class="dt-callouts" font-size="11" font-weight="700" fill="#f2f9ff">
+                <!-- Left 3 -->
+                <path class="dt-out-flow" d="M 540 141 L 518 141" stroke="#38a5ff" stroke-width="1.8"/>
+                <polygon points="518,141 524,137.5 524,144.5" fill="#8ad0ff"/>
+                <rect x="372" y="122" width="146" height="38" rx="7" fill="rgba(8, 28, 56, 0.94)" stroke="#38a5ff" stroke-width="1.2"/>
+                <text x="383" y="138.5">Requirements,</text>
+                <text x="383" y="152">Arch &amp; Design</text>
+
+                <path class="dt-out-flow" d="M 540 197 L 518 197" stroke="#38a5ff" stroke-width="1.8" style="animation-delay:-.35s"/>
+                <polygon points="518,197 524,193.5 524,200.5" fill="#8ad0ff"/>
+                <rect x="372" y="178" width="146" height="38" rx="7" fill="rgba(8, 28, 56, 0.94)" stroke="#38a5ff" stroke-width="1.2"/>
+                <text x="383" y="194.5">AI-Assisted Software</text>
+                <text x="383" y="208">Development</text>
+
+                <path class="dt-out-flow" d="M 540 253 L 518 253" stroke="#38a5ff" stroke-width="1.8" style="animation-delay:-.7s"/>
+                <polygon points="518,253 524,249.5 524,256.5" fill="#8ad0ff"/>
+                <rect x="372" y="234" width="146" height="38" rx="7" fill="rgba(8, 28, 56, 0.94)" stroke="#38a5ff" stroke-width="1.2"/>
+                <text x="383" y="250.5">Application</text>
+                <text x="383" y="264">Modernization</text>
+
+                <!-- Right 3 -->
+                <path class="dt-out-flow" d="M 660 141 L 682 141" stroke="#38a5ff" stroke-width="1.8"/>
+                <polygon points="682,141 676,137.5 676,144.5" fill="#8ad0ff"/>
+                <rect x="682" y="122" width="146" height="38" rx="7" fill="rgba(8, 28, 56, 0.94)" stroke="#38a5ff" stroke-width="1.2"/>
+                <text x="693" y="138.5">Intelligent Testing</text>
+                <text x="693" y="152">&amp; Verification</text>
+
+                <path class="dt-out-flow" d="M 660 197 L 682 197" stroke="#38a5ff" stroke-width="1.8" style="animation-delay:-.35s"/>
+                <polygon points="682,197 676,193.5 676,200.5" fill="#8ad0ff"/>
+                <rect x="682" y="178" width="146" height="38" rx="7" fill="rgba(8, 28, 56, 0.94)" stroke="#38a5ff" stroke-width="1.2"/>
+                <text x="693" y="194.5">Lifecycle Engineering</text>
+                <text x="693" y="208">Automation</text>
+
+                <path class="dt-out-flow" d="M 660 253 L 682 253" stroke="#38a5ff" stroke-width="1.8" style="animation-delay:-.7s"/>
+                <polygon points="682,253 676,249.5 676,256.5" fill="#8ad0ff"/>
+                <rect x="682" y="234" width="146" height="38" rx="7" fill="rgba(8, 28, 56, 0.94)" stroke="#38a5ff" stroke-width="1.2"/>
+                <text x="693" y="250.5">Intelligent</text>
+                <text x="693" y="264">Operations</text>
+              </g>
+
+              <!-- Centered Slim Rounded Title Block (70% width, fits cleanly inside tower) -->
+              <g class="dt-title-card" transform="translate(600, 222)" filter="url(#dt-soft-glow)">
+                <rect x="-56" y="-35" width="112" height="72" rx="10" fill="rgba(6, 20, 42, 0.94)" stroke="#38a5ff" stroke-width="1.6"/>
+                <circle cx="0" cy="-35" r="13.5" fill="url(#dt-gold-sphere)" stroke="#e8bd54" stroke-width="1.8"/>
+                <text x="0" y="-30.2" text-anchor="middle" fill="#fff8de" font-size="13" font-weight="800">2</text>
+                <text x="0" y="-6" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800" letter-spacing=".2">AI-Native</text>
+                <text x="0" y="10" text-anchor="middle" fill="#8ad0ff" font-size="12.4" font-weight="800">Solution</text>
+                <text x="0" y="25" text-anchor="middle" fill="#8ad0ff" font-size="12.4" font-weight="800">Engineering</text>
+              </g>
+
+              <!-- Tower 2 Pill Badge centered between top holographic icons and tower cap -->
+              <rect x="483" y="58" width="234" height="19" rx="9.5" fill="rgba(7, 29, 58, 0.94)" stroke="#38a5ff" stroke-width="1.1"/>
+              <text x="600" y="70.5" text-anchor="middle" fill="#ecf7ff" font-size="8.2" font-weight="800" letter-spacing=".5">AI AS AN ENGINEERING MECHANISM</text>
+            </g>
+
+            <!-- ================== PILLAR 3: AI-NATIVE AI SYSTEMS ENGINEERING (PURPLE, aligned to Tower 2) ================== -->
+            <g class="dt-tower" transform="translate(0, -14)" data-eng="sys" role="button" tabindex="0" aria-label="AI-Native AI Systems Engineering: Engineering AI With AI" style="--tc:#a86bff">
+              <!-- Stepped isometric base pedestal -->
+              <polygon points="968,282 1076,326 968,370 860,326" fill="#281652" stroke="#a86bff" stroke-width="1.4" opacity=".92"/>
+              <polygon points="860,326 968,370 968,384 860,340" fill="#180d36" stroke="#a86bff" stroke-width=".9" opacity=".92"/>
+              <polygon points="968,370 1076,326 1076,340 968,384" fill="#110926" stroke="#a86bff" stroke-width=".9" opacity=".92"/>
+
+              <!-- Tower left & right glass faces (exact Tower 2 height: 116..334) -->
+              <polygon points="908,116 968,144 968,334 908,306" fill="url(#dt-sys-left)" stroke="#cc9eff" stroke-width="1.3"/>
+              <polygon points="968,144 1028,116 1028,306 968,334" fill="url(#dt-sys-right)" stroke="#a86bff" stroke-width="1.2"/>
+              <g stroke="rgba(226, 198, 255, 0.24)" stroke-width=".9" pointer-events="none">
+                <path d="M 916 158 L 960 178M 916 186 L 960 206M 916 214 L 960 234M 916 242 L 960 262M 916 270 L 960 290M 916 296 L 960 316"/>
+                <path d="M 976 178 L 1020 158M 976 206 L 1020 186M 976 234 L 1020 214M 976 262 L 1020 242M 976 290 L 1020 270M 976 316 L 1020 296"/>
+              </g>
+              <!-- Glowing isometric top cap -->
+              <polygon class="dt-cap" points="968,88 1028,116 968,144 908,116" fill="url(#dt-sys-top)" stroke="#f8eeff" stroke-width="1.5" filter="url(#dt-soft-glow)"/>
+              <polygon points="968,98 1010,116 968,134 926,116" fill="#ffffff" opacity=".48"/>
+
+              <!-- Rising holographic light cone + floating neural & swarm icons -->
+              <polygon points="918,112 1018,112 1038,8 898,8" fill="url(#dt-sys-beam)" pointer-events="none"/>
+              <g class="dt-holo-float" style="animation-delay:-2.1s" stroke="#dec0ff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#dt-line-glow)">
+                <!-- Neural sphere -->
+                <g transform="translate(924, 18)">
+                  <circle cx="18" cy="18" r="14" fill="#a86bff" fill-opacity=".18"/>
+                  <ellipse cx="18" cy="18" rx="14" ry="6"/>
+                  <ellipse cx="18" cy="18" rx="6" ry="14"/>
+                  <circle cx="18" cy="18" r="2.2" fill="#f6eaff"/>
+                </g>
+                <!-- Agent swarm nodes -->
+                <g transform="translate(974, 18)">
+                  <circle cx="18" cy="16" r="5" fill="#a86bff" fill-opacity=".35"/>
+                  <circle cx="6" cy="8" r="2.6" fill="#f6eaff"/>
+                  <circle cx="30" cy="8" r="2.6" fill="#f6eaff"/>
+                  <circle cx="6" cy="26" r="2.6" fill="#f6eaff"/>
+                  <circle cx="30" cy="26" r="2.6" fill="#f6eaff"/>
+                  <path d="M 9 10 L 14 13M 27 10 L 22 13M 9 24 L 14 20M 27 24 L 22 20"/>
+                </g>
+              </g>
+
+              <!-- 5 Callout tags on the right side of Purple Tower with outward flowing lines -->
+              <g class="dt-callouts" font-size="11" font-weight="700" fill="#f9f4ff">
+                <path class="dt-out-flow" d="M 1028 124 L 1050 124" stroke="#a86bff" stroke-width="1.8"/>
+                <polygon points="1050,124 1044,120.5 1044,127.5" fill="#d5a8ff"/>
+                <rect x="1050" y="106" width="152" height="36" rx="7" fill="rgba(26, 15, 52, 0.94)" stroke="#a86bff" stroke-width="1.2"/>
+                <text x="1061" y="121.5">AI Models &amp;</text>
+                <text x="1061" y="135">Multi-Agent Systems</text>
+
+                <path class="dt-out-flow" d="M 1028 168 L 1050 168" stroke="#a86bff" stroke-width="1.8" style="animation-delay:-.2s"/>
+                <polygon points="1050,168 1044,164.5 1044,171.5" fill="#d5a8ff"/>
+                <rect x="1050" y="150" width="152" height="36" rx="7" fill="rgba(26, 15, 52, 0.94)" stroke="#a86bff" stroke-width="1.2"/>
+                <text x="1061" y="165.5">Intelligent Agents</text>
+                <text x="1061" y="179">&amp; Swarms</text>
+
+                <path class="dt-out-flow" d="M 1028 212 L 1050 212" stroke="#a86bff" stroke-width="1.8" style="animation-delay:-.4s"/>
+                <polygon points="1050,212 1044,208.5 1044,215.5" fill="#d5a8ff"/>
+                <rect x="1050" y="194" width="152" height="36" rx="7" fill="rgba(26, 15, 52, 0.94)" stroke="#a86bff" stroke-width="1.2"/>
+                <text x="1061" y="209.5">AI Platforms &amp;</text>
+                <text x="1061" y="223">Infrastructure</text>
+
+                <path class="dt-out-flow" d="M 1028 256 L 1050 256" stroke="#a86bff" stroke-width="1.8" style="animation-delay:-.6s"/>
+                <polygon points="1050,256 1044,252.5 1044,259.5" fill="#d5a8ff"/>
+                <rect x="1050" y="238" width="152" height="36" rx="7" fill="rgba(26, 15, 52, 0.94)" stroke="#a86bff" stroke-width="1.2"/>
+                <text x="1061" y="253.5">Model Evaluation</text>
+                <text x="1061" y="267">&amp; Optimization</text>
+
+                <path class="dt-out-flow" d="M 1028 300 L 1050 300" stroke="#a86bff" stroke-width="1.8" style="animation-delay:-.8s"/>
+                <polygon points="1050,300 1044,296.5 1044,303.5" fill="#d5a8ff"/>
+                <rect x="1050" y="282" width="152" height="36" rx="7" fill="rgba(26, 15, 52, 0.94)" stroke="#a86bff" stroke-width="1.2"/>
+                <text x="1061" y="297.5">LLMOps &amp; AgentOps</text>
+                <text x="1061" y="311">Lifecycle</text>
+              </g>
+
+              <!-- Centered Slim Rounded Title Block (70% width, fits cleanly inside tower) -->
+              <g class="dt-title-card" transform="translate(968, 222)" filter="url(#dt-soft-glow)">
+                <rect x="-56" y="-35" width="112" height="72" rx="10" fill="rgba(20, 11, 44, 0.94)" stroke="#a86bff" stroke-width="1.6"/>
+                <circle cx="0" cy="-35" r="13.5" fill="url(#dt-gold-sphere)" stroke="#e8bd54" stroke-width="1.8"/>
+                <text x="0" y="-30.2" text-anchor="middle" fill="#fff8de" font-size="13" font-weight="800">3</text>
+                <text x="0" y="-6" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800" letter-spacing=".2">AI-Native</text>
+                <text x="0" y="10" text-anchor="middle" fill="#d5a8ff" font-size="12.4" font-weight="800">AI Systems</text>
+                <text x="0" y="25" text-anchor="middle" fill="#d5a8ff" font-size="12.4" font-weight="800">Engineering</text>
+              </g>
+
+              <!-- Tower 3 Pill Badge centered between top holographic icons and tower cap -->
+              <rect x="850" y="58" width="236" height="19" rx="9.5" fill="rgba(23, 12, 52, 0.94)" stroke="#a86bff" stroke-width="1.1"/>
+              <text x="968" y="70.5" text-anchor="middle" fill="#f6eeff" font-size="8.2" font-weight="800" letter-spacing=".5">AI AS THE SUBJECT OF ENGINEERING</text>
+            </g>
+
+            <!-- ================== 21 INDIVIDUAL FLOWING LINES (7 FOUNDATIONS × 3 TOWERS) ================== -->
+            <g id="dt-fan-lines" class="dt-fan-lines" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></g>
+
+            <!-- ================== FULL-WIDTH SHARED FOUNDATIONAL CAPABILITIES DECK ================== -->
+            <g class="dt-deck" aria-label="Shared Foundational Capabilities">
+              <path d="M 24 422 L 1176 422 L 1188 492 Q 1190 498 1182 498 L 18 498 Q 10 498 12 492 Z" fill="rgba(12, 26, 46, 0.92)" stroke="rgba(128, 194, 240, 0.52)" stroke-width="1.4"/>
+              <rect x="16" y="497" width="1168" height="30" rx="6" fill="rgba(7, 17, 32, 0.96)" stroke="rgba(116, 178, 224, 0.42)" stroke-width="1"/>
+              <text x="600" y="511" text-anchor="middle" fill="#f2f8ff" font-size="12" font-weight="800" letter-spacing="2.2">SHARED FOUNDATIONAL CAPABILITIES</text>
+
+              <!-- 7 Wider Interactive Shared Foundation Tiles (uniform 13px white text, no icons) -->
+              <g class="dt-fnd" data-eng="data" role="button" tabindex="0" aria-label="Data Engineering" style="--fc:#2ee6b8">
+                <rect x="36" y="430" width="150" height="64" rx="8" fill="rgba(10, 32, 42, 0.88)" stroke="#2ee6b8" stroke-width="1.3"/>
+                <text x="111" y="457.5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Data</text>
+                <text x="111" y="475.5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Engineering</text>
+              </g>
+
+              <g class="dt-fnd" data-eng="knowledge" role="button" tabindex="0" aria-label="Knowledge and Context Engineering" style="--fc:#31d2cf">
+                <rect x="199" y="430" width="150" height="64" rx="8" fill="rgba(10, 32, 42, 0.88)" stroke="#31d2cf" stroke-width="1.3"/>
+                <text x="274" y="449.5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Knowledge &amp;</text>
+                <text x="274" y="466.5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Context</text>
+                <text x="274" y="483.5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Engineering</text>
+              </g>
+
+              <g class="dt-fnd" data-eng="platform" role="button" tabindex="0" aria-label="Platform and Infrastructure" style="--fc:#38a5ff">
+                <rect x="362" y="430" width="150" height="64" rx="8" fill="rgba(10, 28, 52, 0.88)" stroke="#38a5ff" stroke-width="1.3"/>
+                <text x="437" y="457.5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Platform &amp;</text>
+                <text x="437" y="475.5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Infrastructure</text>
+              </g>
+
+              <g class="dt-fnd" data-eng="toolset" role="button" tabindex="0" aria-label="AI Engineering Toolset" style="--fc:#4cc9f0">
+                <rect x="525" y="430" width="150" height="64" rx="8" fill="rgba(10, 32, 56, 0.9)" stroke="#4cc9f0" stroke-width="1.35"/>
+                <text x="600" y="449.5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">AI</text>
+                <text x="600" y="466.5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Engineering</text>
+                <text x="600" y="483.5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Toolset</text>
+              </g>
+
+              <g class="dt-fnd" data-eng="security" role="button" tabindex="0" aria-label="Security and Privacy" style="--fc:#558cff">
+                <rect x="688" y="430" width="150" height="64" rx="8" fill="rgba(14, 26, 56, 0.88)" stroke="#558cff" stroke-width="1.3"/>
+                <text x="763" y="457.5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Security &amp;</text>
+                <text x="763" y="475.5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Privacy</text>
+              </g>
+
+              <g class="dt-fnd" data-eng="quality" role="button" tabindex="0" aria-label="Quality and Reliability Engineering" style="--fc:#8a72ff">
+                <rect x="851" y="430" width="150" height="64" rx="8" fill="rgba(22, 20, 56, 0.88)" stroke="#8a72ff" stroke-width="1.3"/>
+                <text x="926" y="449.5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Quality &amp;</text>
+                <text x="926" y="466.5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Reliability</text>
+                <text x="926" y="483.5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Engineering</text>
+              </g>
+
+              <g class="dt-fnd" data-eng="responsible" role="button" tabindex="0" aria-label="Responsible AI and Governance" style="--fc:#a86bff">
+                <rect x="1014" y="430" width="150" height="64" rx="8" fill="rgba(28, 18, 54, 0.88)" stroke="#a86bff" stroke-width="1.3"/>
+                <text x="1089" y="457.5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Responsible AI</text>
+                <text x="1089" y="475.5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">&amp; Governance</text>
+              </g>
+
+              <!-- Number 4 Dark Golden Sphere centered on the bottom edge of Shared Foundational Capabilities -->
+              <g class="dt-num-badge" transform="translate(600, 527)" filter="url(#dt-soft-glow)" pointer-events="none">
+                <circle cx="0" cy="0" r="13.5" fill="url(#dt-gold-sphere)" stroke="#e8bd54" stroke-width="1.8"/>
+                <text x="0" y="4.8" text-anchor="middle" fill="#fff8de" font-size="13" font-weight="800">4</text>
+              </g>
+            </g>
+          </svg>
         </div>
-
-        <!-- Unified Shared Foundational Capabilities Band -->
-        <section class="vr-eng-foundations" aria-label="Shared Foundational Capabilities">
-          <div class="vr-eng-found-head">Shared Foundational Capabilities</div>
-          <div class="vr-eng-found-grid">
-            <button type="button" class="vr-eng-found-item" data-eng="data">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/>
-                <path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13"/>
-                <path d="M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8"/>
-              </svg>
-              <span>Data Engineering</span>
-            </button>
-
-            <button type="button" class="vr-eng-found-item" data-eng="knowledge">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="5.5" r="2.2"/>
-                <circle cx="5.5" cy="18.5" r="2.2"/>
-                <circle cx="18.5" cy="18.5" r="2.2"/>
-                <path d="M12 7.7v5.3M12 13l-5.2 4M12 13l5.2 4"/>
-              </svg>
-              <span>Knowledge &amp; Context Engineering</span>
-            </button>
-
-            <button type="button" class="vr-eng-found-item" data-eng="platform">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="4" y="4.5" width="16" height="6" rx="1.5"/>
-                <rect x="4" y="13.5" width="16" height="6" rx="1.5"/>
-                <circle cx="8" cy="7.5" r=".9" fill="currentColor" stroke="none"/>
-                <circle cx="8" cy="16.5" r=".9" fill="currentColor" stroke="none"/>
-              </svg>
-              <span>Platform &amp; Infrastructure</span>
-            </button>
-
-            <button type="button" class="vr-eng-found-item" data-eng="security">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 3l7.5 3v5.5c0 4.8-3.2 8.4-7.5 9.8-4.3-1.4-7.5-5-7.5-9.8V6L12 3Z"/>
-                <path d="M9.2 12l2 2 3.8-4"/>
-              </svg>
-              <span>Security &amp; Privacy</span>
-            </button>
-
-            <button type="button" class="vr-eng-found-item" data-eng="quality">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="8.5"/>
-                <path d="M8.5 12.3l2.4 2.4 4.8-5.1"/>
-              </svg>
-              <span>Quality &amp; Reliability Engineering</span>
-            </button>
-
-            <button type="button" class="vr-eng-found-item" data-eng="responsible">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 4v16M7.5 20h9M5 8h14"/>
-                <path d="M5 8l-2.5 5a2.8 2.8 0 0 0 5 0L5 8ZM19 8l-2.5 5a2.8 2.8 0 0 0 5 0L19 8Z"/>
-              </svg>
-              <span>Responsible AI &amp; Governance</span>
-            </button>
-          </div>
-        </section>
       </div>
 
       <article class="vr-detail" id="vr-detail" hidden>
@@ -161,7 +521,7 @@
     (function () {
       const items = [
         {
-          id: 'biz', kind: 'Pillar 1 · Engineering AI INTO Solutions', accent: '#34b8a1',
+          id: 'biz', kind: 'Pillar 1 · Engineering AI INTO Solutions', accent: '#2ee6b8',
           title: 'AI-Native Business Engineering',
           desc: 'Reimagining business solutions through intelligent products, agentic applications, business process reengineering, intelligent decision systems, adaptive experiences, human–AI collaboration and autonomous workflows.',
           question: 'Which customer journeys and core business workflows can be fundamentally reimagined when intelligence is built directly into the product?',
@@ -170,7 +530,7 @@
           metrics: ['Revenue or conversion lift', 'Autonomous resolution rate', 'Cycle-time compression']
         },
         {
-          id: 'sol', kind: 'Pillar 2 · Engineering WITH AI', accent: '#4b89ff',
+          id: 'sol', kind: 'Pillar 2 · Engineering WITH AI', accent: '#38a5ff',
           title: 'AI-Native Solution Engineering',
           desc: 'Leveraging AI across the engineering lifecycle, encompassing requirements, architecture, design, software development, application modernization, intelligent testing, engineering automation and application operations.',
           question: 'Where can AI accelerate engineering throughput across the SDLC without lowering architectural rigor, security, or quality?',
@@ -179,7 +539,7 @@
           metrics: ['Commit-to-production lead time', 'Change failure & rollback rate', 'Legacy modernization velocity']
         },
         {
-          id: 'sys', kind: 'Pillar 3 · Engineering AI WITH AI', accent: '#9a6bff',
+          id: 'sys', kind: 'Pillar 3 · Engineering AI WITH AI', accent: '#a86bff',
           title: 'AI-Native AI Systems Engineering',
           desc: 'Leveraging AI to engineer AI models, intelligent agents, multi-agent systems, AI platforms and infrastructure, including model evaluation, continuous optimization, LLMOps and AgentOps.',
           question: 'How do teams systematically build, evaluate, optimize, and govern non-deterministic models and multi-agent systems in production?',
@@ -188,7 +548,7 @@
           metrics: ['Task success & grounding accuracy', 'Cost per completed agent workflow', 'Time to detect & remediate drift']
         },
         {
-          id: 'data', kind: 'Shared Foundational Capability', accent: '#63dcc1',
+          id: 'data', kind: 'Shared Foundational Capability', accent: '#2ee6b8',
           title: 'Data Engineering',
           desc: 'Delivering trusted, fresh, lineage-tracked structured and unstructured data pipelines powering AI training, retrieval, and real-time decisions.',
           question: 'Which critical data quality, latency, or lineage gaps most limit dependable AI behavior today?',
@@ -197,7 +557,7 @@
           metrics: ['Pipeline freshness SLA compliance', 'Data defect escape rate', 'Share of domains AI-ready']
         },
         {
-          id: 'knowledge', kind: 'Shared Foundational Capability', accent: '#63dcc1',
+          id: 'knowledge', kind: 'Shared Foundational Capability', accent: '#31d2cf',
           title: 'Knowledge & Context Engineering',
           desc: 'Curating semantic structure, enterprise ontologies, retrieval indices, and permissioned context so models and agents reason accurately.',
           question: 'How will systems retrieve, cite, and verify authoritative enterprise context at inference time?',
@@ -206,7 +566,7 @@
           metrics: ['Retrieval precision & recall', 'Grounded answer accuracy', 'Citation validity rate']
         },
         {
-          id: 'platform', kind: 'Shared Foundational Capability', accent: '#63dcc1',
+          id: 'platform', kind: 'Shared Foundational Capability', accent: '#38a5ff',
           title: 'Platform & Infrastructure',
           desc: 'Standardizing cloud-native compute, model gateways, inference optimization, observability, and reusable developer platforms at scale.',
           question: 'Which shared platform primitives remove friction while keeping teams flexible across models and clouds?',
@@ -215,7 +575,16 @@
           metrics: ['Time to deploy a new AI service', 'Inference cost per 1M tokens / task', 'Platform availability & p95 latency']
         },
         {
-          id: 'security', kind: 'Shared Foundational Capability', accent: '#63dcc1',
+          id: 'toolset', kind: 'Shared Foundational Capability', accent: '#4cc9f0',
+          title: 'AI Engineering Toolset',
+          desc: 'Curating standardized coding copilots, agent frameworks, prompt/eval workspaces, MCP tool registries, and reusable developer accelerators across engineering pods.',
+          question: 'Which approved tools, SDKs, and agent accelerators should every team standardize on to move faster safely?',
+          scope: ['AI coding assistants & IDE agents', 'Agent orchestration SDKs & MCP servers', 'Prompt, evaluation & tracing workbenches'],
+          practices: ['Golden starter templates & playbooks', 'Vendor-agnostic tool abstractions', 'Continuous benchmarking of new tools'],
+          metrics: ['Developer adoption & weekly active use', 'Reusable accelerator uptake rate', 'Tooling ROI & cycle-time savings']
+        },
+        {
+          id: 'security', kind: 'Shared Foundational Capability', accent: '#558cff',
           title: 'Security & Privacy',
           desc: 'Protecting enterprise data, identities, models, and agent tool invocations against prompt injection, leakage, and unauthorized actions.',
           question: 'What least-privilege identities and runtime guardrails enforce safety for every autonomous action?',
@@ -224,7 +593,7 @@
           metrics: ['Blocked unsafe tool invocations', 'Mean time to contain incidents', 'Red-team vulnerability closure time']
         },
         {
-          id: 'quality', kind: 'Shared Foundational Capability', accent: '#63dcc1',
+          id: 'quality', kind: 'Shared Foundational Capability', accent: '#8a72ff',
           title: 'Quality & Reliability Engineering',
           desc: 'Engineering resilience, deterministic fallback paths, chaos testing, and rigorous evaluation gates for probabilistic AI workloads.',
           question: 'What evidence proves an AI system is ready for production, and how does it degrade gracefully when uncertain?',
@@ -233,7 +602,7 @@
           metrics: ['Eval benchmark pass rate', 'Graceful fallback success rate', 'Production SLO attainment']
         },
         {
-          id: 'responsible', kind: 'Shared Foundational Capability', accent: '#63dcc1',
+          id: 'responsible', kind: 'Shared Foundational Capability', accent: '#a86bff',
           title: 'Responsible AI & Governance',
           desc: 'Embedding accountability, transparency, fairness, policy-as-code, and regulatory readiness into the engineering lifecycle.',
           question: 'Which human oversight tiers and automated policies keep innovation aligned with enterprise trust?',
@@ -244,7 +613,9 @@
       ];
 
       const vrWorld = document.getElementById('vr-world');
+      const vrScreen = document.getElementById('vr-screen');
       const vrAvatar = vrWorld ? vrWorld.querySelector('.vr-avatar') : null;
+      const dtSvg = document.getElementById('dt-svg');
       const vrPanels = document.getElementById('vr-panels');
       const vrDetail = document.getElementById('vr-detail');
       const vrDetailBack = document.getElementById('vr-detail-back');
@@ -279,7 +650,7 @@
         const item = items[idx];
         activeId = item.id;
         lastTrigger = trigger || document.querySelector('[data-eng="' + item.id + '"]');
-        hideBeam();
+        clearHover();
 
         vrDetail.style.setProperty('--detail-accent', item.accent);
         vrDetailEra.textContent = item.kind;
@@ -295,23 +666,30 @@
         grid.append(
           makeListCard('Core Scope', item.scope),
           makeListCard('Key Practices', item.practices),
-          makeListCard('Success Measures', item.metrics)
+          makeListCard('Success Metrics', item.metrics)
         );
         vrDetailExtra.appendChild(grid);
 
         const nav = document.createElement('div');
         nav.className = 'vr-maturity-nav';
-        const prev = items[(idx - 1 + items.length) % items.length];
-        const next = items[(idx + 1) % items.length];
-        const prevBtn = document.createElement('button');
-        prevBtn.type = 'button';
-        prevBtn.textContent = '← ' + prev.title;
-        prevBtn.addEventListener('click', () => openItem(prev.id));
-        const nextBtn = document.createElement('button');
-        nextBtn.type = 'button';
-        nextBtn.textContent = next.title + ' →';
-        nextBtn.addEventListener('click', () => openItem(next.id));
-        nav.append(prevBtn, nextBtn);
+        if (idx > 0) {
+          const prev = items[idx - 1];
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.textContent = '← ' + prev.title;
+          b.addEventListener('click', () => openItem(prev.id));
+          nav.appendChild(b);
+        } else {
+          nav.appendChild(document.createElement('span'));
+        }
+        if (idx < items.length - 1) {
+          const next = items[idx + 1];
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.textContent = next.title + ' →';
+          b.addEventListener('click', () => openItem(next.id));
+          nav.appendChild(b);
+        }
         vrDetailExtra.appendChild(nav);
         vrDetailExtra.hidden = false;
 
@@ -322,7 +700,7 @@
         vrDetailBack.focus({ preventScroll: true });
       }
 
-      // Dynamic holographic laser beam from the VR avatar headset onto the hovered pillar or foundation.
+      // Dynamic holographic laser beam from the VR avatar headset onto hovered tower cap / foundation tile.
       const SVG_NS = 'http://www.w3.org/2000/svg';
       let beamSvg = null, beamCone = null, beamGlow = null, beamCore = null, beamPulse = null;
       let beamSrcHalo = null, beamDstHalo = null, beamDstDot = null;
@@ -340,41 +718,41 @@
         if (beamSvg || !vrWorld || !vrAvatar) return beamSvg;
         beamSvg = mk('svg', { class: 'vr-beam-layer', 'aria-hidden': 'true' });
         const defs = mk('defs');
-        beamGrad = mk('linearGradient', { id: 'e-beam-grad', gradientUnits: 'userSpaceOnUse' });
+        beamGrad = mk('linearGradient', { id: 'dt-beam-grad', gradientUnits: 'userSpaceOnUse' });
         beamGrad.append(
-          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.94' }),
-          mk('stop', { offset: '40%', 'stop-color': '#63dcc1', 'stop-opacity': '0.88' }),
-          mk('stop', { offset: '100%', 'stop-color': '#ffffff', 'stop-opacity': '0.94' })
+          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.92' }),
+          mk('stop', { offset: '40%', 'stop-color': '#38a5ff', 'stop-opacity': '0.86' }),
+          mk('stop', { offset: '100%', 'stop-color': '#ffffff', 'stop-opacity': '0.92' })
         );
-        beamConeGrad = mk('linearGradient', { id: 'e-beam-cone', gradientUnits: 'userSpaceOnUse' });
+        beamConeGrad = mk('linearGradient', { id: 'dt-beam-cone', gradientUnits: 'userSpaceOnUse' });
         beamConeGrad.append(
-          mk('stop', { offset: '0%', 'stop-color': '#63dcc1', 'stop-opacity': '0.28' }),
-          mk('stop', { offset: '65%', 'stop-color': '#63dcc1', 'stop-opacity': '0.13' }),
-          mk('stop', { offset: '100%', 'stop-color': '#63dcc1', 'stop-opacity': '0.02' })
+          mk('stop', { offset: '0%', 'stop-color': '#38a5ff', 'stop-opacity': '0.28' }),
+          mk('stop', { offset: '65%', 'stop-color': '#38a5ff', 'stop-opacity': '0.12' }),
+          mk('stop', { offset: '100%', 'stop-color': '#38a5ff', 'stop-opacity': '0.02' })
         );
-        beamSrcGrad = mk('radialGradient', { id: 'e-beam-src' });
+        beamSrcGrad = mk('radialGradient', { id: 'dt-beam-src' });
         beamSrcGrad.append(
           mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.95' }),
-          mk('stop', { offset: '45%', 'stop-color': '#63dcc1', 'stop-opacity': '0.52' }),
-          mk('stop', { offset: '100%', 'stop-color': '#63dcc1', 'stop-opacity': '0' })
+          mk('stop', { offset: '45%', 'stop-color': '#38a5ff', 'stop-opacity': '0.5' }),
+          mk('stop', { offset: '100%', 'stop-color': '#38a5ff', 'stop-opacity': '0' })
         );
-        beamDstGrad = mk('radialGradient', { id: 'e-beam-dst' });
+        beamDstGrad = mk('radialGradient', { id: 'dt-beam-dst' });
         beamDstGrad.append(
-          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.94' }),
-          mk('stop', { offset: '40%', 'stop-color': '#63dcc1', 'stop-opacity': '0.52' }),
-          mk('stop', { offset: '100%', 'stop-color': '#63dcc1', 'stop-opacity': '0' })
+          mk('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.92' }),
+          mk('stop', { offset: '40%', 'stop-color': '#38a5ff', 'stop-opacity': '0.5' }),
+          mk('stop', { offset: '100%', 'stop-color': '#38a5ff', 'stop-opacity': '0' })
         );
-        const blur = mk('filter', { id: 'e-beam-blur', x: '-40%', y: '-40%', width: '180%', height: '180%' });
+        const blur = mk('filter', { id: 'dt-beam-blur', x: '-40%', y: '-40%', width: '180%', height: '180%' });
         blur.append(mk('feGaussianBlur', { stdDeviation: '3.6' }));
         defs.append(beamGrad, beamConeGrad, beamSrcGrad, beamDstGrad, blur);
 
-        beamCone = mk('polygon', { fill: 'url(#e-beam-cone)' });
-        beamGlow = mk('line', { stroke: 'url(#e-beam-grad)', 'stroke-width': '6.8', 'stroke-linecap': 'round', filter: 'url(#e-beam-blur)', opacity: '0.75' });
-        beamCore = mk('line', { stroke: 'url(#e-beam-grad)', 'stroke-width': '1.9', 'stroke-linecap': 'round', opacity: '0.94' });
-        beamPulse = mk('line', { class: 'vr-beam-pulse', stroke: '#ffffff', 'stroke-width': '2.5', 'stroke-linecap': 'round', opacity: '0.9' });
-        beamSrcHalo = mk('circle', { r: '17', fill: 'url(#e-beam-src)' });
-        beamDstHalo = mk('circle', { r: '25', fill: 'url(#e-beam-dst)' });
-        beamDstDot = mk('circle', { r: '3.1', fill: '#ffffff' });
+        beamCone = mk('polygon', { fill: 'url(#dt-beam-cone)' });
+        beamGlow = mk('line', { stroke: 'url(#dt-beam-grad)', 'stroke-width': '6.5', 'stroke-linecap': 'round', filter: 'url(#dt-beam-blur)', opacity: '0.72' });
+        beamCore = mk('line', { stroke: 'url(#dt-beam-grad)', 'stroke-width': '1.8', 'stroke-linecap': 'round', opacity: '0.92' });
+        beamPulse = mk('line', { class: 'vr-beam-pulse', stroke: '#ffffff', 'stroke-width': '2.4', 'stroke-linecap': 'round', opacity: '0.88' });
+        beamSrcHalo = mk('circle', { r: '16', fill: 'url(#dt-beam-src)' });
+        beamDstHalo = mk('circle', { r: '24', fill: 'url(#dt-beam-dst)' });
+        beamDstDot = mk('circle', { r: '3', fill: '#f2ffff' });
 
         beamSvg.append(defs, beamCone, beamGlow, beamCore, beamPulse, beamSrcHalo, beamDstHalo, beamDstDot);
         vrWorld.appendChild(beamSvg);
@@ -393,12 +771,12 @@
       function measure(el) {
         const w = vrWorld.getBoundingClientRect();
         const a = vrAvatar.getBoundingClientRect();
-        const target = el.querySelector('.vr-eng-pillar-icon') || el;
+        const target = el.querySelector('.dt-title-card rect') || el.querySelector('rect') || el;
         const t = target.getBoundingClientRect();
         sx = a.left + a.width * 0.5 - w.left;
         sy = a.top + a.height * 0.28 - w.top;
         tx = t.left + t.width * 0.5 - w.left;
-        ty = t.top + t.height * 0.5 - w.top;
+        ty = t.bottom - w.top;
         beamSvg.setAttribute('viewBox', '0 0 ' + Math.max(1, w.width) + ' ' + Math.max(1, w.height));
       }
 
@@ -448,10 +826,155 @@
         }
       }
 
-      function showBeam(el, id) {
-        if (!vrDetail.hidden || !ensureBeam()) return;
+      const fanGroup = document.getElementById('dt-fan-lines');
+      const fanStrands = [];
+      const fndSpecs = [
+        { id: 'data',        cx: 111,  color: '#2ee6b8' },
+        { id: 'knowledge',   cx: 274,  color: '#31d2cf' },
+        { id: 'platform',    cx: 437,  color: '#38a5ff' },
+        { id: 'toolset',     cx: 600,  color: '#4cc9f0' },
+        { id: 'security',    cx: 763,  color: '#558cff' },
+        { id: 'quality',     cx: 926,  color: '#8a72ff' },
+        { id: 'responsible', cx: 1089, color: '#a86bff' }
+      ];
+      const multiGrads = ['url(#dt-mc-a)', 'url(#dt-mc-b)', 'url(#dt-mc-c)'];
+      const TOWER_DY = -14;
+      const TILE_TOP = 430;
+
+      function buildOrthoPath(sx, sy, hy, ex, ty, side) {
+        // side: 'left' approaches target going left (ex > tx); 'right' approaches going right (ex < tx)
+        const dirH = ex > sx ? 1 : -1;
+        const r1 = Math.min(5, Math.abs(sy - hy) * 0.5, Math.abs(ex - sx) * 0.4);
+        const r2 = Math.min(6, Math.abs(hy - ty) * 0.4, Math.abs(ex - sx) * 0.4);
+        const tx = side === 'left' ? 292 : side === 'right' ? 908 : ex;
+        const dirE = tx > ex ? 1 : -1;
+        const r3 = Math.min(7, Math.abs(tx - ex) * 0.45, Math.abs(hy - ty) * 0.4);
+        return [
+          'M', sx, sy,
+          'L', sx, (hy + r1).toFixed(1),
+          'Q', sx, hy.toFixed(1), (sx + dirH * r1).toFixed(1), hy.toFixed(1),
+          'L', (ex - dirH * r2).toFixed(1), hy.toFixed(1),
+          'Q', ex, hy.toFixed(1), ex, (hy - r2).toFixed(1),
+          'L', ex, (ty + r3).toFixed(1),
+          'Q', ex, ty, (ex + dirE * r3).toFixed(1), ty,
+          'L', tx, ty
+        ].join(' ');
+      }
+
+      function buildTower2Path(sx, sy, i) {
+        if (i === 3) {
+          // Center tile (AI Engineering Toolset) rises straight up to Tower 2 bottom center
+          const dotY = 334 + TOWER_DY;
+          return { d: 'M ' + sx + ' ' + sy + ' L 600 ' + dotY, dotX: 600, dotY };
+        }
+        const isLeft = i < 3;
+        const tx = isLeft ? 540 : 660;
+        const ty = (isLeft ? (278 + i * 13) : (304 - (i - 4) * 13)) + TOWER_DY;
+        const ex = isLeft ? (508 + i * 8) : (676 + (i - 4) * 8);
+        const hy = isLeft ? (379 + i * 5) : (389 - (i - 4) * 5);
+        const dirH = isLeft ? 1 : -1;
+        const r1 = 6;
+        const r2 = 6;
+        const r3 = 7;
+        const d = [
+          'M', sx, sy,
+          'L', sx, (hy + r1).toFixed(1),
+          'Q', sx, hy.toFixed(1), (sx + dirH * r1).toFixed(1), hy.toFixed(1),
+          'L', (ex - dirH * r2).toFixed(1), hy.toFixed(1),
+          'Q', ex, hy.toFixed(1), ex, (hy - r2).toFixed(1),
+          'L', ex, (ty + r3).toFixed(1),
+          'Q', ex, ty, (ex + dirH * r3).toFixed(1), ty,
+          'L', tx, ty
+        ].join(' ');
+        return { d, dotX: tx, dotY: ty };
+      }
+
+      if (fanGroup) {
+        const SVG_NS = 'http://www.w3.org/2000/svg';
+        const mkSvg = (tag, attrs) => {
+          const el = document.createElementNS(SVG_NS, tag);
+          for (const k in attrs) el.setAttribute(k, attrs[k]);
+          return el;
+        };
+
+        const addStrand = (fromId, toId, color, pulseStroke, d, dotX, dotY, delay) => {
+          const g = mkSvg('g', {
+            class: 'dt-fan-strand',
+            'data-from': fromId,
+            'data-to': toId
+          });
+          const base = mkSvg('path', {
+            class: 'dt-fan-base',
+            d,
+            stroke: color
+          });
+          const pulse = mkSvg('path', {
+            class: 'dt-fan-pulse',
+            pathLength: '100',
+            d,
+            stroke: pulseStroke,
+            style: 'animation-delay:' + delay.toFixed(2) + 's'
+          });
+          const dot = mkSvg('circle', {
+            class: 'dt-fan-dot',
+            cx: dotX,
+            cy: dotY,
+            r: '2.4',
+            fill: color
+          });
+          g.append(base, pulse, dot);
+          fanGroup.appendChild(g);
+          fanStrands.push(g);
+        };
+
+        fndSpecs.forEach((f, i) => {
+          // 1) -> Tower 1 bottom-RIGHT vertical edge (x = 292, shifted up by TOWER_DY)
+          const t1y = (306 - i * 7) + TOWER_DY;
+          const t1hy = 416 - i * 3.2;
+          const t1ex = 316 + i * 8;
+          const d1 = buildOrthoPath(f.cx - 14, TILE_TOP, t1hy, t1ex, t1y, 'left');
+          addStrand(f.id, 'biz', f.color, multiGrads[i % 3], d1, 292, t1y, -(i * 0.31));
+
+          // 2) -> Tower 2 lower LEFT edge (i=0..2), bottom center (i=3), lower RIGHT edge (i=4..6)
+          const t2 = buildTower2Path(f.cx, TILE_TOP, i);
+          addStrand(f.id, 'sol', f.color, multiGrads[(i + 1) % 3], t2.d, t2.dotX, t2.dotY, -(i * 0.27 + 0.4));
+
+          // 3) -> Tower 3 bottom-LEFT vertical edge (x = 908, shifted up by TOWER_DY)
+          const t3y = (264 + i * 7) + TOWER_DY;
+          const t3hy = 414.4 - (6 - i) * 3.2;
+          const t3ex = 884 - (6 - i) * 8;
+          const d3 = buildOrthoPath(f.cx + 14, TILE_TOP, t3hy, t3ex, t3y, 'right');
+          addStrand(f.id, 'sys', f.color, multiGrads[(i + 2) % 3], d3, 908, t3y, -(i * 0.33 + 0.8));
+        });
+      }
+
+      const nodes = Array.from(document.querySelectorAll('[data-eng]'));
+
+      function updateFanHighlight(id) {
+        if (!fanStrands.length) return;
+        if (!id) {
+          fanStrands.forEach((s) => {
+            s.classList.remove('is-lit', 'is-dim');
+          });
+          return;
+        }
+        const isTower = id === 'biz' || id === 'sol' || id === 'sys';
+        fanStrands.forEach((s) => {
+          const match = isTower ? s.dataset.to === id : s.dataset.from === id;
+          s.classList.toggle('is-lit', match);
+          s.classList.toggle('is-dim', !match);
+        });
+      }
+
+      function setHover(el, id) {
+        if (!vrDetail.hidden) return;
+        if (vrScreen && vrScreen.dataset.resourcesOpen === 'true') return;
         const item = items.find((x) => x.id === id);
         if (!item) return;
+        if (dtSvg) dtSvg.dataset.focus = 'true';
+        nodes.forEach((n) => { n.dataset.active = n === el ? 'true' : 'false'; });
+        updateFanHighlight(id);
+        if (!ensureBeam()) return;
         beamTarget = el;
         setBeamColor(item.accent);
         measure(el);
@@ -465,7 +988,10 @@
         }
       }
 
-      function hideBeam() {
+      function clearHover() {
+        if (dtSvg) dtSvg.dataset.focus = 'false';
+        nodes.forEach((n) => { n.dataset.active = 'false'; });
+        updateFanHighlight(null);
         beamTarget = null;
         if (beamRaf !== null) {
           cancelAnimationFrame(beamRaf);
@@ -474,27 +1000,31 @@
         if (beamSvg) beamSvg.dataset.active = 'false';
       }
 
-      document.querySelectorAll('[data-eng]').forEach((el) => {
+      nodes.forEach((el) => {
         const id = el.dataset.eng;
-        el.addEventListener('click', () => openItem(id, el));
-        el.addEventListener('pointerenter', (event) => {
-          if (event.pointerType === 'mouse') showBeam(el, id);
+        el.addEventListener('pointerenter', (e) => {
+          if (e.pointerType === 'mouse') setHover(el, id);
         });
-        el.addEventListener('pointerleave', (event) => {
-          if (event.pointerType === 'mouse' && beamTarget === el) hideBeam();
+        el.addEventListener('pointerleave', (e) => {
+          if (e.pointerType === 'mouse') clearHover();
         });
         el.addEventListener('focus', () => {
-          if (el.matches(':focus-visible')) showBeam(el, id);
+          if (el.matches(':focus-visible')) setHover(el, id);
         });
-        el.addEventListener('blur', () => {
-          if (beamTarget === el) hideBeam();
+        el.addEventListener('blur', clearHover);
+        el.addEventListener('click', () => openItem(id, el));
+        el.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openItem(id, el);
+          }
         });
       });
 
       if (vrDetailBack) {
         vrDetailBack.addEventListener('click', () => {
           activeId = null;
-          hideBeam();
+          clearHover();
           if (lastTrigger) requestAnimationFrame(() => lastTrigger.focus({ preventScroll: true }));
         });
       }
@@ -502,7 +1032,7 @@
       document.addEventListener('keydown', (event) => {
         if (event.key === 'Escape' && !vrDetail.hidden && activeId !== null) {
           activeId = null;
-          hideBeam();
+          clearHover();
           if (lastTrigger) requestAnimationFrame(() => lastTrigger.focus({ preventScroll: true }));
         }
       }, true);
